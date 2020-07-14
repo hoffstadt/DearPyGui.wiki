@@ -30,5 +30,5 @@ class MarvelSandboxCommand(sublime_plugin.TextCommand):
         # subprocess.Popen(["MarvelSandbox.exe", "--app", "App"]) 
 ````
 3. Go to _Preferences > Key Bindings_
-4. On the user keymap add `{ "keys": ["f5"], "command": "marvel_sandbox" }`
+4. Add the following to the user keymap: `{ "keys": ["f5"], "command": "marvel_sandbox" }`
 5. Press **F5** to run your script.
