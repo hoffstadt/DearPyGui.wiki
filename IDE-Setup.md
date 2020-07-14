@@ -2,6 +2,8 @@ Setting up _MarvelSandbox_ to run in any IDE requires sending your python file (
 
 `path/to/MarvelSandbox.exe --app YourModule --path PathToModuleDirectory`
 
+In the future, we will add actual Plug-ins to various IDE's to provide a more integrated experience.
+
 ## Visual Studio
 1. Go to _Tools > External Tools..._
 2. **Add** a new External Tool
