@@ -2,4 +2,4 @@ Welcome to the MarvelSandbox wiki! Always in construction - feel free to edit an
 
 ## Wiki Pages
 * How to Use my IDE?
-- **[[How to Use my IDE?, IDE Setup]]**
+- **[[How to use my IDE?| IDE Setup]]**
