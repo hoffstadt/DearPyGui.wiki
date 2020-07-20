@@ -4,6 +4,8 @@ Setting up _MarvelSandbox_ to run in any IDE requires sending your python file (
 
 In the future, we will add actual Plugins to various IDE's to provide a more integrated experience.
 
+If your IDE supports type hints, feel free to use the stub files in _MarvelSandbox/stubs_. Just place them next to your module.
+
 ## Visual Studio
 1. Go to _Tools > External Tools..._
 2. **Add** a new External Tool
