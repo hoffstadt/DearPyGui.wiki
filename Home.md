@@ -1,4 +1,3 @@
-Welcome to the MarvelSandbox wiki! Always in construction - feel free to edit and contribute!
+Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and contribute!
 
 ## Wiki Pages
-- **[[How to use my IDE with MarvelSandbox?| IDE Setup]]**
