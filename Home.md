@@ -6,6 +6,10 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 - [Discord Forum](https://discord.com/channels/736279277242417272/736279277242417275)- if you have issues with running or using Dear PyGui. If you are experienced with Dear PyGui, please consider helping people and answering questions there! 
 - It is better to use GitHub: questions and answers will be available to others and you can search for old questions. It is more likely you will receive a correct and detailed answer on GitHub.
 
+## Wiki Pages
+
+- [[Platform Specific Features|Platform Specific Features]]
+
 ## Reference
 
 - [API Reference](https://raylockllc.github.io/DearPyGui/)
