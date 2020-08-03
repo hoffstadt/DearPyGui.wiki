@@ -13,4 +13,4 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 
 ## Reference
 
-- [API Reference](https://raylockllc.github.io/DearPyGui/)
+- [Documentation](https://raylockllc.github.io/DearPyGui/)
