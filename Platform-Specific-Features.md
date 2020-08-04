@@ -4,10 +4,10 @@ _These features represent features that are platform specific and must be handle
 
 | Feature | Windows | Mac | Linux |
 |---------|---------|-----|-------|
-| DearSandbox | ✅ | :x: | :x: |
+| DearSandbox | ✅ | :x: | ✅ |
 | Plot Widget | ✅ | ✅ | ✅ |
 | Drawing Widget | ✅ | ✅ | ✅ |
-| Images Widget/DrawImage Command| ✅ | :soon: | :soon: |
+| Images Widget/DrawImage Command| ✅ | :soon: | ✅ |
 | File-based Dialogs| ✅ | :soon: | :soon: |
-| Viewport Sizing | ✅ | :soon: | :soon: |
-| Keycode Constants | ✅ | :soon: | :soon: |
+| Viewport Sizing | ✅ | ✅ | ✅ |
+| Keycode Constants | ✅ | ✅ | ✅ |
