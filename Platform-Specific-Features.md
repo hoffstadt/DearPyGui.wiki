@@ -4,7 +4,7 @@ _These features represent features that are platform specific and must be handle
 
 | Feature | Windows | Mac | Linux |
 |---------|---------|-----|-------|
-| DearSandbox | ✅ | :x: | ✅ |
+| DearSandbox | ✅ | ✅ | ✅ |
 | Plot Widget | ✅ | ✅ | ✅ |
 | Drawing Widget | ✅ | ✅ | ✅ |
 | Images Widget/DrawImage Command| ✅ | :soon: | ✅ |
