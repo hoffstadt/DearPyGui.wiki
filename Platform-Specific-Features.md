@@ -8,6 +8,7 @@ _These features represent features that are platform specific and must be handle
 | Plot Widget | ✅ | ✅ | ✅ |
 | Drawing Widget | ✅ | ✅ | ✅ |
 | Images Widget/DrawImage Command| ✅ | :soon: | ✅ |
-| File-based Dialogs| ✅ | :soon: | :soon: |
+| File-based Dialogs| ✅ | ✅ | ✅ |
 | Viewport Sizing | ✅ | ✅ | ✅ |
 | Keycode Constants | ✅ | ✅ | ✅ |
+| Per Frame Render | ✅ | :x: | ✅ |
