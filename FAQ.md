@@ -9,6 +9,7 @@
 | [How to get started?](#q-how-to-get-started) |
 | **Q&A: Usage** |
 | [How can I have multiple widgets with the same label/ID?](#how-can-i-have-multiple-widgets-with-the-same-label/ID?) |
+| [How can I integrate DearPyGui with **pygame**?](#how-can-i-integrate-dearpygui-with-pygame?) |
 | **Q&A: Concerns** |
 | [Can you reskin the look of Dear PyGui?](#q-can-you-reskin-the-look-of-dear-pygui) |
 | **Q&A: Community** |
@@ -53,6 +54,35 @@ add_button("Play##foo2");  # Label = "Play",   ID = "Play##foo2"  // Different f
 ```python
 add_checkbox("##On");  # Label = "",       ID = "##On"   // No visible label, just a checkbox!
 ```
+
+---
+
+### Q: How can I integrate DearPyGui with pygame?
+
+Simple. Although DearPyGui is technically not a IMGUI, it can still be used like one. Create the app like you normal would but instead of calling _start_dearpygui_, call **setup_dearpygui** before your event loop, **render_dearpygui_frame** inside your event loop, and **cleanup_dearpygui** after your event loop. You can then use DearPyGui to modify game state, for debugging, or anything else. In code:
+```python
+from dearpygui.dearpygui import *
+
+# existing code
+
+# DearPyGui code
+add_button("Modify Game", callback="modify_game")
+
+def modify_game(sender, data):
+    # modify something
+
+setup_dearpygui()
+
+# event loop
+while True:
+
+    render_dearpygui_frame()
+
+    # pygame code
+
+cleanup_dearpygui()
+```
+
 
 ---
 
