@@ -8,8 +8,8 @@
 | **Q&A: Integration** |
 | [How to get started?](#q-how-to-get-started) |
 | **Q&A: Usage** |
-| [How can I have multiple widgets with the same label/ID?](#how-can-i-have-multiple-widgets-with-the-same-label/ID?) |
-| [How can I integrate DearPyGui with **pygame**?](#how-can-i-integrate-dearpygui-with-pygame?) |
+| [How can I have multiple widgets with the same label/ID?](#q-how-can-i-have-multiple-widgets-with-the-same-id) |
+| [How can I integrate DearPyGui with **pygame**?](#q-how-can-i-integrate-dearpygui-with-pygame) |
 | **Q&A: Concerns** |
 | [Can you reskin the look of Dear PyGui?](#q-can-you-reskin-the-look-of-dear-pygui) |
 | **Q&A: Community** |
@@ -37,7 +37,7 @@
 
 # Q&A: Usage
 
-### Q: How can I have multiple widgets with the same label/ID?
+### Q: How can I have multiple widgets with the same ID?
 
 - Solving ID conflict in a simple/local context:
 When passing a label you can optionally specify extra ID information within string itself.
