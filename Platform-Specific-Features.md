@@ -7,8 +7,8 @@ _These features represent features that are platform specific and must be handle
 | DearSandbox | ✅ | ✅ | ✅ |
 | Plot Widget | ✅ | ✅ | ✅ |
 | Drawing Widget | ✅ | ✅ | ✅ |
-| Images Widget/DrawImage Command| ✅ | :soon: | ✅ |
+| Images Widget/DrawImage Command| ✅ | ✅ | ✅ |
 | File-based Dialogs| ✅ | ✅ | ✅ |
 | Viewport Sizing | ✅ | ✅ | ✅ |
 | Keycode Constants | ✅ | ✅ | ✅ |
-| Per Frame Render | ✅ | :x: | ✅ |
+| Per Frame Render | ✅ | ✅ | ✅ |
