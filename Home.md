@@ -10,6 +10,7 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 
 - [[FAQ(Frequently Asked Questions)|FAQ]]
 - [[Platform Specific Features|Platform Specific Features]]
+- [[Framework Comparison|Framework Comparison]]
 
 ## Reference
 
