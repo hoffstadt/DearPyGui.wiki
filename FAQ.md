@@ -97,5 +97,5 @@ Currently there are 10 provided themes. However we will soon be adding a theme/s
 # Q&A: Community
 
 ### Q: How can I help?
-- Businesses: please reach out to `contact AT info@raylock.com` if you work in a place using Dear PyGui! We can discuss ways for your company to fund development via invoiced technical support, maintenance or sponsoring contacts. This is among the most useful thing you can do for Dear PyGui. With increased funding we can hire more people working on this project.
+- Businesses: please reach out to `jonathanhoffstadt AT yahoo.com` if you work in a place using Dear PyGui! We can discuss ways for your company to fund development via invoiced technical support, maintenance or sponsoring contacts. This is among the most useful thing you can do for Dear PyGui. With increased funding we can hire more people working on this project.
 - Individuals: you can support continued maintenance and development via PayPal donations.
