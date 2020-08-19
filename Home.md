@@ -10,6 +10,7 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 ## Wiki Pages
 
 - [[FAQ(Frequently Asked Questions)|FAQ]]
+- [[Fonts and Unicode|Fonts]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
 
