@@ -9,6 +9,7 @@
 | [How to get started?](#q-how-to-get-started) |
 | **Q&A: Usage** |
 | [How can I have multiple widgets with the same label/ID?](#q-how-can-i-have-multiple-widgets-with-the-same-id) |
+| [How can I make widgets share the same data?](#q-how-can-i-make-widgets-share-the-same-data) |
 | [How can I integrate DearPyGui with **pygame**?](#q-how-can-i-integrate-dearpygui-with-pygame) |
 | **Q&A: Concerns** |
 | [Can you reskin the look of Dear PyGui?](#q-can-you-reskin-the-look-of-dear-pygui) |
@@ -58,6 +59,17 @@ add_button("Play##foo2");  # Label = "Play",   ID = "Play##foo2"  // Different f
 
 ---
 
+### Q: How can I make widgets share the same data?
+
+You need to ensure the widgets share similar underlying data structures, for example the color picker and slider int 4. Next, you add the shared data to the data storage system and use the **data_source** keyword:
+```python
+add_data("Color Data", [255, 0, 0, 255])
+add_color_picker4("Widget 1", data_source="Color Data")
+add_slider_int4("Widget 2", data_source="Color Data")
+```
+
+---
+
 ### Q: How can I integrate DearPyGui with pygame?
 
 Simple. Although DearPyGui is technically not a IMGUI, it can still be used like one. Create the app like you normal would but instead of calling _start_dearpygui_, call **setup_dearpygui** before your event loop, **render_dearpygui_frame** inside your event loop, and **cleanup_dearpygui** after your event loop. You can then use DearPyGui to modify game state, for debugging, or anything else. In code:
@@ -91,12 +103,11 @@ cleanup_dearpygui()
 
 ### Q: Can you reskin the look of Dear PyGui?
 
-Currently there are 10 provided themes. Which can be accessed with ```set_theme(...)```. You can also use ```show_style_editor``` to create your own!
+Currently there are 10 provided themes. Which can be accessed with ```set_theme(...)```. You can also use ```show_style_editor()``` to create your own!
 
 ---
 
 # Q&A: Community
 
 ### Q: How can I help?
-- Businesses: please reach out to `jonathanhoffstadt AT yahoo.com` if you work in a place using Dear PyGui! We can discuss ways for your company to fund development via invoiced technical support, maintenance or sponsoring contacts. This is among the most useful thing you can do for Dear PyGui. With increased funding we can hire more people working on this project.
-- Individuals: you can support continued maintenance and development via PayPal donations.
+- Simple, sponsor us!
