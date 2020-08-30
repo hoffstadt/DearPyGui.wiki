@@ -30,14 +30,20 @@
 
 ### Q: How to get started?
 
-- Install Python 3.8.5 (32 or 64 bit is fine)
-- Assuming Python is on your PATH, pip install Dear PyGui by running `pip install dearpygui` in your terminal/command prompt.
+- Install 64 bit Python 3.8.5
+- For windows, run ```python -m pip3 install dearpygui```
+- For Linux/MacOS, run ```pip3 install dearpygui```
 
 ---
 
 # Q&A: Usage
 
 ### Q: How can I have multiple widgets with the same ID?
+
+- Most widgets have both a label and an ID. By default they are set to the same value (the value used when creating the widget). IDs need to be unique. If you need to change the label or would like multiple widgets to have the same label, use:
+```python
+set_label("Widget ID", "New label")
+```
 
 - Solving ID conflict in a simple/local context:
 When passing a label you can optionally specify extra ID information within string itself.
@@ -48,11 +54,6 @@ are going to be created:
 add_button("Play");        # Label = "Play",   ID = "Play"
 add_button("Play##foo1");  # Label = "Play",   ID = "Play##foo1"  // Different from above
 add_button("Play##foo2");  # Label = "Play",   ID = "Play##foo2"  // Different from above
-
-```
-- If you want to completely hide the label, but still need an ID:
-```python
-add_checkbox("##On");  # Label = "",       ID = "##On"   // No visible label, just a checkbox!
 ```
 
 ---
@@ -74,7 +75,7 @@ def modify_game(sender, data):
 setup_dearpygui()
 
 # event loop
-while True:
+while is_dearpygui_running():
 
     render_dearpygui_frame()
 
@@ -90,7 +91,7 @@ cleanup_dearpygui()
 
 ### Q: Can you reskin the look of Dear PyGui?
 
-Currently there are 10 provided themes. However we will soon be adding a theme/style system to allow users to change most aspects of Dear PyGui (colors and styles).
+Currently there are 10 provided themes. Which can be accessed with ```set_theme(...)```. You can also use ```show_style_editor``` to create your own!
 
 ---
 
