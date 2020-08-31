@@ -11,7 +11,7 @@ This list is incomplete and will need some work.
 | list box | ✅ | ✅ | ✅ | ✅ | 
 | input | ✅ | ✅ | ✅ | ✅ | 
 | slider | ✅ | ✅ | ✅ | ✅ | 
-| drag | ✅ | ❌  | ❌  | ❌  | 
+| drag | ✅ | ❌  | ✅  | ❌  | 
 | selectable | ✅ | ✅ | ✅ | ✅ | 
 | progress bar | ✅ | ✅ | ✅ | ✅ | 
 | tabs | ✅ | ✅ | ✅ | ✅ | 
