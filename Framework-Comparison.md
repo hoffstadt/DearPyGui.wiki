@@ -4,36 +4,36 @@ This list is incomplete and will need some work.
 
 | Widget| DearPyGui| Tkinter | PyQt | Kivy |
 |-------|----------|---------|------|------|
-| button | ✅ | ✅ |  | ✅ | 
-| checkbox| ✅ | ✅ |  | ✅ | 
-| radio button | ✅ | ✅ |  | ✅ | 
-| combo | ✅ | ✅ |  | ✅ | 
-| list box | ✅ | ✅ |  | ✅ | 
-| input | ✅ | ✅ |  | ✅ | 
-| slider | ✅ | ✅ |  | ✅ | 
+| button | ✅ | ✅ | ✅ | ✅ | 
+| checkbox| ✅ | ✅ | ✅ | ✅ | 
+| radio button | ✅ | ✅ | ✅ | ✅ | 
+| combo | ✅ | ✅ | ✅ | ✅ | 
+| list box | ✅ | ✅ | ✅ | ✅ | 
+| input | ✅ | ✅ | ✅ | ✅ | 
+| slider | ✅ | ✅ | ✅ | ✅ | 
 | drag | ✅ | ❌  | ❌  | ❌  | 
-| selectable | ✅ | ✅ |  | ✅ | 
-| progress bar | ✅ | ✅ |  | ✅ | 
-| tabs | ✅ | ✅ |  | ✅ | 
+| selectable | ✅ | ✅ | ✅ | ✅ | 
+| progress bar | ✅ | ✅ | ✅ | ✅ | 
+| tabs | ✅ | ✅ | ✅ | ✅ | 
 | collapsible header | ✅ | ❌ | ❌ | ❌ | 
-| text | ✅ | ✅ |  | ✅ | 
-| trees | ✅ | ✅ |  | ✅ | 
+| text | ✅ | ✅ | ✅ | ✅ | 
+| trees | ✅ | ✅ | ✅ | ✅ | 
 | canvas | ✅ | ✅ |  | ✅ | 
-| color editor | ✅ | ❌ |  |  | 
-| color picker | ✅ | ✅ |  |  | 
-| plot | ✅ | ❌  |  | ❌ | 
-| child windows | ✅ | ✅ |  |  | 
-| image | ✅ | ✅ |  | ✅ | 
-| multiline text | ✅ | ✅ |  |  | 
+| color editor | ✅ | ❌ | ✅ |  | 
+| color picker | ✅ | ✅ | ✅ |  | 
+| plot | ✅ | ❌  | ✅ | ❌ | 
+| child windows | ✅ | ✅ | ✅ |  | 
+| image | ✅ | ✅ | ✅ | ✅ | 
+| multiline text | ✅ | ✅ | ✅ |  | 
 | text editor | ✅ | ❌ |  | ❌ | 
-| menus | ✅ | ✅ |  | ❌ | 
-| popups | ✅ | ✅ |  |  | 
-| tooltips | ✅ | ✅ |  | ❌ | 
-| tables | ✅ | ✅ |  | ❌ | 
-| separator | ✅ | ✅ |  |  |
-| spin box | ✅ | ✅ |  |  |  
+| menus | ✅ | ✅ | ✅ | ❌ | 
+| popups | ✅ | ✅ | ✅ |  | 
+| tooltips | ✅ | ✅ | ✅ | ❌ | 
+| tables | ✅ | ✅ | ✅ | ❌ | 
+| separator | ✅ | ✅ | ✅ |  |
+| spin box | ✅ | ✅ | ✅ |  |  
 | switch | ❌ | ❌ |  | ✅ | 
-| bubble | ❌ | ❌ |  | ✅ | 
+| bubble | ❌ | ❌ | ✅ | ✅ | 
 
 ## Features
 
