@@ -13,6 +13,7 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 - [[Fonts and Unicode|Fonts]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
+- [[User Quotes|Quotes]]
 
 ## Reference
 
