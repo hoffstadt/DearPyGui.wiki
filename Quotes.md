@@ -13,6 +13,3 @@ _"I would like to say that Dear PyGui is excellent! I would like to thank the de
 _"Thanks a lot for this tool and beginner friendly documentation. You have hit the sweet spot of ease of learning, good aesthetics and features. Love how active it is here!_"
 <br>-mukesh0
 
-_"Thanks a lot for this tool and beginner friendly documentation. You have hit the sweet spot of ease of learning, good aesthetics and features. Love how active it is here!_"
-<br>-mukesh0
-
