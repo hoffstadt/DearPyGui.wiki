@@ -14,6 +14,7 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
 - [[User Quotes|Quotes]]
+- [[Context Manager Containers | Context Manager Containers]]
 
 ## Reference
 
