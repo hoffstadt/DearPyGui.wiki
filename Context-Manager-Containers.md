@@ -1,21 +1,20 @@
 ## Version 0.2
-We have added context managers as helpers for all container items. These containers include:
+We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.wrappers import *``` and include:
 
-* **add_window**            -> **_window_**
-* **add_menu_bar**          -> **_menu_bar_**
-* **add_menu**              -> **_menu_**
-* **add_child**             -> **_child_**
-* **add_collapsing_header** -> **_collapsing_header_**
-* **add_group**             -> **_group_**
-* **add_tab_bar**           -> **_tab_bar_**
-* **add_tab**               -> **_tab_**
-* **add_tree_node**         -> **_tree_node_**
-* **add_tooltip**           -> **_tooltip_**
-* **add_popup**             -> **_popup_**
+**Command**...............................**Context Manager**
+* **add_window**---------------**_window_**
+* **add_menu_bar**------------**_menu_bar_**
+* **add_menu**-----------------**_menu_**
+* **add_child**------------------**_child_**
+* **add_collapsing_header**---**_collapsing_header_**
+* **add_group**-----------------**_group_**
+* **add_tab_bar**---------------**_tab_bar_**
+* **add_tab**--------------------**_tab_**
+* **add_tree_node**------------**_tree_node_**
+* **add_tooltip**----------------**_tooltip_**
+* **add_popup**----------------**_popup_**
 
-They are accessed with ```from dearpygui.wrappers import *```.
-
-Benefits:
+### Benefits:
 1. These helpers automate closing the container (with **end()**)
 2. They make the code more readable.
 
