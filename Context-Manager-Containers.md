@@ -20,6 +20,7 @@ We have added context managers as helpers for all container items. They are acce
 
 ### Before:
 ```python
+from dearpygui.dearpygui import *
 
 add_window("Main")
 
@@ -46,12 +47,17 @@ add_simple_plot("A menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
 end()
 
 end()
+
+start_dearpygui()
 ```
 
 ---
 
 ### After:
 ```python
+from dearpygui.dearpygui import *
+from dearpygui.wrappers import *
+
 with window("Main"):
 
     with menu_bar("MenuBar"):
@@ -73,4 +79,6 @@ with window("Main"):
         with menu("Oddities"):
             add_button("A Button")
             add_simple_plot("A menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
+
+start_dearpygui()
 ```
