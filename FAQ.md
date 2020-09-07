@@ -78,11 +78,13 @@ from dearpygui.dearpygui import *
 
 # existing code
 
-# DearPyGui code
-add_button("Modify Game", callback="modify_game")
-
 def modify_game(sender, data):
     # modify something
+
+# DearPyGui code
+add_button("Modify Game", callback=modify_game)
+
+
 
 setup_dearpygui()
 
