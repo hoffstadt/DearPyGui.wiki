@@ -15,6 +15,12 @@ Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and c
 - [[Framework Comparison|Framework Comparison]]
 - [[User Quotes|Quotes]]
 - [[Context Manager Containers | Context Manager Containers]]
+- [[Building From Source | Building For Users]]
+
+## Contributors
+- Setting Up Your Environment
+- Basics
+- [[Building For Contributors | Building For Contributors]]
 
 ## Reference
 
