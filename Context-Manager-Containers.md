@@ -27,18 +27,18 @@ add_window("Main")
 add_menu_bar("MenuBar")
 
 add_menu("Themes")
-add_menu_item("Dark", callback = "ThemeCallback")
-add_menu_item("Light", callback = "ThemeCallback")
+add_menu_item("Dark", callback = ThemeCallback)
+add_menu_item("Light", callback = ThemeCallback)
 add_menu("Other Themes")
-add_menu_item("Purple", callback = "ThemeCallback")
-add_menu_item("Gold", callback = "ThemeCallback")
-add_menu_item("Red", callback = "ThemeCallback")
+add_menu_item("Purple", callback = ThemeCallback)
+add_menu_item("Gold", callback = ThemeCallback)
+add_menu_item("Red", callback = ThemeCallback)
 end()
 end()
 
 add_menu("Tools")
-add_menu_item("Show Logger", callback="show_logger")
-add_menu_item("Show About", callback="show_about")
+add_menu_item("Show Logger", callback = show_logger)
+add_menu_item("Show About", callback = show_about)
 end()
 
 add_menu("Oddities")
@@ -63,18 +63,18 @@ with window("Main"):
     with menu_bar("MenuBar"):
 
         with menu("Themes"):
-            add_menu_item("Dark", callback = "ThemeCallback")
-            add_menu_item("Light", callback = "ThemeCallback")
-            add_menu_item("Classic", callback = "ThemeCallback")
+            add_menu_item("Dark", callback = ThemeCallback)
+            add_menu_item("Light", callback = ThemeCallback)
+            add_menu_item("Classic", callback = ThemeCallback)
 
             with menu("Other Themes"):
-                add_menu_item("Purple", callback = "ThemeCallback")
-                add_menu_item("Gold", callback = "ThemeCallback")
-                add_menu_item("Red", callback = "ThemeCallback")
+                add_menu_item("Purple", callback = ThemeCallback)
+                add_menu_item("Gold", callback = ThemeCallback)
+                add_menu_item("Red", callback = ThemeCallback)
 
         with menu("Tools"):
-            add_menu_item("Show Logger", callback="show_logger")
-            add_menu_item("Show About", callback="show_about")
+            add_menu_item("Show Logger", callback = show_logger)
+            add_menu_item("Show About", callback = show_about)
 
         with menu("Oddities"):
             add_button("A Button")
