@@ -10,6 +10,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 - Add Node Editor
 - Add Memory Editor
 - Upgrade theming/coloring system
+- Texture modifications and creation
 
 ## Version 0.6
 - Open access to window draw list
