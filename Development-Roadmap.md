@@ -21,6 +21,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 
 ## Version 0.8
 - Add new/complete table API
+- GIF support
 
 ## Version 0.9
 - Integrate DPG with popular Python libraries (numpy, pandas, etc.)
