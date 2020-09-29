@@ -12,7 +12,7 @@ We have added context managers as helpers for all container items. They are acce
 * **add_tree_node**------------**_tree_node_**
 * **add_tooltip**----------------**_tooltip_**
 * **add_popup**----------------**_popup_**
-* **add_managed_columns**----------------**_managed_columns_**
+* **add_managed_columns**--**_managed_columns_**
 
 ### Benefits:
 1. These helpers automate closing the container (with **end()**)
