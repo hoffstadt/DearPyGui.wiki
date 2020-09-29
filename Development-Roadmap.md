@@ -1,10 +1,5 @@
 The roadmap below is subject to change but should give you an idea as we move towards **Version 1.0**. These do not list all features but the ones we know we for sure want to add.
 
-## Version 0.4
-- Complete plotting API
-- Split modules into _core_ and _simple_.
-- Add data/time widgets
-
 ## Version 0.5
 - Add Text Editing Widget
 - Add Node Editor
