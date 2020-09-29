@@ -1,5 +1,4 @@
-## Version 0.2
-We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.wrappers import *``` and include:
+We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.simple import *``` and include:
 
 **Command**...............................**Context Manager**
 * **add_window**---------------**_window_**
@@ -13,6 +12,7 @@ We have added context managers as helpers for all container items. They are acce
 * **add_tree_node**------------**_tree_node_**
 * **add_tooltip**----------------**_tooltip_**
 * **add_popup**----------------**_popup_**
+* **add_managed_columns**----------------**_managed_columns_**
 
 ### Benefits:
 1. These helpers automate closing the container (with **end()**)
@@ -20,7 +20,8 @@ We have added context managers as helpers for all container items. They are acce
 
 ### Before:
 ```python
-from dearpygui.dearpygui import *
+from dearpygui.core import *
+from dearpygui.simple import *
 
 add_window("Main")
 
@@ -55,8 +56,8 @@ start_dearpygui()
 
 ### After:
 ```python
-from dearpygui.dearpygui import *
-from dearpygui.wrappers import *
+from dearpygui.core import *
+from dearpygui.simple import *
 
 with window("Main"):
 
