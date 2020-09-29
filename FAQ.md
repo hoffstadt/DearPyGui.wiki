@@ -43,7 +43,7 @@
 
 - Most widgets have both a label and an ID. By default they are set to the same value (the value used when creating the widget). IDs need to be unique. If you need to change the label or would like multiple widgets to have the same label, use:
 ```python
-set_label("Widget ID", "New label")
+set_item_label("Widget ID", "New label")
 ```
 
 - Solving ID conflict in a simple/local context:
@@ -61,11 +61,11 @@ add_button("Play##foo2");  # Label = "Play",   ID = "Play##foo2"  // Different f
 
 ### Q: How can I make widgets share the same data?
 
-You need to ensure the widgets share similar underlying data structures, for example the color picker and slider int 4. Next, you add the shared data to the data storage system and use the **data_source** keyword:
+You need to ensure the widgets share similar underlying data structures, for example the color picker and slider int 4. Next, you add the shared data to the value storage system and use the **source** keyword:
 ```python
 add_data("Color Data", [255, 0, 0, 255])
-add_color_picker4("Widget 1", data_source="Color Data")
-add_slider_int4("Widget 2", data_source="Color Data")
+add_color_picker4("Widget 1", source="Color Data")
+add_slider_int4("Widget 2", source="Color Data")
 ```
 
 ---
@@ -74,7 +74,8 @@ add_slider_int4("Widget 2", data_source="Color Data")
 
 Simple. Although DearPyGui is technically not a IMGUI, it can still be used like one. Create the app like you normal would but instead of calling _start_dearpygui_, call **setup_dearpygui** before your event loop, **render_dearpygui_frame** inside your event loop, and **cleanup_dearpygui** after your event loop. You can then use DearPyGui to modify game state, for debugging, or anything else. In code:
 ```python
-from dearpygui.dearpygui import *
+from dearpygui.core import *
+from dearpygui.simple import *
 
 # existing code
 
