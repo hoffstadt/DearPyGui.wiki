@@ -63,14 +63,13 @@ add_button("Play##foo2");  # Label = "Play",   ID = "Play##foo2"  // Different f
 
 You need to ensure the widgets share similar underlying data structures, for example the color picker and slider int 4. Next, you add the shared data to the value storage system and use the **source** keyword:
 ```python
-add_data("Color Data", [255, 0, 0, 255])
 add_color_picker4("Widget 1", source="Color Data")
-add_slider_int4("Widget 2", source="Color Data")
+add_slider_float4("Widget 2", source="Color Data")
 ```
 
 ---
 
-### Q: How can I integrate DearPyGui with pygame?
+### Q: How can I integrate Dear PyGui with pygame?
 
 Simple. Although DearPyGui is technically not a IMGUI, it can still be used like one. Create the app like you normal would but instead of calling _start_dearpygui_, call **setup_dearpygui** before your event loop, **render_dearpygui_frame** inside your event loop, and **cleanup_dearpygui** after your event loop. You can then use DearPyGui to modify game state, for debugging, or anything else. In code:
 ```python
