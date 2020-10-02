@@ -22,7 +22,7 @@
 ### Q: Where is the documentation?
 
 **This library is poorly documented at the moment but this is being addressed**
-- Several standalone example applications are provided in the **Examples** folder.
+- Several standalone example applications are provided in the [**DearPyGui-Examples**](https://github.com/Pcothren/DearPyGui-Examples) repo.
 - The [Wiki](https://github.com/RaylockLLC/DearPyGui/wiki) has many resources and links.
 
 ----
