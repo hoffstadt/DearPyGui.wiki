@@ -21,7 +21,7 @@ The current options for custom glyph ranges:
 - japanese
 - chinese_full
 - chinese_simplified_common
-- cryillic
+- cyrillic
 - thai
 - vietnamese
 
