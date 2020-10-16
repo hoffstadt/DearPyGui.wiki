@@ -1,1 +1,1 @@
-DearPyGui: A GPU Accelerated Python GUI Framework
+Dear PyGui: A GPU Accelerated Python GUI Framework
