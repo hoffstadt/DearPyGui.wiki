@@ -1,10 +1,10 @@
-Welcome to the Dear PyGui wiki! Always in construction - feel free to edit and contribute!
+Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and contribute!
 
 ## Discussions
 
-- [Github Forum](https://github.com/RaylockLLC/DearPyGui/issues/) - for feature requests, bug reports, feedback, code snippets, etc. If you are experienced with Dear PyGui, please consider helping people and answering questions there!
-- [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using Dear PyGui. If you are experienced with Dear PyGui, please consider helping people and answering questions there! 
-- [Reddit](https://www.reddit.com/r/DearPyGui/)- if you have issues with running or using Dear PyGui. If you are experienced with Dear PyGui, please consider helping people and answering questions there! 
+- [Github Forum](https://github.com/RaylockLLC/DearPyGui/issues/) - for feature requests, bug reports, feedback, code snippets, etc. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there!
+- [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using _Dear PyGui_. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there! 
+- [Reddit](https://www.reddit.com/r/DearPyGui/)- if you have issues with running or using _Dear PyGui_. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there! 
 - It is better to use GitHub: questions and answers will be available to others and you can search for old questions. It is more likely you will receive a correct and detailed answer on GitHub.
 
 ## Wiki Pages
