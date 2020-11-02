@@ -31,7 +31,7 @@
 
 ### Q: How to get started?
 
-- Install 64 bit Python (3.7 or greater)
+- Install 64 bit Python (3.6 or greater)
 - For windows, run ```python -m pip3 install dearpygui```
 - For Linux/MacOS, run ```pip3 install dearpygui```
 
