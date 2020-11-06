@@ -8,6 +8,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [ ] Texture modifications and creation
 
 ## Version 0.7
+* [ ] Drawing API Make Over
 * [ ] Open access to window draw list
 * [ ] Upgrade font system
 
