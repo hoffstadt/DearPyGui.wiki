@@ -1,15 +1,15 @@
 The roadmap below is subject to change but should give you an idea as we move towards **Version 1.0**. These do not list all features but the ones we know we for sure want to add.
 
 ## Version 0.6
-* [ ] Add Text Editing Widget
-* [ ] Add Node Editor
-* [ ] Add Memory Editor
+* [ ] Drawing API Make Over
+* [ ] Open access to window draw list
 * [ ] Upgrade theming/coloring system
 * [ ] Texture modifications and creation
 
 ## Version 0.7
-* [ ] Drawing API Make Over
-* [ ] Open access to window draw list
+* [ ] Add Text Editing Widget
+* [ ] Add Node Editor
+* [ ] Add Memory Editor
 * [ ] Upgrade font system
 
 ## Version 0.8
