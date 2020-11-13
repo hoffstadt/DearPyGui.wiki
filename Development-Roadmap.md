@@ -4,7 +4,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [x] Drawing API Make Over
 * [x] Open access to window draw list
 * [ ] Upgrade theming/coloring system
-* [ ] Texture modifications and creation
+* [x] Texture modifications and creation
 
 ## Version 0.7
 * [ ] Add Text Editing Widget
