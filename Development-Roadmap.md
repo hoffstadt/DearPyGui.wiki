@@ -19,5 +19,5 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [ ] GIF support
 * [ ] Completed Documentation
 
-## Version 0.10
+## Version 0.1
 * [ ] Integrate DPG with popular Python libraries (numpy, pandas, etc.)
