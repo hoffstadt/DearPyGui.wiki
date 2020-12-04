@@ -11,7 +11,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [ ] Upgrade font system
 
 ## Version 0.8
-* [ ] Add Window Docking
+* [x] Add Window Docking
 * [ ] Add multiple viewports (windows only)
 
 ## Version 0.9
