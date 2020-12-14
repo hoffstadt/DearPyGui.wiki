@@ -1,9 +1,7 @@
 The roadmap below is subject to change but should give you an idea as we move towards **Version 1.0**. These do not list all features but the ones we know we for sure want to add.
 
-## Version 0.6 Lifetime
-* [ ] Simple Table Optimizations
-
 ## Version 0.7
+* [ ] Simple Table Optimizations
 * [ ] Upgrade theming/coloring system
 * [ ] Add Text Editing Widget
 * [ ] Add Node Editor
