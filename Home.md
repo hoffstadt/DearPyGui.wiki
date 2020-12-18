@@ -37,25 +37,20 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Value Storage System]]
+- [[Context Manager Containers | Context Manager Containers]]
+- [[Fonts and Unicode|Fonts]]
+- [[Building From Source | Building For Users]]
 
-
-## Wiki Pages
+## Resources
 
 - [[FAQ(Frequently Asked Questions)|FAQ]]
-- [[Fonts and Unicode|Fonts]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
 - [[User Quotes|Quotes]]
-- [[Context Manager Containers | Context Manager Containers]]
-- [[Building From Source | Building For Users]]
 - [[Development Roadmap | Development Roadmap ]]
+- [Documentation](https://hoffstadt.github.io/DearPyGui/)
 
 ## Contributor Tutorials
 - Setting Up Your Environment
 - Basics
 - [[Building For Contributors | Building For Contributors]]
-
-## Other References
-
-- [Documentation](https://hoffstadt.github.io/DearPyGui/)
-
