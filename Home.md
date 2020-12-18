@@ -8,6 +8,9 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 - It is better to use GitHub: questions and answers will be available to others and you can search for old questions. It is more likely you will receive a correct and detailed answer on GitHub.
 
 ## Tutorials
+- [[Using Widgets|Using Widgets]]
+- [[Logging|Logging]]
+- [[Primary Window|Primary Window]]
 - [[Developer Tools|Developer Tools]]
 
 ## Wiki Pages
