@@ -1,5 +1,3 @@
-![Dear PyGui Logo](https://github.com/hoffstadt/DearPyGui/blob/assets/newlogo.jpg?raw=true)
-
 Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and contribute!
 
 ## Discussions
