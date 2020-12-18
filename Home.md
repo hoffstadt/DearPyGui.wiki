@@ -33,6 +33,7 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 
 
 ## User Documentation
+
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Value Storage System]]
@@ -47,13 +48,14 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 - [[User Quotes|Quotes]]
 - [[Context Manager Containers | Context Manager Containers]]
 - [[Building From Source | Building For Users]]
+- [[Development Roadmap | Development Roadmap ]]
 
-## Contributors
+## Contributor Tutorials
 - Setting Up Your Environment
 - Basics
 - [[Building For Contributors | Building For Contributors]]
 
-## Reference
+## Other References
 
 - [Documentation](https://hoffstadt.github.io/DearPyGui/)
-- [[Development Roadmap | Development Roadmap ]]
+
