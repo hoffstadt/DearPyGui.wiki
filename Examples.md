@@ -12,7 +12,7 @@ Each example is linked to the source code on Github by clicking the GIF
 
 ## Window
 ---
-[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/window_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/widgets/window_example.py)
+[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/window_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/windows%20and%20containers/window_example.py)
 
 ## Button
 ---
@@ -72,7 +72,7 @@ Each example is linked to the source code on Github by clicking the GIF
 
 ## Data Storage
 ---
-[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/data_storage_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/tables/widgets/link_widget_value.py)
+[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/data_storage_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/widgets/link_widget_values.py)
 
 ## Render Callback
 ---
