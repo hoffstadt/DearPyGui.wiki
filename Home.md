@@ -8,16 +8,32 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 - It is better to use GitHub: questions and answers will be available to others and you can search for old questions. It is more likely you will receive a correct and detailed answer on GitHub.
 
 ## Tutorials
-- [[Creating Widgets | Creating Widgets]]
-- [[Using Widgets | Using Widgets]]
-- [[Widget Callbacks| Widget Callbacks]]
-- [[File and Directory Selector | File and Directory Selector]]
-- [[Menus | Menus]]
-- [[Value and Data Storage |Value and Data Storage]]
-- [[Runtime Adding and Deleting Widgets | Runtime Adding and Deleting Widgets]]
-- [[Logging | Logging]]
-- [[Primary Window | Primary Window]]
-- [[Developer Tools | Developer Tools]]
+
+- Basic
+  - [[Creating Widgets]]
+  - [[Using Widgets]]
+  - [[Widget Callbacks]]
+  - [[Logging]]
+  - [[Drawing API]]
+  - [[Primary Window]]
+  - [[Developer Tools]]
+
+- Widgets
+  - [[Plots]]
+  - [[Simple Table API]]
+  - [[File and Directory Selector]]
+  - [[Menus]]
+
+- Advanced
+  - [[Asynchronous Functions]]
+  - [[Inputs and Input Polling]]
+  - [[Delta Time and Internal Clock]]
+  - [[Value and Data Storage]]
+  - [[Runtime Adding and Deleting Widgets]]
+
+
+
+
 
 ## Wiki Pages
 
