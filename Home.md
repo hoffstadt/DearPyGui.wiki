@@ -7,6 +7,9 @@ Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and
 - [Reddit](https://www.reddit.com/r/DearPyGui/)- if you have issues with running or using _Dear PyGui_. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there! 
 - It is better to use GitHub: questions and answers will be available to others and you can search for old questions. It is more likely you will receive a correct and detailed answer on GitHub.
 
+## Tutorials
+- [[Developer Tools|Developer Tools]]
+
 ## Wiki Pages
 
 - [[FAQ(Frequently Asked Questions)|FAQ]]
