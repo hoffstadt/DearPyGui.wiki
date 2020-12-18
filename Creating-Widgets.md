@@ -66,7 +66,7 @@ from dearpygui.simple import *
 
 with window("Tutorial"):
     add_text("First created widget")
-    add_text("This is some text on window 2", parent="window 2")  # we can even specify the parent before it was created
+    add_text("This is some text on window 2", parent="window 2")  # we can even specify the parent before creation
     add_text("This is some text on child 1", parent="child 1")
 
 with window("window 1"):
