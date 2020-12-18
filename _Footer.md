@@ -1,3 +1,5 @@
+## Dear PyGui
+
  ### Sponsors
 
 * 🏆 [Dean Keinan](https://github.com/deankeinan) _Partner Sponsor_
