@@ -75,7 +75,7 @@ def on_render(sender, data):
     plot_data.append(sin(frame_count/30))
     set_value("plot_data", plot_data)
 
-with window("Tutorial"):
+with window("Tutorial", width=500, height=500):
     add_simple_plot("Simple Plot", source="plot_data", minscale=-1.0, maxscale=1.0, height=300)
     add_data("frame_count", 0)
     set_render_callback(on_render)
