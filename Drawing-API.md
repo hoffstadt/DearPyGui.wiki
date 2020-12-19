@@ -76,7 +76,7 @@ def on_render(sender, data):
 add_data("counter", 0)
 add_data("modifier", 2)
 
-with window("Tutorial"):
+with window("Tutorial", width=800, height=800):
     add_drawing("Drawing_1", width=700, height=700)
 
 set_render_callback(on_render)
