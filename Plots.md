@@ -112,7 +112,7 @@ def plot_callback(sender, data):
     clear_plot("Plot")
     add_line_series("Plot", "Cos", plot_datax, plot_datay, weight=2)
 
-with window("Tutorial"):
+with window("Tutorial", width=500, height=500):
     add_plot("Plot", height=-1)
     add_data("plot_datax", [])
     add_data("plot_datay", [])
