@@ -13,7 +13,7 @@ with window("Tutorial", width=500, height=500):
 start_dearpygui()
 ```
 
-Plots have much more functionality that simple plots. Plots use both the x and y coordinates. Plots must be created using add_plot command and then the data can bee added as either a line series or a scatter series. Features of plots are:
+Plots have much more functionality than simple plots. Plots use both the x and y coordinates. Plots must be created using add_plot command and then the data can bee added as either a line series or a scatter series. Features of plots are:
 
 * Click & Drag: to pan the plot
 * Click & Drag on Axis: to pan the plot in one direction
