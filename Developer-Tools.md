@@ -1,4 +1,4 @@
-_Dear PyGui_ constains several useful developer tools which we will utilize throughout the tutorials.
+_Dear PyGui_ constains several useful developer tools which can help debug _Dear PyGui_ applications. They can be seen below:
 
 ```python
 from dearpygui.core import *
