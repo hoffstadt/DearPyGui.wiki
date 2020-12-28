@@ -1,6 +1,6 @@
-Input Polling in Dear PyGui is done by calling the desired poll command within a function. The function must be set to a windows render callback for polling to occur when that window is active. Because the render callbacks are ran every frame Dear PyGui can poll between frames if a specified input is performed.
+_Dear PyGui_ allows inputs to be polled from within callbacks.
 
-A list of all the polling is as follows:
+A list of all the polling commands can be found here:
 
 * get_mouse_drag_delta()
 * get_mouse_pos()
@@ -23,7 +23,7 @@ A list of all the polling is as follows:
 * set_render_callback()
 * set_resize_callback()
 
-For information about a specific command see the [API Reference](https://hoffstadt.github.io/DearPyGui/api_docs.html).
+## Basic Example
 
 ```python
 from dearpygui.core import *
