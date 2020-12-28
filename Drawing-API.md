@@ -73,7 +73,6 @@ def on_render(sender, data):
     color2 = 255 - modifier*.8
     radius = 15 + modifier/2
     segments = round(35-modifier/10)
-    #draw_circle("Drawing_1", [xpos, ypos], radius, [color1, color3, color2, 255], segments=segments, tag="circle##dynamic")
     modify_draw_command("Drawing_1", "circle##dynamic", 
                         center=[xpos, ypos], radius=radius, color=[color1, color3, color2, 255], segments=segments)
     add_data("counter", counter)
@@ -87,6 +86,25 @@ with window("Tutorial", width=800, height=800):
     draw_circle("Drawing_1", [0, 0], 5, [255, 255, 255, 255], tag="circle##dynamic")
 
 set_render_callback(on_render)
+
+start_dearpygui()
+```
+
+## Viewport and Window
+
+You can also draw to a window by just using the windows name or you can draw to the viewport foreground or background using "##FOREGROUND" or "##BACKGROUND" after the application has started.
+
+```python
+from dearpygui.core import *
+from dearpygui.simple import *
+
+def draw(sender, data):
+    draw_circle("##FOREGROUND", [100, 100], 25, [255, 255, 255, 255])
+    draw_circle("##BACKGROUND", [200, 200], 25, [255, 255, 255, 255])
+
+with window("Tutorial", width=800, height=800):
+    draw_circle("Tutorial", [100, 100], 25, [255, 255, 255, 255])
+    add_button("Draw", callback=draw)
 
 start_dearpygui()
 ```
