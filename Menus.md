@@ -1,4 +1,4 @@
-A very important widget for GUI functionality is a Menu Bar. Menu bars are always displayed on the top of a window and have 3 main parts:
+The menu bar consists of the following components:
 
 * Menu Bar - The main menu ribbon
 * Menu - Drop down menus "sub-menus"
@@ -8,6 +8,8 @@ A very important widget for GUI functionality is a Menu Bar. Menu bars are alway
 Menus can be nested as necessary.
 
 Any widget can be added to a menu.
+
+## Basic Usage
 
 ```python
 from dearpygui.core import *
