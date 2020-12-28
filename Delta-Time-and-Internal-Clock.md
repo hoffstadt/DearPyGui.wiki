@@ -1,6 +1,6 @@
-Dear PyGui has a built in clock for checking total run time get_total_time which returns total run time in seconds
+_Dear PyGui_ has a built in clock for checking total run time. This value can be retrieved with `get_total_time` which returns total run time in seconds.
 
-Also using the command get_delta_time() we can check the time in between rendering frames in seconds.
+Also using the command `get_delta_time` we can check the time in between frames in seconds.
 
 ```python
 from dearpygui.core import *
