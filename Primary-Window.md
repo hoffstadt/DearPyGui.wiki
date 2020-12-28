@@ -1,4 +1,4 @@
-A window can be set as the primary window by using the primary_window keyword of start_dearpygui or using the set_primary_window command.
+The primary window fills the viewport and resizes with it. It will also always remain in the background of other windows. A window can be set as the primary window by using the **primary_window** keyword of `start_dearpygui` or using the `set_primary_window` command.
 
 ```python
 from dearpygui.core import *
