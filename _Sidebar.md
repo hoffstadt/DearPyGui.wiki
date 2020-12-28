@@ -14,6 +14,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Developer Tools]]
 
 - Widgets
+  - [[Simple Plots]]
   - [[Plots]]
   - [[Simple Table API]]
   - [[File and Directory Selector]]
