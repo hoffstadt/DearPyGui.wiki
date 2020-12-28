@@ -1,14 +1,16 @@
-With Dear PyGui you can dynamically add and delete any items at runtime. This can be done by using a callback to run the desired item's add_*** command and specifying the parent the item will belong to. By default the widget will be added to the MainWindow if there is no parent specified.
-By using the keyword before when adding a item you can control which item in the parent the new item will come before. Default will place the new widget at the end.
+With _Dear PyGui_ you can dynamically add and delete any items at runtime. This can be done by using a callback to run the desired item's `add_***` command and specifying the parent the item will belong to.
+By using the **before** keyword when adding a item you can control which item in the parent the new item will come before. Default will place the new widget at the end.
 
-In this example we used the "debug" developer tool to view the current state of the widgets. Go to the "App Item Layout" tab on the debug widget and this tab displays the state and properties of the App. clicking on the "MainWindow" tree item we can see the widgets currently displayed on the MainWindow. Try clicking the "Add/Delete" buttons on the main window and see the tree state change.
+## Adding Widgets
+
+In this example we used the "debug" developer tool to view the current state of the widgets. Go to the "App Item Layout" tab on the debug widget to display the state and properties of the App. Try clicking the "Add/Delete" buttons on the main window and see the tree state change.
 
 ```python
 from dearpygui.core import *
 from dearpygui.simple import *
 
 def add_buttons(sender, data):
-    add_button("New Button")
+    add_button("New Button", before="Delete Buttons")
     add_button("New Button 2", parent="Secondary Window")
 
 def delete_buttons(sender, data):
@@ -27,7 +29,9 @@ with window("Secondary Window"):
 start_dearpygui()
 ```
 
-When deleting a container the container and its children are deleted by default, unless the keyword children_only is set to True.
+## Deleting Widgets
+
+When deleting a container the container and its children are deleted by default, unless the keyword **children_only** is set to True.
 
 ```python
 from dearpygui.core import *
