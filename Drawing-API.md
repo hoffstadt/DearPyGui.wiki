@@ -1,6 +1,8 @@
-Dear PyGui has a low level drawing API that is well suited for primitive drawing, custom widgets or even dynamic drawings.
+_Dear PyGui_ has a low level drawing API that is well suited for primitive drawing, custom widgets or even dynamic drawings.
 
-The drawing is started by calling add_drawing then items can be added by calling their respective draw commands. The origin for the canvas is in the top left and the y axis points down.
+Drawing commands can be issued to a drawing widget, window, or the viewport.
+
+A drawing widget is created by calling `add_drawing` then items can be added by calling their respective draw commands. The origin for the drawing is in the top left and the y axis points down.
 
 ```python
 from dearpygui.core import *
@@ -15,12 +17,13 @@ draw_arrow("Drawing_1", [50, 70], [100, 65], [0, 200, 255], 1, 10)
 
 start_dearpygui()
 ```
+## Images
 
 Drawings can display images of types PNG, JPEG, or BMP. Images are drawn using draw_image
 
-Using the keywords "pmin" and "pmax" we can define the upper left and lower right area of the rectangle that the image will be draw onto the canvas. The image will scale to fit the specified area.
+Using the keywords **pmin** and **pmax** we can define the upper left and lower right area of the rectangle that the image will be draw onto the canvas. The image will scale to fit the specified area.
 
-With keywords "uv_min" and "uv_max" we can define a scalar number of what area on the image should be drawn to the canvas. The default of uv_min = [0,0] and uv_max = [1,1] will display the entire image while uv_min = [0,0] uv_max = [0.5,0.5] will only show the first quarter of the drawing.
+With keywords **uv_min** and **uv_max** we can define a scalar number of what area on the image should be drawn to the canvas. The default of uv_min = [0,0] and uv_max = [1,1] will display the entire image while uv_min = [0,0] uv_max = [0.5,0.5] will only show the first quarter of the drawing.
 
 To be able to demonstrate these features you must update the directory to that of an image on your computer, such as [SpriteMapExample.png](https://github.com/Pcothren/DearPyGui-Examples/blob/main/images/SpriteMapExample.png).
 
@@ -41,16 +44,17 @@ draw_image("Drawing_1", 'SpriteMapExample.png', [400, 400], pmax=[700, 50], uv_m
 start_dearpygui()
 ```
 
-Although drawings can be made dynamic by clearing and redrawing the entire thing a more efficient method is offered.
+## Modification
 
-To make a drawing dynamic we should use the tag keyword to tag the items we would like to redraw. Then simply call a draw command using the same tag. This will delete only that one item and redraw it with the new command.
+Although drawings can be made dynamic by clearing and recreating the entire draw list a more efficient method is offered.
+
+To make a drawing dynamic we can use the **tag** keyword to tag the items we would like to modify. Then simply call `modify_draw_command` using the same tag. This can be used to modify a single draw command.
 
 ```python
 from dearpygui.core import *
 from dearpygui.simple import *
 
 def on_render(sender, data):
-    clear_drawing("Drawing_1")
     counter = get_data("counter")
     counter += 1
     modifier = get_data("modifier")
@@ -69,7 +73,9 @@ def on_render(sender, data):
     color2 = 255 - modifier*.8
     radius = 15 + modifier/2
     segments = round(35-modifier/10)
-    draw_circle("Drawing_1", [xpos, ypos], radius, [color1, color3, color2, 255], segments=segments, tag="circle##dynamic")
+    #draw_circle("Drawing_1", [xpos, ypos], radius, [color1, color3, color2, 255], segments=segments, tag="circle##dynamic")
+    modify_draw_command("Drawing_1", "circle##dynamic", 
+                        center=[xpos, ypos], radius=radius, color=[color1, color3, color2, 255], segments=segments)
     add_data("counter", counter)
     add_data("modifier", modifier)
 
@@ -78,6 +84,7 @@ add_data("modifier", 2)
 
 with window("Tutorial", width=800, height=800):
     add_drawing("Drawing_1", width=700, height=700)
+    draw_circle("Drawing_1", [0, 0], 5, [255, 255, 255, 255], tag="circle##dynamic")
 
 set_render_callback(on_render)
 
