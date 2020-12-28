@@ -1,15 +1,17 @@
 DPG items can be broken down into :
 
 * regular items (i.e. inputs, buttons)
-* container items (ex. window, popup, tooltip, child)
+* container items (i.e. window, popup, tooltip, child)
 * layout items (i.e. group, next_column)
-* Items are added with their respective add_*** commands.
+* Items are added with their respective add_*** commands or context managers.
+
+***
 
 Every item must have a unique name. By default the name will become the label (if applicable). In the event that you would like to change the widget's label you may
-* Place a "##" trailing the name (ex. "displayed_name##unique_part") anything after the "##" will be hidden from the displayed name.
 * Use the label keyword which will display the label instead of the name for the item.
+* Place a "##" trailing the name (ex. "displayed_name##unique_part") anything after the "##" will be hidden from the displayed name.
 
-Some item names are auto generated for items without name arguments in the function. (i.e. same_line). However these have an optional name keyword which can be filled out if you need to reference the item at a later time.
+Some item names are auto generated for items without required name arguments in the function. (i.e. same_line). However, these have an optional name keyword which can be filled out if you need to reference the item at a later time.
 
 ```python
 from dearpygui.core import *
@@ -26,10 +28,13 @@ with window("Tutorial"):
 
 start_dearpygui() 
 ```
+
+***
+
 Container items are used to hold other items and are implemented by either
 
 * Starting the container with its add_*** function, then completing the container the end function.
-* Using dearpygui.simple and and the corresponding containers context manager (recommended method).
+* Using _dearpygui.simple_ and and the corresponding containers context manager (recommended method).
 
 When container items are "added", they are pushed onto the parent stack. Any item added after will belong to the parent on the top of the stack. When a container item is "ended" they are popped off the parent stack.
 
@@ -44,7 +49,7 @@ end()
 start_dearpygui() 
 ```
 
-dearpygui.simple's context managers automate calling the end function and allows for code folding and shows a hierarchy in the code itself.
+_dearpygui.simple_'s context managers automate calling the end function and allows for code folding and shows a hierarchy in the code itself.
 
 ```python
 from dearpygui.core import *
@@ -55,6 +60,8 @@ with window("Tutorial"):
 
 start_dearpygui() 
 ```
+
+***
 
 By default items are created in the order they are submitted.
 
