@@ -1,12 +1,14 @@
 Each input widget has a callback which is ran when the widget is interacted with.
 
-Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using set_item_callback as shown in the code below.
+Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
 
-Every callback applied to an item in Dear PyGui must take in a sender and data argument.
+***
 
-The sender argument is used by Dear PyGui to inform the callback which widget triggered the callback by sending the name.
+Every callback applied to an item in _Dear PyGui_ must take in a **sender** and **data** argument.
 
-The data argument is used by various standard callbacks to send additional data by specifying the callback callback_data.
+The **sender** argument is used by _Dear PyGui_ to inform the callback which widget triggered the callback by sending the name.
+
+The **data** argument is used by various standard callbacks to send additional data by specifying the callback **callback_data**.
 
 ```python
 from dearpygui.core import *
@@ -66,9 +68,11 @@ with window("Tutorial"):
 start_dearpygui() 
 ```
 
-Window type widgets have special callbacks that are triggered on events such as window resizing and window closing. The window specific callbacks can be applied to any window type widget. on_close will run the callback assigned to the keyword on window close and set_resize_callback will run on every resize of the container and can be set to any specific window by using the handler keyword, the default is the "MainWindow"
+***
 
-If you would like a callback to be ran every frame, you can use set_render_callback:
+Window type widgets have special callbacks that are triggered on events such as window resizing and window closing. The window specific callbacks can be applied to any window type widget. **on_close** will run the callback assigned to the keyword on window close and `set_resize_callback` will run on every resize of the container and can be set to any specific window by using the handler keyword, the default is the "MainWindow".
+
+If you would like a callback to be ran every frame, you can use `set_render_callback`:
 
 ```python
 from dearpygui.core import *
