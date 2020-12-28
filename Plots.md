@@ -1,19 +1,6 @@
-Dear PyGui has simple plots and plots both of which have the ability to be dynamic.
+Plots can be created using `add_plot` command. Once a plot is created, different types of "series" can be added.
 
-Simple plots take in a list and plot y-axis data against the number of items in the list. These can be line graphs or histograms and are demonstrated below:
-
-```python
-from dearpygui.core import *
-from dearpygui.simple import *
-
-with window("Tutorial", width=500, height=500):
-    add_simple_plot("Simpleplot1", value=[0.3, 0.9, 0.5, 0.3], height=300)
-    add_simple_plot("Simpleplot2", value=[0.3, 0.9, 2.5, 8.9], overlay="Overlaying", height=180, histogram=True)
-
-start_dearpygui()
-```
-
-Plots have much more functionality than simple plots. Plots use both the x and y coordinates. Plots must be created using add_plot command and then the data can bee added as either a line series or a scatter series. Features of plots are:
+## Tips
 
 * Click & Drag: to pan the plot
 * Click & Drag on Axis: to pan the plot in one direction
@@ -25,7 +12,7 @@ Plots have much more functionality than simple plots. Plots use both the x and y
 * Scroll Mouse Wheel on Axis: zooms only that axis
 * Toggle data sets on the legend to hide them
 
-Additionally a text point can be used to place floating text on the plot.
+## Basic Usage
 
 ```python
 from dearpygui.core import *
@@ -33,7 +20,6 @@ from dearpygui.simple import *
 from math import cos, sin
 
 def plot_callback(sender, data):
-    clear_plot("Plot")
 
     data1x = []
     data1y = []
@@ -58,32 +44,7 @@ with window("Tutorial"):
 start_dearpygui()
 ```
 
-Simple plots can be made dynamic by changing the value of the plot call with set_value. This is shown below:
-
-```python
-from dearpygui.core import *
-from dearpygui.simple import *
-from math import sin
-
-def on_render(sender, data):
-    frame_count = get_data("frame_count")
-    frame_count += 1
-    add_data("frame_count", frame_count)
-    plot_data = get_value("plot_data")
-    if len(plot_data) > 100:
-        plot_data.pop(0)
-    plot_data.append(sin(frame_count/30))
-    set_value("plot_data", plot_data)
-
-with window("Tutorial", width=500, height=500):
-    add_simple_plot("Simple Plot", source="plot_data", minscale=-1.0, maxscale=1.0, height=300)
-    add_data("frame_count", 0)
-    set_render_callback(on_render)
-
-start_dearpygui()
-```
-
-Plots also can be dynamic. Dynamic function can be applied as easy as clearing the plot and adding new data using a callback such as render or item's callback. set_value. This is shown below:
+You can update the series on a plot by either adding a series using the same name or by clearing the plot. This is shown below:
 
 ```python
 from dearpygui.core import *
@@ -109,7 +70,6 @@ def plot_callback(sender, data):
     add_data("plot_datay", plot_datay)
 
     # plotting new data
-    clear_plot("Plot")
     add_line_series("Plot", "Cos", plot_datax, plot_datay, weight=2)
 
 with window("Tutorial", width=500, height=500):
