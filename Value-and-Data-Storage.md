@@ -1,16 +1,18 @@
-When a new widget is added, a value is added to the value storage system. The identifier to this value is the name of the widget by default. You can override the identifier by using the source keyword. One of the benefits of doing this is to have multiple widgets control the same value.
+## Value Storage
 
-Values are retrieved from the value system using get_value.
+When a new widget is added, a value is added to the value storage system. The identifier to this value is the name of the widget by default. You can override the identifier by using the **source** keyword when adding a widget. One of the benefits of doing this is to have multiple widgets control the same value.
 
-Values can be changed manually using set_value.
+Values are retrieved from the value system using `get_value`.
+
+Values can be changed manually using `set_value`.
 
 For widgets of different value types to use the same value in the storage system the larger value must be created first.
 
-For example, when a input_float3 is created the value type stored is a [float, float, float]. A later created input_float2 could use the same source as the input_float3.
+For example, when a _input_float3_ is created the value type stored is a _[float, float, float]_. A later created _input_float2_ could use the same source as the _input_float3_.
 
-However, if the input_float2 was created first and then tried to share its' source with an input_float3 it would not work.
+However, if the _input_float2_ was created first and then tried to share its' source with an _input_float3_ it would not work.
 
-In order for the input_float3 and input_float2 to share the same source we can create the input_float3 needs to be created first. This is accomplished with add_value().
+In order for the _input_float3_ and _input_float2_ to share the same source we can create the _input_float3_ needs to be created first. This is accomplished with `add_value`.
 
 ```python
 from dearpygui.core import *
@@ -45,9 +47,9 @@ with window("Tutorial"):
 start_dearpygui()
 ```
 
-DPG provides general data for data storage also. With add_data we can pass in any Python item to be stored as a data item and accessed later with get_data("name")
+## Data Storage
 
-Remember you can store any Python object in data storage even custom data types.
+DPG provides general data for data storage also. With `add_data` we can pass in any Python item to be stored as a data item and accessed later with `get_data`.
 
 ```python
 from dearpygui.core import *
