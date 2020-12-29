@@ -10,6 +10,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 
 ## Version 0.8
 * [x] Add Window Docking
+* [ ] Add support for Raspberry Pi 4
 * [ ] Add multiple viewports (windows only)
 
 ## Version 0.9
