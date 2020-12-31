@@ -14,6 +14,7 @@ Thank you to all of our past and present supporters!
 * [Caden Bloxham](https://github.com/cubic-unit)
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
+* [Trinnik](https://github.com/Trinnik)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
