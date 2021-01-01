@@ -70,6 +70,10 @@ Each example is linked to the source code on Github by clicking the GIF
 ---
 [![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/plot_query_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/plots/plot_query_example.py)
 
+## Plot From CVS using Pandas
+---
+[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/cvs_to_plot_pandas.PNG)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/plots/cvs_to_plot_pandas.py)
+
 ## Data Storage
 ---
 [![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/data_storage_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/widgets/link_widget_values.py)
