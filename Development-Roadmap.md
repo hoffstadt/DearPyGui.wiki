@@ -7,6 +7,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [ ] Add Node Editor
 * [ ] Add Memory Editor
 * [ ] Upgrade font system
+* [ ] Expose Event System
 
 ## Version 0.8
 * [x] Add Window Docking
