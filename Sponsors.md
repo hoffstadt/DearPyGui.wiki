@@ -9,13 +9,13 @@ Thank you to all of our past and present supporters!
 ### 🏆 Partner
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
+* [Nikki Luzader](https://github.com/nikkiluzader)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cubic-unit)
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
-* [Nikki Luzader](https://github.com/nikkiluzader)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
