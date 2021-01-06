@@ -2,7 +2,7 @@ Each input widget has a callback which is ran when the widget is interacted with
 
 Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
 
-***
+## Callback Basics
 
 Every callback applied to an item in _Dear PyGui_ must take in a **sender** and **data** argument.
 
@@ -23,52 +23,32 @@ show_logger()  # we're going to use the logger here to show the result
 with window("Tutorial"):
     add_input_text("Input Text", default_value="Hello World!")
     add_button("Apply", callback=button_callback, callback_data=get_value("Input Text"))
-    add_button("Apply##2", tip="callback was set after item was created")
-    set_item_callback("Apply##2", callback=button_callback, callback_data=get_value("Input Text"))
 
 start_dearpygui() 
 ```
 
-We can use the callback to update the value of a Python variable each time the widget is interacted with. This is shown in the example below:
+## Callback Data
+In order to send data to the **data** keyword of your callback, you need to use the **callback_data** keyword when you create the widget. This can be any python object. 
+
+### Note
+* **If the _callback_data_ object is a callable, it will run and return the result each time the callback is ran**. (as of v0.6.122)
 
 ```python
 from dearpygui.core import *
 from dearpygui.simple import *
 
-def update_var(sender, data):
-    my_var = get_value("Input Checkbox")
-    log_debug(my_var)
-
-show_logger() # were going to use the logger here to show the result
+def callback(sender, data):
+    print(sender, "\t", data)
 
 with window("Tutorial"):
-    add_checkbox("Input Checkbox", callback=update_var)
+    add_input_text("Input")
+    add_button("Press me 1", callback=callback, callback_data=5) # simply sends value through
+    add_button("Press me 2", callback=callback, callback_data=lambda: get_value("Input")) # calls the lambda and sends result through
 
 start_dearpygui() 
 ```
 
-and again but using a more clever approach by utilizing sender:
-
-```python
-from dearpygui.core import *
-from dearpygui.simple import *
-
-def update_var(sender, data):
-    my_var = get_value(sender)
-    log_debug(my_var)
-
-
-show_logger() # were going to use the logger here to show the result
-
-with window("Tutorial"):
-    add_checkbox("Input Checkbox", callback=update_var)
-    add_input_text("Input Text", callback=update_var)
-    add_input_int("Input Int", callback=update_var)
-
-start_dearpygui() 
-```
-
-***
+## Render Callback
 
 Window type widgets have special callbacks that are triggered on events such as window resizing and window closing. The window specific callbacks can be applied to any window type widget. **on_close** will run the callback assigned to the keyword on window close and `set_resize_callback` will run on every resize of the container and can be set to any specific window by using the handler keyword, the default is the "MainWindow".
 
