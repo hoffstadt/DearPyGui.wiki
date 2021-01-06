@@ -8,6 +8,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [ ] Add Memory Editor
 * [ ] Upgrade font system
 * [ ] Expose Event System
+* [ ] Window Modes (Always on top, full screen, etc.)
 
 ## Version 0.8
 * [x] Add Window Docking
