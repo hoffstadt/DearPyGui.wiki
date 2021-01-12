@@ -6,11 +6,13 @@ Thank you to all of our past and present supporters!
 
 ## Current Supporters
 
+### 🏢 Corporate
+* [Tkachenko Igor](https://github.com/foozzi)
+
 ### 🏆 Partner
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
 * [Nikki Luzader](https://github.com/nikkiluzader)
-* [Tkachenko Igor](https://github.com/foozzi)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cubic-unit)
