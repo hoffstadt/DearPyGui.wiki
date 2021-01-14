@@ -22,7 +22,7 @@ show_logger()  # we're going to use the logger here to show the result
 
 with window("Tutorial"):
     add_input_text("Input Text", default_value="Hello World!")
-    add_button("Apply", callback=button_callback, callback_data=get_value("Input Text"))
+    add_button("Apply", callback=button_callback, callback_data="Some Data")
 
 start_dearpygui() 
 ```
