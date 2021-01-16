@@ -14,7 +14,7 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [x] Add Window Docking
 * [ ] Add support for Raspberry Pi 4
 * [ ] Add multiple viewports (windows only)
-* [ ] Thread pool Optimization
+* [x] Thread pool Optimization
 
 ## Version 0.9
 * [ ] Add new/complete table API
