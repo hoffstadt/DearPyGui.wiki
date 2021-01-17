@@ -35,11 +35,9 @@ from dearpygui.simple import *
 with window("Tutorial"):
     add_drawing("Drawing_1", width=700, height=700)
 
-draw_image("Drawing_1", 'SpriteMapExample.png', [0, 700], pmax=[200, 500], uv_min=[0, 0], uv_max=[1, 1], tag="image")
-draw_image("Drawing_1", 'SpriteMapExample.png', [0, 600], pmax=[200, 300], uv_min=[0, 0], uv_max=[1, 1])
-draw_image("Drawing_1", 'SpriteMapExample.png', [0, 500], pmax=[200, 100], uv_min=[0, 0], uv_max=[1, 1])
-draw_image("Drawing_1", 'SpriteMapExample.png', [400, 600], pmax=[600, 400], uv_min=[0, 0], uv_max=[0.5, 0.5])
-draw_image("Drawing_1", 'SpriteMapExample.png', [400, 400], pmax=[700, 50], uv_min=[0, 0], uv_max=[3.5, 2.5])
+draw_image("Drawing_1", 'SpriteMapExample.png', [0, 400], pmax=[200, 600], uv_min=[0, 0], uv_max=[1, 1], tag="image")
+draw_image("Drawing_1", 'SpriteMapExample.png', [400, 300], pmax=[600, 500], uv_min=[0, 0], uv_max=[0.5, 0.5])
+draw_image("Drawing_1", 'SpriteMapExample.png', [0, 0], pmax=[300, 300], uv_min=[0, 0], uv_max=[2.5, 2.5])
 
 start_dearpygui()
 ```
