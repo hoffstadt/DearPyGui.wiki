@@ -1,5 +1,5 @@
-# THIS ONLY APPLIES TO 0.6.X AND IS REMOVED IN 0.7
-# FOR 0.7, IT IS RECOMMENDED TO USE THE PYTHON _threading_ MODULE
+# THIS ONLY APPLIES TO 0.6.X AND IS REMOVED IN 0.6.126
+# FOR 0.6.126 AND GREATER, IT IS RECOMMENDED TO USE THE PYTHON _threading_ MODULE
 
 For calculations and callbacks that require extended time it can be useful to implement asynchronous functions or functions ran on separate threads. To do this simply call run_async_function.
 
