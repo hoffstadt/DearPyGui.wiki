@@ -1,5 +1,8 @@
 The roadmap below is subject to change but should give you an idea as we move towards **Version 1.0**. These do not list all features but the ones we know we for sure want to add.
 
+## ASAP
+* [ ] Add new/complete table API
+
 ## Version 0.7
 * [ ] Simple Table Optimizations
 * [ ] Upgrade theming/coloring system
@@ -14,9 +17,8 @@ The roadmap below is subject to change but should give you an idea as we move to
 * [x] Add Window Docking
 * [ ] Add support for Raspberry Pi 4
 * [ ] Add multiple viewports (windows only)
-* [x] Thread pool Optimization
+* [x] ~~Thread pool Optimization~~
 
 ## Version 0.9
-* [ ] Add new/complete table API
 * [ ] GIF support
 * [ ] Completed Documentation
