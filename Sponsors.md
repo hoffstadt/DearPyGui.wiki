@@ -1,3 +1,9 @@
+## How to fund us
+* [Github Sponsors](https://github.com/sponsors/hoffstadt)
+* [Open Collective](https://opencollective.com/DearPyGui)
+
+<a href="https://www.buymeacoffee.com/DearPyGui"><img src="https://img.buymeacoffee.com/button-api/?text=Buy us a coffee&emoji=&slug=DearPyGui&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff"></a>
+
 ### Software doesn't maintain itself
 
 Your contributions are keeping this project alive. The library is available under a free and permissive license, but continued maintenance and development are a full-time endeavor which we would like to sustain and grow. In addition to maintenance and stability there are many desirable features yet to be added.
