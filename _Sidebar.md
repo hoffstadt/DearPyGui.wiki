@@ -6,7 +6,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 * [[Sponsors]]
 * [[Glossary]]
 
-## User Tutorials
+## Tutorials
 
 - Basic
   - [[Creating Widgets]]
@@ -32,7 +32,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Runtime Adding and Deleting Widgets]]
 
 
-## User Documentation
+## Documentation
 
 - [[Item Configuration]]
 - [[Widget ID System]]
