@@ -8,9 +8,6 @@ Features include traditional GUI elements to display text, images and various co
 
 As a GUI toolkit, it is well suited for creating simple user interfaces to wrap basic command line interfaces as well as to developing complex and demanding graphical interfaces. It offers a solid framework for developing science, engineering, games, data science and other applications that require fast and interactive interfaces.
 
-## Sponsor
-If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors).
-
 ## How To Use The Docs
 If your ready to start using _Dear PyGui_ visit the [[Getting Started]].
 
@@ -25,3 +22,6 @@ Live Demo: A mostly complete showcase of Dear PyGui can be found by running the 
 ## Discussions
 - [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using _Dear PyGui_.
 - [Reddit](https://www.reddit.com/r/DearPyGui/)- if you have issues with running or using _Dear PyGui_. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there! 
+
+## Sponsor
+If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors).
