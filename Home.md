@@ -11,7 +11,7 @@ As a GUI toolkit, it is well suited for creating simple user interfaces to wrap 
 ## Sponsor
 If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors).
 
-## Resources
+## How To Use The Docs
 If your ready to start using _Dear PyGui_ visit the [[Getting Started]].
 
 Next consider looking through the Tutorial list on the sidebar!
