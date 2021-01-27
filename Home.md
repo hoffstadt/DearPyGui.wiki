@@ -1,4 +1,4 @@
-## Welcome
+## Introduction
 
 Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and contribute!
 
