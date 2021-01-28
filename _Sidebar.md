@@ -23,6 +23,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Simple Table API]]
   - [[File and Directory Selector]]
   - [[Menus]]
+  - [[Tooltips]]
 
 - Advanced
   - [[Asynchronous Functions]]
