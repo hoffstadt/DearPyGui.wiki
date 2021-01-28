@@ -24,6 +24,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[File and Directory Selector]]
   - [[Menus]]
   - [[Tooltips]]
+  - [[Popups]]
 
 - Advanced
   - [[Asynchronous Functions]]
