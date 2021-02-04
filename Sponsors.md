@@ -19,6 +19,7 @@ Thank you to all of our past and present supporters!
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
 * [Nikki Luzader](https://github.com/nikkiluzader)
+* [Ray Heasman](https://github.com/rheasman)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cubic-unit)
