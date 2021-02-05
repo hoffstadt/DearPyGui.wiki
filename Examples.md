@@ -82,10 +82,6 @@ Each example is linked to the source code on Github by clicking the GIF
 ---
 [![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/render_callback_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/special%20callbacks/render_callback.py)
 
-## Async Callback
----
-[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/async_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/special%20callbacks/async_example.py)
-
 ## Standard Dialogs
 ---
 [![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/dpg_standard_dialogs.PNG)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/logging%20and%20dpg%20standard%20dialogs/dpg_standard_dialog_examples.py)
