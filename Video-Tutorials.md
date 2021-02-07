@@ -77,7 +77,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 
 View all [video tutorials on Dear PyGui](https://www.youtube.com/playlist?list=PLcqt7R3y3elGh7zoj1-oyygzTh9j81hKV) by the core developers on YouTube.
 
-# Dear PyGui video tutorials by the community 
+## Dear PyGui video tutorials by the community 
 ### Creating a complete Python app with Dear PyGui ([YouTube](https://youtu.be/2RocXKPPx4o))
 Learn how to create a fully-functional Python app step by step! In this project, we will build a graphic user interface with the brand new Dear PyGui library! We will connect this interface to a Simple SMS Spam Filter, which we've built together in a previous project. We will learn how to display images, text, user input, buttons, and separators, as well as hiding widgets and "click" event callback functions. 
 
