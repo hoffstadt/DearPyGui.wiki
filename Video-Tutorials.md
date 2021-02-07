@@ -12,7 +12,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * Using a primary window so that the window matches the area of the viewport
 
 
-### Basics of callbacks
+### Basics of callbacks ([YouTube](https://youtu.be/5ci4oIzGXdI))
 * Callbacks are functions that are run when any action is taken on a certain widget.
 * If a widget supports it, there will be a keyword called callback and that can be any callable.
 * When using a callback, the keyword should not end with round brackets, e.g. (). The correct way to use a callback is: add_button("Press me", callback=func_name). The function func_name is called without ().
@@ -22,7 +22,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * Throughout the tutorial, the use of the built-in logger and documentation is demonstrated.
 * The callback can be changed during runtime using set_item_callback.
 
-### ID system and debug tool
+### ID system and debug tool ([YouTube](https://youtu.be/zcGWJjGSn-w))
 * The first argument of a widget is the ID.
 * The label defaults to the ID if no label is provided.
 * Widgets need unique IDs, but can share the same label. There are two ways to accomplish this.
@@ -34,7 +34,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * You can execute code at runtime using the debug tool.
 * Track the float values by log_debug(get_value('Float1##1'))
 
-### Parent stack system
+### Parent stack system ([YouTube](https://youtu.be/CVoArPhOLx4))
 * The parent stack is a collection of all containers in a GUI.
 * A window is a root item, meaning that it can't have a parent and doesn't need to look at the parent stack. A window is also a container. Because it is a container, a window gets added to the parent stack.
 * When an item is not a root item, it requires a parent. Every tab bar is added to the parent stack and to a container. A tab bar is a container itself as well. A tab is a child of tab bar, but it is also a container.
@@ -43,7 +43,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * A checkbox or (radio) button is part of a container, but not a container itself.
 * The simple module adds the context managers (e.g. 'with window' ). The with_ statements of the context managers automate the application of the end() statement, making the code easier to read.
 
-### Value Storage System
+### Value Storage System ([YouTube](https://youtu.be/b7gm0f5vYcc))
 * In many GUI's the widget's value is stored inside the widget.
 * In Dear PyGui, a key-value pair for each widget is stored in the value storage system. A key-value pair tracks the type of the value and the value itself. A widget's value can be retrieved and changed through the widget (by the user) and by the program.
 * Every widget has a keyword source, which by default is equal to the widget's name. If you specify the source, the widget will use that key instead to look up and change values in the value storage system. This allows several widgets to manipulate a single value.
@@ -51,7 +51,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * Pre-add a value with add_value if you are using multiple widgets of different types or sizes on a single key-value pair.
 * A code example is given to demonstrate the value storage system and its types and sizes.
 
-### Widget basics
+### Widget basics ([YouTube](https://youtu.be/tqETQz2As9g))
 * This tutorial shows how to use a number of widget types. Widget types include button, checkbox, label_text, input_int, drag_int, radio_button, combo, listbox and progress_bar widgets.
 * The use of the callback keyword of a widget is shown. For example, add_button('Press me', callback=callback_function).
 * The callback_function is called whenever that button is pressed. The callback always sends two arguments to the callback_function: sender and data. Sender is the name of the widget. The 'data' argument is often empty unless the widget has data to send or it is specified in the code. Nonetheless, the argument 'data' is always included.
@@ -60,12 +60,13 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * Many widgets have multi-component versions as well.
 * More complex use of widgets and multi-component widgets will be shown in future videos.
 
-### Tab bar, tabs, and tab button basics
+### Tab bar, tabs, and tab button basics ([YouTube](https://youtu.be/-NXf98oj70c))
 * Create a tab bar with the context manager from the simple module, e.g. with tab_bar('tb1') --> with tab('t1') --> add_button('b1').
 * You can add a callback to a tab_bar using with tab_bar('tb1', callback=callback).
 * You can add a button to a tab_bar using add_tab_button('+').
 * Tabs in a tab bar can be made reorderable by using the keyword reorderable=True on the tab_bar.
-* Smart tables
+
+### Smart tables ([YouTube](https://youtu.be/qL_zjinXTJk))
 * This is an elaborate tutorial on creating a smart, interactive table.
 * The table is created using managed_columns.
 * The widgets used in the table are add_text, add_input_text and add_input_float
@@ -76,7 +77,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 
 View all [video tutorials on Dear PyGui](https://www.youtube.com/playlist?list=PLcqt7R3y3elGh7zoj1-oyygzTh9j81hKV) by the core developers on YouTube.
 
-# Dear PyGui video tutorials by the community
+# Dear PyGui video tutorials by the community ([YouTube](https://youtu.be/2RocXKPPx4o))
 ### Creating a complete Python app with Dear PyGui
 Learn how to create a fully-functional Python app step by step! In this project, we will build a graphic user interface with the brand new Dear PyGui library! We will connect this interface to a Simple SMS Spam Filter, which we've built together in a previous project. We will learn how to display images, text, user input, buttons, and separators, as well as hiding widgets and "click" event callback functions. 
 
