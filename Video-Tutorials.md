@@ -82,7 +82,7 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * The modal keyword greys everything else out to draw attention to the popup.
 * To close the modal popup, it is necessary to add a button with a callback close_popup("popup1").
 
-### Experimental Windows Docking ([YouTube](https://www.youtube.com/watch?v=dVm2U6kZb7U)
+### Experimental Windows Docking ([YouTube](https://www.youtube.com/watch?v=dVm2U6kZb7U))
 * The docking feature enables the user to dock windows to each other and the viewport.
 * The docking feature is not documented yet (as of January 2021).
 * enable_docking() will enable experimental docking.
