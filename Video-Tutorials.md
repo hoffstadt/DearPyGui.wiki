@@ -66,6 +66,14 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * You can add a button to a tab_bar using add_tab_button('+').
 * Tabs in a tab bar can be made reorderable by using the keyword reorderable=True on the tab_bar.
 
+### Simple Plot & Tooltip - ([YouTube](https://youtu.be/G1l-rtMUlsI))
+* [Simple plot](https://github.com/hoffstadt/DearPyGui/wiki/Simple-Plots) is for plotting simple data. This is not to be confused with the more powerful and complex [Plots](https://github.com/hoffstadt/DearPyGui/wiki/Plots).
+* Create a basic histogram using add_simple_plot(“Plot 1”, value=[1, 4.3, 8, 9, 3], histogram=True). There are several keywords to customise the plot.
+* add_text(“Hover me”, tip=”A simple tooltip”). This simple tooltip is only for text. The [tooltip widget](https://github.com/hoffstadt/DearPyGui/wiki/Tooltips) is more powerful.
+* The tooltip widget is a container, i.e. context manager, just like ‘with window’ and ‘with group’. The widget basically acts as another window, so that it can contain any other widget, such as a graph. The example in the video shows how to embed a simple plot in a tooltip in two lines of code.
+* Note that the user cannot interact with the tooltip widget.
+
+
 ### Smart tables ([YouTube](https://youtu.be/qL_zjinXTJk))
 * This is an elaborate tutorial on creating a smart, interactive table.
 * The table is created using managed_columns.
