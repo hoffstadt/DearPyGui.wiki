@@ -73,6 +73,14 @@ The following video tutorials explain various aspects of Dear PyGui, which are o
 * The tooltip widget is a container, i.e. context manager, just like ‘with window’ and ‘with group’. The widget basically acts as another window, so that it can contain any other widget, such as a graph. The example in the video shows how to embed a simple plot in a tooltip in two lines of code.
 * Note that the user cannot interact with the tooltip widget.
 
+### Popups ([YouTube]( https://www.youtube.com/watch?v=paClQ6SewX8))
+* [Popups](https://github.com/hoffstadt/DearPyGui/wiki/Popups) require a parent. That may change in future versions of Dear PyGui.
+* A popup is a container, so it has a context manager (with popup:).
+* Popup is the only widget where the name is not the first argument.
+* By default, popups are set on the right-click. To change to left-click, add the keyword mousebutton=mvMouseButtonLeft.
+* Popups are a container and can contain any other widget, i.e. plots.
+* The modal keyword greys everything else out to draw attention to the popup.
+* To close the modal popup, it is necessary to add a button with a callback close_popup("popup1").
 
 ### Smart tables ([YouTube](https://youtu.be/qL_zjinXTJk))
 * This is an elaborate tutorial on creating a smart, interactive table.
