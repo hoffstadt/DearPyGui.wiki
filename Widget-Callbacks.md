@@ -1,10 +1,10 @@
-Each input widget has a callback which is ran when the widget is interacted with.
+Most widgets have a callback which is submitted to a **queue of callbacks** when the widget is interacted with.
 
 Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
 
 ## Callback Basics
 
-Every callback applied to an item in _Dear PyGui_ must take in a **sender** and **data** argument.
+Callbacks in _Dear PyGui_ typically take in a **sender** and **data** argument.
 
 The **sender** argument is used by _Dear PyGui_ to inform the callback which widget triggered the callback by sending the name.
 
