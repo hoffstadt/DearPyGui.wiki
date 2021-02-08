@@ -12,10 +12,8 @@ Thank you to all of our past and present supporters!
 
 ## Current Supporters
 
-### 🏢 Corporate
-* [Tkachenko Igor](https://github.com/foozzi)
-
 ### 🏆 Partner
+* [Tkachenko Igor](https://github.com/foozzi)
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
 * [Nikki Luzader](https://github.com/nikkiluzader)
