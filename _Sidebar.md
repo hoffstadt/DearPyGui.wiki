@@ -16,7 +16,6 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Drawing API]]
   - [[Primary Window]]
   - [[Developer Tools]]
-  - [[Video Tutorials]]
 
 - Widgets
   - [[Simple Plots]]
@@ -45,8 +44,8 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 - [[Building From Source | Building For Users]]
 
 ## Resources
-
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
+- [[Video Tutorials]]
 - [[Examples | Examples]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
