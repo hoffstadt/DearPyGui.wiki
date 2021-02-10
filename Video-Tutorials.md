@@ -1,6 +1,6 @@
 The following video tutorials explain various aspects of Dear PyGui, which are outlined per video below. The first section contains all videos by the core developers. The second section lists a great video by the community.
 
-### Introduction to Dear PyGui ([YouTube](https://www.youtube.com/embed/kkRXLrG5oMA))
+### Introduction to Dear PyGui ([YouTube](https://www.youtube.com/watch?v=kkRXLrG5oMA))
 
 * Dear PyGui is an extended Python wrapper around Dear ImGUI. Dear ImGUI is an Immediate Mode GUI (IMGUI) for real-time applications
 * While Dear ImGui uses the fast Immediate Mode in the background, it simulates a traditional retained mode GUI to the Python developer, which makes it easy to work with.
