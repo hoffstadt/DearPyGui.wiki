@@ -55,4 +55,5 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 ## Contributor Tutorials
 - Setting Up Your Environment
 - Basics
-- [[Building For Contributors | Building For Contributors]]
+- [[Building For Contributors]]
+- [[Building a Local Wheel]]
