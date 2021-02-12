@@ -46,3 +46,7 @@ with window("Tutorial"):
 
 start_dearpygui()
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/menus.PNG)
