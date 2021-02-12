@@ -24,6 +24,7 @@ Thank you to all of our past and present supporters!
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
+* [Anthony Doupe](https://github.com/Atlamillias)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
