@@ -17,6 +17,11 @@ draw_arrow("Drawing_1", [50, 70], [100, 65], [0, 200, 255], 1, 10)
 
 start_dearpygui()
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/drawing_api_1.PNG)
+
 ## Images
 
 Drawings can display images of types PNG, JPEG, or BMP. Images are drawn using draw_image
@@ -41,6 +46,10 @@ draw_image("Drawing_1", 'SpriteMapExample.png', [0, 0], pmax=[300, 300], uv_min=
 
 start_dearpygui()
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/drawing_api_2.PNG)
 
 ## Modification
 
