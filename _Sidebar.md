@@ -41,7 +41,6 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 - [[Value Storage System]]
 - [[Context Manager Containers | Context Manager Containers]]
 - [[Fonts and Unicode|Fonts]]
-- [[Building From Source | Building For Users]]
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
