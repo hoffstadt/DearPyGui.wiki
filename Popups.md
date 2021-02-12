@@ -17,6 +17,10 @@ with window("Tutorial"):
 start_dearpygui()
 ```
 
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/popups1.PNG)
+
 Mouse Button options include:
 * _mvMouseButton_Right_
 * _mvMouseButton_Left_
@@ -39,3 +43,7 @@ with window("Tutorial"):
 
 start_dearpygui()
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/popup2.PNG)
