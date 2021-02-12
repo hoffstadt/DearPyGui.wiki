@@ -44,6 +44,11 @@ with window("Tutorial"):
 start_dearpygui()
 ```
 
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/plots.PNG)
+
+
 You can update the series on a plot by either adding a series using the same name or by clearing the plot. This is shown below:
 
 ```python
