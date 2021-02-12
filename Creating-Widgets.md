@@ -29,6 +29,10 @@ with window("Tutorial"):
 start_dearpygui() 
 ```
 
+Result:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/creating_widgets_1.PNG)
+
 ***
 
 Container items are used to hold other items and are implemented by either
@@ -61,31 +65,6 @@ with window("Tutorial"):
 start_dearpygui() 
 ```
 
-***
+Result:
 
-By default items are created in the order they are submitted.
-
-However, items can be added out of order by specifying a parent container. Using the parent keyword will insert the widget at the end of the parent's child list. If you would like to insert it somewhere else, use before in combination with parent keyword to place the item before another item in the child list.
-
-```python
-from dearpygui.core import *
-from dearpygui.simple import *
-
-with window("Tutorial"):
-    add_text("First created widget")
-    add_text("This is some text on window 2", parent="window 2")  # we can even specify the parent before creation
-    add_text("This is some text on child 1", parent="child 1")
-
-with window("window 1"):
-    with child("child 1"):
-        add_checkbox("Checkbox")                              # this is a input item added inside of the child
-
-add_checkbox("Last created widget", parent="MainWindow", before="First created widget")
-add_checkbox("Last created widget 2", parent="child 1", before="Checkbox")
-
-# empty window
-with window("window 3"): # simple
-    pass
-
-start_dearpygui()
-```
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/creating_widgets_2.PNG)
