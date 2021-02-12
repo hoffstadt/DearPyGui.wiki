@@ -35,3 +35,7 @@ with window("Tutorial", width=500, height=500):
 
 start_dearpygui()
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/simple_plots.PNG)
