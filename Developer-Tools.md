@@ -12,3 +12,7 @@ show_logger()
 
 start_dearpygui() 
 ```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/developer_tools.PNG)
