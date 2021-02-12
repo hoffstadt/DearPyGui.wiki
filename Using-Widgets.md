@@ -14,3 +14,6 @@ with window("Tutorial"):
 
 start_dearpygui()
 ```
+Result:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/using_widgets_1.PNG)
