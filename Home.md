@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github.com/hoffstadt/DearPyGui/blob/assets/newlogo.jpg?raw=true" alt="Dear PyGui">
+</div>
+
 ## Introduction
 
 Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and contribute!
@@ -25,3 +29,7 @@ Live Demo: A mostly complete showcase of Dear PyGui can be found by running the 
 
 ## Sponsor
 If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors).
+
+<div align="center">
+  <img src="https://github.com/hoffstadt/DearPyGui/blob/assets/linuxthemes.PNG?raw=true" alt="Dear PyGui">
+</div>
