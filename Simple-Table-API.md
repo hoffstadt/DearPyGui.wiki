@@ -52,6 +52,10 @@ with window("Tutorial"):
 
 start_dearpygui()
 ```
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/simple_tables.PNG)
+
 
 Tables cells are selectable. This means that we can apply a callback to the table and retrieve which cell was selected through the sender and even get the text inside the cell.
 
