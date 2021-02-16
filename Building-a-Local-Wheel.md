@@ -1,5 +1,5 @@
 ## Note
-This currently uses the embedded Python used for development to build the library and thus the wheel is only built for the most recent version of Python (3.9).
+This currently uses the embedded Python (Windows/Mac) used for development to build the library and thus the wheel is only built for the most recent version of Python (3.9). Under Linux this use system Python3 or Python3 that can be found by system cmake to build the library, so it's build for your Python3 version.
 
 ## Windows
 **Requirements**
@@ -39,4 +39,23 @@ or for the new Arm processors (not tested):
 chmod +x BuildLocalWheelMacArm.sh
 ./BuildLocalWheelMacM1.sh
 ```
-4. Wheel will be found in the newly created _dist_ folder
+3. Wheel will be found in the newly created _dist_ folder
+
+## Linux
+**Requirements**
+- [_git_](https://git-scm.com/)
+- [cmake](https://cmake.org/download/) (installed as a command line tool)
+- build-essential under debian/ubuntu or sudo yum groupinstall "Development Tools" in Fedora, Centos or Redhat
+- python3-dev under debian/ubuntu or python3-devel in Fedora, Centos or Redhat
+
+Instructions:
+1. From within a local directory, enter the following bash commands:
+```
+git clone --recursive https://github.com/hoffstadt/DearPyGui
+```
+2. From the terminal, enter the  _Scripts_ folder and run the following bash commands:
+```bash
+chmod +x BuildLocalWheelLinux.sh
+./BuildLocalWheelLinux.sh
+```
+3. Wheel will be found in the newly created _dist_ folder
