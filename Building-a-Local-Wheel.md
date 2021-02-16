@@ -1,5 +1,5 @@
 ## Note
-This currently uses the embedded Python (Windows/Mac) used for development to build the library and thus the wheel is only built for the most recent version of Python (3.9). Under Linux this use system Python3 or Python3 that can be found by system cmake to build the library, so it's build for your Python3 version.
+This currently uses the embedded Python (Windows/Mac) used for development to build the library and thus the wheel is only built for the most recent version of Python (3.9). Under Linux this use system Python3 or Python3 that can be found by system cmake to build the library, so it's built for your Python3 version.
 
 ## Windows
 **Requirements**
@@ -14,8 +14,8 @@ Instructions:
 ```
 git clone --recursive https://github.com/hoffstadt/DearPyGui
 ```
-3. Open the _Scripts_ folder and run the _BuildLocalWheelWindows.bat_ file.
-4. Wheel will be found in the newly created _dist_ folder
+2. Open the _Scripts_ folder and run the _BuildLocalWheelWindows.bat_ file.
+3. Wheel will be found in the newly created _dist_ folder
 
 ## MacOS
 **Requirements**
