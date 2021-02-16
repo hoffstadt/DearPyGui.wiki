@@ -25,6 +25,7 @@ Thank you to all of our past and present supporters!
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
 * [Anthony Doupe](https://github.com/Atlamillias)
+* [Derek Barker](https://github.com/LordOdin)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
@@ -38,7 +39,6 @@ Thank you to all of our past and present supporters!
 
 ### ❤️ Supporter
 * [Jan Kolda](https://github.com/jendakolda)
-* [Derek Barker](https://github.com/LordOdin)
 * [Georg Auer](https://github.com/Georg-Auer)
 * [Alex Davies](https://github.com/traverseda)
 * [Sepehr Ghavam](https://github.com/robot-love)
