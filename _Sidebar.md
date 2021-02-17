@@ -28,7 +28,6 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Node Editor]]
 
 - Advanced
-  - [[Asynchronous Functions]]
   - [[Inputs and Input Polling]]
   - [[Delta Time and Internal Clock]]
   - [[Value and Data Storage]]
