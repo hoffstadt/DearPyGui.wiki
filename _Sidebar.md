@@ -25,6 +25,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
   - [[Menus]]
   - [[Tooltips]]
   - [[Popups]]
+  - [[Node Editor]]
 
 - Advanced
   - [[Asynchronous Functions]]
