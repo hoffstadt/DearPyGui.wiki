@@ -11,7 +11,7 @@ A Node Editor presents an editable schematic or graph, displaying nodes and the 
 4. **Links** - the connections between attributes
 
 ## Regular usage
-You must first create a node editor, followed by nodes which contains attributes. Attributes can contain and _Dear PyGui_ widgets. Below is a basic example. You can grab an output pin and connect it to an input pin. You can detach a link by **ctrl** clicking and dragging the link away.
+You must first create a node editor, followed by nodes which contains attributes. Attributes can contain any _Dear PyGui_ widgets. Below is a basic example. You can grab an output pin and connect it to an input pin. You can detach a link by **ctrl** clicking and dragging the link away.
 ```python
 with node_editor("Node Editor"):
 
