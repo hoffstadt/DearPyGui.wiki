@@ -59,3 +59,28 @@ chmod +x BuildLocalWheelLinux.sh
 ./BuildLocalWheelLinux.sh
 ```
 3. Wheel will be found in the newly created _dist_ folder
+
+## Raspberry Pi 4
+This is not well tested. You must ensure your device is in "Legacy" mode in raspi-config.
+**Requirements**
+- [_git_](https://git-scm.com/)
+- [cmake](https://cmake.org/download/) (installed as a command line tool)
+- build-essential under debian/ubuntu or sudo yum groupinstall "Development Tools" in Fedora, Centos or Redhat
+- libglu1-mesa-dev
+- libgl1-mesa-dev
+- libxrandr-dev
+- libxinerama-dev
+- libxcursor-dev
+- libxi-dev
+
+Instructions:
+1. From within a local directory, enter the following bash commands:
+```
+git clone --recursive https://github.com/hoffstadt/DearPyGui
+```
+2. From the terminal, enter the  _Scripts_ folder and run the following bash commands:
+```bash
+chmod +x BuildLocalWheelRPi.sh
+./BuildLocalWheelRPi.sh
+```
+3. Wheel will be found in the newly created _dist_ folder
