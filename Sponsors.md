@@ -18,6 +18,7 @@ Thank you to all of our past and present supporters!
 * [何凌锋](https://github.com/Hedaozi)
 * [Nikki Luzader](https://github.com/nikkiluzader)
 * [Ray Heasman](https://github.com/rheasman)
+* [Marco Studer](https://github.com/Mstpyt)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cubic-unit)
