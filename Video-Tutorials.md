@@ -108,5 +108,12 @@ View all [video tutorials on Dear PyGui](https://www.youtube.com/playlist?list=P
 ### Creating a complete Python app with Dear PyGui ([YouTube](https://youtu.be/2RocXKPPx4o))
 Learn how to create a fully-functional Python app step by step! In this project, we will build a graphic user interface with the brand new Dear PyGui library! We will connect this interface to a Simple SMS Spam Filter, which we've built together in a previous project. We will learn how to display images, text, user input, buttons, and separators, as well as hiding widgets and "click" event callback functions. 
 
+## Applications developed with Dear PyGui 
+### Python Digital Phosphor Display with RTLSDR ([YouTube](https://www.youtube.com/watch?v=GPoQYTfQMxw))
+This video demonstrates an Intensity graded FFT or Python Digital Phosphor Display by Thomas Schucker. The accompanying [blog post](https://teaandtechtime.com/python-digital-phosphor-display-with-dearpygui/) shows how to create a this dynamic graph. The code can be downloaded from the [Github repo](https://github.com/Tschucker/Python-Digital-Phosphor-Display).
+
+![Python Digital Phospor GUI](https://raw.githubusercontent.com/Tschucker/Python-Digital-Phosphor-Display/main/images/py_digital_phosphor_gui.png)
+
+
 ### About Dear PyGui
 Dear PyGui is a [user-friendly, flexible, powerful and cross-platform GUI framework for Python](https://github.com/hoffstadt/DearPyGui). It supports the creation of apps on Windows, Linux and MacOS. As an extended wrapping of Dear ImGui, Dear PyGui is highly performant. While is primarily written in C/C++ and uses your GPU for renderering, the Python API for Dear PyGui is presented to the developer in a clean and accessible manner.
