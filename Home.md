@@ -17,7 +17,7 @@ If you're ready to start using _Dear PyGui_ visit the [[Getting Started]].
 
 Next consider looking through the Tutorial list on the sidebar!
 
-Internal Documentation: Run the `show_documentation` command from within the library to view an reference guide.
+Internal Documentation: Run the `show_documentation` command from within the library to view the reference guide.
 
 Live Demo: A mostly complete showcase of Dear PyGui can be found by running the `show_demo` command in the dearpygui.demo module.
 
