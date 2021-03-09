@@ -47,6 +47,7 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
 - [[Video Tutorials]]
 - [[Examples | Examples]]
+- [[Apps made with Dear PyGui]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [[Framework Comparison|Framework Comparison]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
