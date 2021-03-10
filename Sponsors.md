@@ -28,6 +28,7 @@ Thank you to all of our past and present supporters!
 * [Anthony Doupe](https://github.com/Atlamillias)
 * [Derek Barker](https://github.com/LordOdin)
 * [Barney Mannerings](https://github.com/barnabee)
+* [Leron Gray](https://github.com/daddycocoaman)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
