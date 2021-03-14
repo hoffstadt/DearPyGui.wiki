@@ -8,6 +8,8 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 
 ## Tutorials
 
+- [[Getting Started]]
+
 - Basic
   - [[Creating Widgets]]
   - [[Using Widgets]]
@@ -54,7 +56,5 @@ Dear PyGui: A GPU Accelerated Python GUI Framework
 - [API Documentation](https://hoffstadt.github.io/DearPyGui/)
 
 ## Contributor Tutorials
-- Setting Up Your Environment
-- Basics
 - [[Building For Contributors]]
 - [[Building a Local Wheel]]
