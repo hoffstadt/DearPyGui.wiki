@@ -2,7 +2,7 @@
 
 Dear PyGui: A GPU Accelerated Python GUI Framework
 
-* [[Wiki Home | Home]]
+* [[Home]]
 * [[Sponsors]]
 * [[Glossary]]
 
