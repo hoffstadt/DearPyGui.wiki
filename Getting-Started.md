@@ -12,7 +12,7 @@ When compared with other Python GUI libraries Dear PyGui is unique with:
 
 * GPU Rendering
 * Simple built-in Asynchronous function support
-* Complete theme and sytle control
+* Complete theme and style control
 * Simple built-in logging window
 * 70+ widgets with hundreds of widget combinations
 * Detailed documentation, examples and unparalleled support
