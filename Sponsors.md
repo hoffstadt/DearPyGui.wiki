@@ -29,6 +29,7 @@ Thank you to all of our past and present supporters!
 * [Derek Barker](https://github.com/LordOdin)
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
+* [RB Blackstone](https://github.com/RBBlackstone)
 
 ### 🥈 Silver
 * [Dick Kluis](https://github.com/dkluis)
