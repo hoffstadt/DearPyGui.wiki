@@ -47,7 +47,7 @@ with window("Tutorial"):
 start_dearpygui()
 ```
 
-## Data Storage
+## Data Storage (REMOVED IN 0.7)
 
 DPG provides general data for data storage also. With `add_data` we can pass in any Python item to be stored as a data item and accessed later with `get_data`.
 
