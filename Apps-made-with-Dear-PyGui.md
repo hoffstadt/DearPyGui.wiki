@@ -1,5 +1,11 @@
 The following apps have been developed with Dear PyGui, a fast and easy to use Python GUI library.
 
+### Drawing app
+
+A simple drawing app that draws straight and dotted lines, rectangles, Bézier curves, freehand, circles and arrows. It offers the ability to undo/redo, save and open files and even has light/dark mode options. Check out the code in the [Github repo](https://github.com/RahulShagri/SimpleDrawing-Desktop-App).
+
+![SimpleDrawingApp](https://github.com/RahulShagri/SimpleDrawing-Desktop-App/blob/main/readme_demo/demo_gif.gif)
+
 ### Planar Truss Element FEM Solver
 
 This solver can be used to analyse planar (2 dimensional) truss element structures made of 1D bar elements connected at various nodes that include movement constraints and 1D forces acting at the nodes. A more detailed explanation and the source code can be found in the [Github repo](https://github.com/RahulShagri/Planar-Truss-Element-FEM-Solver).
