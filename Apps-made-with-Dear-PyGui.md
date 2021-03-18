@@ -4,7 +4,7 @@ The following apps have been developed with Dear PyGui, a fast and easy to use P
 
 A simple drawing app that draws straight and dotted lines, rectangles, Bézier curves, freehand, circles and arrows. It offers the ability to undo/redo, save and open files and even has light/dark mode options. Check out the code in the [Github repo](https://github.com/RahulShagri/SimpleDrawing-Desktop-App).
 
-![SimpleDrawingApp](https://github.com/RahulShagri/SimpleDrawing-Desktop-App/blob/main/readme_demo/demo_gif.gif)
+[![SimpleDrawingApp](https://github.com/RahulShagri/SimpleDrawing-Desktop-App/blob/main/readme_demo/demo_gif.gif)](https://github.com/RahulShagri/SimpleDrawing-Desktop-App)
 
 ### Planar Truss Element FEM Solver
 
