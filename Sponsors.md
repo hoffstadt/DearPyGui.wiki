@@ -16,7 +16,7 @@ Thank you to all of our past and present supporters!
 * [Tkachenko Igor](https://github.com/foozzi)
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
-* [Nikki Luzader](https://github.com/nikkiluzader)
+* [Anthony Doupe](https://github.com/Atlamillias)
 * [Ray Heasman](https://github.com/rheasman)
 * [Marco Studer](https://github.com/Mstpyt)
 
@@ -25,7 +25,6 @@ Thank you to all of our past and present supporters!
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
-* [Anthony Doupe](https://github.com/Atlamillias)
 * [Derek Barker](https://github.com/LordOdin)
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
