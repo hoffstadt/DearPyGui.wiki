@@ -1,4 +1,4 @@
-The following apps have been developed with Dear PyGui, a fast and easy to use Python GUI library.
+The following apps have been developed with Dear PyGui by various developers. Dear PyGui is a fast and easy to use Python GUI library.
 
 ### Drawing app
 
@@ -13,7 +13,10 @@ This solver can be used to analyse planar (2 dimensional) truss element structur
 [![Solver Step 3](https://raw.githubusercontent.com/RahulShagri/Planar-Truss-Element-FEM-Solver/main/instruction_gifs/Step_3.gif)](https://github.com/RahulShagri/Planar-Truss-Element-FEM-Solver)
 
 
-***
+### Analytic Stopwatch
+The analytic stopwatch is a small python utility app by ErinMyLungs that has been designed for time-tracking. The code can be found in the [Github repository](https://github.com/ErinMyLungs/AnalyticStopwatch).
+
+[![Clock Puncher](https://raw.githubusercontent.com/ErinMyLungs/AnalyticStopwatch/master/repo_resources/clockpuncher.gif)](https://github.com/ErinMyLungs/AnalyticStopwatch)
 
 
 ### Python Digital Phosphor Display with RTLSDR ([YouTube](https://www.youtube.com/watch?v=GPoQYTfQMxw))
