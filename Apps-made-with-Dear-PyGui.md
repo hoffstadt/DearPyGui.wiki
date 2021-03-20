@@ -14,7 +14,7 @@ This solver can be used to analyse planar (2 dimensional) truss element structur
 
 
 ### Analytic Stopwatch
-The analytic stopwatch is a small python utility app by ErinMyLungs that has been designed for time-tracking. The code can be found in the [Github repository](https://github.com/ErinMyLungs/AnalyticStopwatch).
+The analytic stopwatch is a small python utility app by ErinMyLungs that has been designed for time-tracking. The code can be found in the [Github repository](https://github.com/ErinMyLungs/AnalyticStopwatch). ErinMyLungs has also created a [few tutorials incorporating Dear PyGui](https://www.isuckatcoding.net/).
 
 [![Clock Puncher](https://raw.githubusercontent.com/ErinMyLungs/AnalyticStopwatch/master/repo_resources/clockpuncher.gif)](https://github.com/ErinMyLungs/AnalyticStopwatch)
 
