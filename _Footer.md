@@ -1,7 +1,6 @@
 ## Dear PyGui
 
  ### 🏆 Partners
-* [Tkachenko Igor](https://github.com/foozzi)
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
 * [Anthony Doupe](https://github.com/Atlamillias)
