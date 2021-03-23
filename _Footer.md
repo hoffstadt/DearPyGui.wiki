@@ -1,5 +1,8 @@
 ## Dear PyGui
 
+### 🏢 Corporate
+* [Anthony Tanbakuchi](https://github.com/kuchi)
+
  ### 🏆 Partners
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
