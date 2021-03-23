@@ -12,6 +12,9 @@ Thank you to all of our past and present supporters!
 
 ## Current Supporters
 
+### 🏢 Corporate
+* [Anthony Tanbakuchi](https://github.com/kuchi)
+
 ### 🏆 Partner
 * [Dean Keinan](https://github.com/deankeinan)
 * [何凌锋](https://github.com/Hedaozi)
