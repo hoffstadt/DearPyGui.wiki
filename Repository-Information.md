@@ -1,7 +1,6 @@
 ## Repository
-![Repo Size](https://img.shields.io/github/languages/code-size/hoffstadt/dearpygui?label=Dear%20PyGui%20Repo%20Size)
+![Repo Size](https://img.shields.io/github/languages/code-size/hoffstadt/dearpygui?label=Repo%20Size)
 ![Languages](https://img.shields.io/github/languages/count/hoffstadt/dearpygui)
-![commits](https://img.shields.io/github/commit-activity/m/hoffstadt/DearPyGui)
 [![Downloads](https://pepy.tech/badge/dearpygui)](https://pepy.tech/project/dearpygui)
 ![contributors](https://img.shields.io/github/contributors/hoffstadt/DearPyGui)
 
