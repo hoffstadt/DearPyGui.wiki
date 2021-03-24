@@ -33,6 +33,6 @@ The following little app uses Dear PyGui to teach neurophysiology by running a H
 ### FaceIt Elo Overlay
 The FaceIt Elo overlay app keeps track of gaming statistics while playing a game, which is especially useful for streamers. The app is highly configurable, so that the streamer can modify which items are shown and the look of the app. The souce code can be found in the [Github repository](https://github.com/Mstpyt/EloOverlay).
 
-[![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay){:height="36px" width="36px"}.
+[![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay)
 
 
