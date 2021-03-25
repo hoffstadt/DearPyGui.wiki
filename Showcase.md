@@ -30,6 +30,12 @@ This video demonstrates an Intensity graded FFT or Python Digital Phosphor Displ
 The FaceIt Elo overlay app keeps track of gaming statistics while playing a game, which is especially useful for streamers. The app is highly configurable, so that the streamer can modify which items are shown as well as the look of the app. The source code can be found in the [Github repository](https://github.com/Mstpyt/EloOverlay).
 
 [![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay)
+
+### Tile game
+This little tile game makes use of the drawing API. You can add your own images to be mixed up for you to solve. The source code can be found in the [Github repository](https://github.com/Amorano/dpg-examples/tree/main/tilegame).
+
+[![Tile game](https://raw.githubusercontent.com/Amorano/dpg-examples/main/tilegame/tilegame.gif)](https://github.com/Amorano/dpg-examples/tree/main/tilegame)
+
 ### Hodgkin-Huxley Squid Giant Axon Action potential Simulation
 The following little app uses Dear PyGui to teach neurophysiology by running a Hodgkin-Huxley Squid Giant Axon Action potential Simulation. The source code can be found in the [Github repository](https://github.com/DataExplorerUser/ActionPotentialSim).
 
