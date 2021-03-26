@@ -6,6 +6,13 @@ A simple drawing app that draws straight and dotted lines, rectangles, Bézier c
 
 [![SimpleDrawingApp](https://github.com/RahulShagri/SimpleDrawing-Desktop-App/blob/main/readme_demo/demo_gif.gif)](https://github.com/RahulShagri/SimpleDrawing-Desktop-App)
 
+### xWallet
+
+xWallet aims to create a flexible platform for storing multiple types of crypto currency on a single machine without the need of cloud based wallet systems. The wallet could be used both offline for security purposes (cold crypto storage with no network connections) but could also be used to send out transactions or receive transactions. The source code is available in the [Github repository](https://github.com/revollucian/xWallet).
+
+[![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
+
+
 ### Planar Truss Element FEM Solver
 
 This solver can be used to analyse planar (2 dimensional) truss element structures made of 1D bar elements connected at various nodes that include movement constraints and 1D forces acting at the nodes. A more detailed explanation and the source code can be found in the [Github repo](https://github.com/RahulShagri/Planar-Truss-Element-FEM-Solver).
