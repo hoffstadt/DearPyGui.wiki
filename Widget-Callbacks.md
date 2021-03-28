@@ -48,7 +48,7 @@ with window("Tutorial"):
 start_dearpygui() 
 ```
 
-## Render Callback
+## Render Callback (Removed in 0.7)
 
 Window type widgets have special callbacks that are triggered on events such as window resizing and window closing. The window specific callbacks can be applied to any window type widget. **on_close** will run the callback assigned to the keyword on window close and `set_resize_callback` will run on every resize of the container and can be set to any specific window by using the handler keyword, the default is the "MainWindow".
 
