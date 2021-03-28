@@ -13,7 +13,7 @@ xWallet aims to create a flexible platform for storing multiple types of crypto 
 [![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
 
 ### MultiPy: organizing your Python scripts
-[MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
+[MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application for Windows 10 that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
 
 [![MultiPy](https://github.com/RahulShagri/MultiPy/blob/main/readme_resources/intro.gif)](https://github.com/RahulShagri/MultiPy)
 
