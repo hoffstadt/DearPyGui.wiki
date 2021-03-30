@@ -5,7 +5,7 @@ The following apps have been developed with Dear PyGui by various developers. De
 
 [![MultiPy](https://github.com/RahulShagri/MultiPy/blob/main/readme_resources/intro.gif)](https://github.com/RahulShagri/MultiPy)
 
-### xWallet
+### xWallet: storing crypto currency locally
 
 xWallet aims to create a flexible platform for storing multiple types of crypto currency on a single machine without the need of cloud based wallet systems. The wallet could be used both offline for security purposes (cold crypto storage with no network connections) but could also be used to send out transactions or receive transactions. The source code is available in the [Github repository](https://github.com/revollucian/xWallet).
 
