@@ -47,6 +47,7 @@ cmake --build cmake-build-debug --config Debug
 - [_git_](https://git-scm.com/)
 - cmake
 - XCode
+- harfbuzz
 
 Instructions:
 1. From within a local directory, enter the following bash commands:
