@@ -13,7 +13,7 @@ xWallet aims to create a flexible platform for storing multiple types of crypto 
 
 ### Sarfis Pro: powerful distributed computing made easy
 
-The goal of SARFIS Pro is to allow users to distribute any kind of compute task across multiple machines or even schedule a 1 time tasks to run on all machines or specific machines, LAN and/or WAN. It will let people in CGI create render farms to use locally and/or in the cloud. Programmers can schedule tasks to compile software on multiple machines and run regression tests. Web designers can queue tasks that are too slow to be returned to the user in the request (such as exporting 10 years of banking data). For more information, check out the [Sarfis Pro](http://sarfispro.com/) website.
+The goal of SARFIS Pro is to allow users to distribute any kind of compute task across multiple machines or even schedule a one-time task to run on all machines or specific machines, LAN and/or WAN. It will let people in CGI create render farms to use locally and/or in the cloud. Programmers can schedule tasks to compile software on multiple machines and run regression tests. Web designers can queue tasks that are too slow to be returned to the user in the request (such as exporting 10 years of banking data). For more information, check out the [Sarfis Pro](http://sarfispro.com/) website.
 
 [![Sarfis Pro](https://github.com/DataExplorerUser/SarfisPro/blob/main/SarfisPro.png) ](http://sarfispro.com/)
 
