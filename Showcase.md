@@ -11,6 +11,12 @@ xWallet aims to create a flexible platform for storing multiple types of crypto 
 
 [![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
 
+### Interactive Assembly Line Balancer
+
+The interactive assembly line balancer lets the user add multiple tasks and link them together to create and balance an assembly line by assigning tasks to various workstations to achieve the desired output rate with the smallest number of workstations according to the longest or shortest work element rule. This helps create well-balanced workloads for each workstation and minimizes bottlenecks. The app makes extensive use of the built-in node editor of Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/Interactive-Assembly-Line-Balancer).
+
+[![Line Balancer](https://raw.githubusercontent.com/RahulShagri/Interactive-Assembly-Line-Balancer/main/resources/demo.gif)](https://github.com/RahulShagri/Interactive-Assembly-Line-Balancer)
+
 ### Sarfis Pro: powerful distributed computing made easy
 
 The goal of SARFIS Pro is to allow users to distribute any kind of compute task across multiple machines or even schedule a one-time task to run on all machines or specific machines, LAN and/or WAN. It will let people in CGI create render farms to use locally and/or in the cloud. Programmers can schedule tasks to compile software on multiple machines and run regression tests. Web designers can queue tasks that are too slow to be returned to the user in the request (such as exporting 10 years of banking data). For more information, check out the [Sarfis Pro](http://sarfispro.com/) website.
