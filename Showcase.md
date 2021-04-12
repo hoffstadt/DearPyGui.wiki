@@ -29,10 +29,10 @@ This solver can be used to analyse planar (2 dimensional) truss element structur
 
 [![Solver Step 3](https://raw.githubusercontent.com/RahulShagri/Planar-Truss-Element-FEM-Solver/main/instruction_gifs/Step_3.gif)](https://github.com/RahulShagri/Planar-Truss-Element-FEM-Solver)
 
-### Analytic Stopwatch
-The analytic stopwatch is a small python utility app by ErinMyLungs that has been designed for time-tracking. The code can be found in the [Github repository](https://github.com/ErinMyLungs/AnalyticStopwatch). ErinMyLungs has also created a [few tutorials incorporating Dear PyGui](https://www.isuckatcoding.net/).
+### FaceIt Elo Overlay
+The FaceIt Elo overlay app keeps track of gaming statistics while playing a game, which is especially useful for streamers. The app is highly configurable, so that the streamer can modify which items are shown as well as the look of the app. The source code can be found in the [Github repository](https://github.com/Mstpyt/EloOverlay).
 
-[![Clock Puncher](https://raw.githubusercontent.com/ErinMyLungs/AnalyticStopwatch/master/repo_resources/clockpuncher.gif)](https://github.com/ErinMyLungs/AnalyticStopwatch)
+[![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay)
 
 ### Drawing app
 
@@ -46,11 +46,11 @@ This video demonstrates an Intensity graded FFT or Python Digital Phosphor Displ
 
 [![Python Digital Phospor GUI](https://raw.githubusercontent.com/Tschucker/Python-Digital-Phosphor-Display/main/images/py_digital_phosphor_gui.png)](https://www.youtube.com/watch?v=GPoQYTfQMxw)
 
+### Analytic Stopwatch
+The analytic stopwatch is a small python utility app by ErinMyLungs that has been designed for time-tracking. The code can be found in the [Github repository](https://github.com/ErinMyLungs/AnalyticStopwatch). ErinMyLungs has also created a [few tutorials incorporating Dear PyGui](https://www.isuckatcoding.net/).
 
-### FaceIt Elo Overlay
-The FaceIt Elo overlay app keeps track of gaming statistics while playing a game, which is especially useful for streamers. The app is highly configurable, so that the streamer can modify which items are shown as well as the look of the app. The source code can be found in the [Github repository](https://github.com/Mstpyt/EloOverlay).
+[![Clock Puncher](https://raw.githubusercontent.com/ErinMyLungs/AnalyticStopwatch/master/repo_resources/clockpuncher.gif)](https://github.com/ErinMyLungs/AnalyticStopwatch)
 
-[![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay)
 
 ### Tile game
 This little tile game makes use of the drawing API. You can add your own images to be mixed up for you to solve. The source code can be found in the [Github repository](https://github.com/Amorano/dpg-examples/tree/main/tilegame).
