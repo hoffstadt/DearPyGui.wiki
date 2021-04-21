@@ -15,7 +15,7 @@ As a GUI toolkit, it is well suited for creating simple user interfaces to wrap 
 ## How To Use The Docs
 If you're ready to start using _Dear PyGui_ visit the [[Getting Started]].
 
-Next consider looking through the Tutorial list on the sidebar!
+Next, consider looking through the Tutorial list on the sidebar!
 
 Internal Documentation: Run the `show_documentation` command from within the library to view the reference guide.
 
@@ -28,7 +28,7 @@ Live Demo: A mostly complete showcase of Dear PyGui can be found by running the 
 - [Reddit](https://www.reddit.com/r/DearPyGui/)- if you have issues with running or using _Dear PyGui_. If you are experienced with _Dear PyGui_, please consider helping people and answering questions there! 
 
 ## Sponsor
-If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors).
+If you Enjoy _Dear PyGui_ please consider becoming a [Sponsor](https://github.com/hoffstadt/DearPyGui/wiki/Sponsors) and supporting the team.
 
 <div align="center">
   <img src="https://github.com/hoffstadt/DearPyGui/blob/assets/linuxthemes.PNG?raw=true" alt="Dear PyGui">
