@@ -33,7 +33,6 @@ Thank you to all of our past and present supporters!
 * [RB Blackstone](https://github.com/RBBlackstone)
 
 ### 🥈 Silver
-* [Dick Kluis](https://github.com/dkluis)
 * [Jonathan Matthysen](https://github.com/JMatthysen)
 * [Keith Cuff](https://github.com/Cuffgp)
 * [Charles Ray](https://github.com/ray-5050)
