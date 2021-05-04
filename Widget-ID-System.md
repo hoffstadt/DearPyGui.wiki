@@ -1,32 +1,45 @@
+## 0.6.x 
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Widget-ID-System).
+
+## 0.7.x
 In _Dear PyGui_, all items must have an associated unique ID. This is stricter than _Dear ImGui_ in which some widgets do not need an ID at all. The reasons for this:
 
 * To satisfy _Dear ImGui_'s requirements.
-* To allow for modifications of the UI at runtime.
+* To allow for modifications of the item at runtime.
 
-The ID/name of a widget is different than its' label. Capable widgets will display the ID/name for the label if no label keyword is given. This is useful when making small applications.
-
-```python
-add_button("Press me")
-```
-This becomes an issue when it is desired to have multiple widgets display the same label. 
-```python
-add_button("Press me")
-add_button("Press me")
-```
-How can we tell these widgets apart when attempting to use them? There are 2 ways to address this.
-
-### Recommended Method
-The recommended method for addressing collision of IDs when trying to display widgets with the same label is to directly set the label using the label keyword. For example:
+When a widget is created, an ID is generated for you automatically. It is your responsibility to store this ID if you intend on interacting with the widget at a later time. If the widget needs a label, it will use the ID as the label if a label is not provided.
 
 ```python
-add_button("UniqueButtonID1", label="Press me")
-add_button("UniqueButtonID2", label="Press me")
+unique_id = add_button(label="Press me")
 ```
 
-### Alternative Method
-_Dear ImGui_ allows users to append "##" to a widget's ID with additional text that will not be visible; this can be used to keep the ID unique. Because _Dear PyGui_'s widgets set their label to their ID by default, this will pass through to ImGui if you do not override the label. This method can be used in place of the "label" method however it is not guaranteed to work for all widgets (i.e. text widgets). For example:
+## Example 1
 
 ```python
-add_button("Press me##ID1")
-add_button("Press me##ID2")
+from dearpygui.core import *
+from dearpygui.simple import *
+
+unique_id = ''
+
+def callback():
+    print(get_value(unique_id))
+
+with window(label="Example"):
+
+    add_button(label="Press me", callback=callback)
+    unique_id = add_input_int(label="Input")
+
+vp = create_viewport()
+setup_dearpygui(viewport=vp)
+show_viewport(vp)
+while(is_dearpygui_running()):
+    render_dearpygui_frame()   
+cleanup_dearpygui()
+```
+
+## Custom IDs
+If for whatever reason, you would like to provide your own custom ID, you can do so with the "id" keyword, however it is your responsibility to ensure your IDs are unique. For example:
+
+```python
+unique_id = add_button(id="U571", label="Press me") # note, unique_id="U571"
 ```
