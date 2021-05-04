@@ -17,7 +17,7 @@ unique_id = add_button(label="Press me")
 
 ```python
 from dearpygui.core import *
-from dearpygui.simple import *
+from dearpygui.simple import * # note: this module name will change
 
 unique_id = ''
 
