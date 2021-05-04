@@ -1,4 +1,4 @@
-The following apps have been developed with Dear PyGui by various developers. Dear PyGui is a fast, easy to use and powerful Python cross-platorm GUI library (Windows, Linux and MacOS) available under a permissive MIT licence.
+The following apps have been developed with Dear PyGui (version 0.6) by various developers. Dear PyGui is a fast, easy to use and powerful Python cross-platorm GUI library (Windows, Linux and MacOS) available under a permissive MIT licence.
 
 ### MultiPy: organizing your Python scripts
 [MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application for Windows 10 that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
