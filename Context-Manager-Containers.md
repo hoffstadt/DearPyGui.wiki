@@ -1,85 +1,123 @@
+## 0.6.x
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Context-Manager-Containers).
+
+## 0.7.x
+
 We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.simple import *``` and include:
 
-**Command**...............................**Context Manager**
-* **add_window**---------------**_window_**
-* **add_menu_bar**------------**_menu_bar_**
-* **add_menu**-----------------**_menu_**
-* **add_child**------------------**_child_**
-* **add_collapsing_header**---**_collapsing_header_**
-* **add_group**-----------------**_group_**
-* **add_tab_bar**---------------**_tab_bar_**
-* **add_tab**--------------------**_tab_**
-* **add_tree_node**------------**_tree_node_**
-* **add_tooltip**----------------**_tooltip_**
-* **add_popup**----------------**_popup_**
-* **add_managed_columns**--**_managed_columns_**
+| Core Command | Context Manager |
+|--------------|-----------------|
+| **add_table** | **with table(...):** |
+| **add_window** | **with window(...):** |
+| **add_menu_bar** | **with menu_bar(...):** |
+| **add_child** | **with child(...):** |
+| **add_collapsing_header** | **with collapsing_header(...):** |
+| **add_group** | **with group(...):** |
+| **add_node** | **with node(...):** |
+| **add_node_attribute** | **with node_attribute(...):** |
+| **add_node_editor** | **with node_editor(...):** |
+| **add_staging_container** | **with staging_container(...):** |
+| **add_tab_bar** | **with tab_bar(...):** |
+| **add_tab** | **with tab(...):** |
+| **add_tree_node** | **with tree_node(...):** |
+| **add_tooltip** | **with tooltip(...):** |
+| **add_popup** | **with popup(...):** |
+
 
 ### Benefits:
-1. These helpers automate closing the container (with **end()**)
-2. They make the code more readable.
+1. Automatically push the container to the parent stack.
+2. Automatically pop the container off the parent stack.
+2. They make the code more readable and structured.
 
-### Before:
+---
+
+### Context Managers:
 ```python
 from dearpygui.core import *
-from dearpygui.simple import *
+from dearpygui.simple import *  # note: this module name will change
 
-add_window("Main")
+with window(label="Main"):
 
-add_menu_bar("MenuBar")
+    with menu_bar():
 
-add_menu("Themes")
-add_menu_item("Dark", callback = ThemeCallback)
-add_menu_item("Light", callback = ThemeCallback)
-add_menu("Other Themes")
-add_menu_item("Purple", callback = ThemeCallback)
-add_menu_item("Gold", callback = ThemeCallback)
-add_menu_item("Red", callback = ThemeCallback)
-end()
-end()
+        with menu(label="Themes"):
+            add_menu_item(label="Dark")
+            add_menu_item(label="Light")
+            add_menu_item(label="Classic")
 
-add_menu("Tools")
-add_menu_item("Show Logger", callback = show_logger)
-add_menu_item("Show About", callback = show_about)
-end()
+            with menu(label="Other Themes"):
+                add_menu_item(label="Purple")
+                add_menu_item(label="Gold")
+                add_menu_item(label="Red")
 
-add_menu("Oddities")
-add_button("A Button")
-add_simple_plot("A menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
-end()
+        with menu(label="Tools"):
+            add_menu_item(label="Show Logger")
+            add_menu_item(label="Show About")
 
-end()
+        with menu(label="Oddities"):
+            add_button(label="A Button")
+            add_simple_plot(label="Menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
 
 start_dearpygui()
 ```
 
 ---
 
-### After:
+### Explicit Parental Assignment:
 ```python
 from dearpygui.core import *
-from dearpygui.simple import *
+from dearpygui.simple import *  # note: this module name will change
 
-with window("Main"):
+w = add_window(label="Main")
 
-    with menu_bar("MenuBar"):
+mb = add_menu_bar(parent=w)
 
-        with menu("Themes"):
-            add_menu_item("Dark", callback = ThemeCallback)
-            add_menu_item("Light", callback = ThemeCallback)
-            add_menu_item("Classic", callback = ThemeCallback)
+themes = add_menu("Themes", parent=mb)
+add_menu_item(label="Dark", parent=themes)
+add_menu_item(label="Light", parent=themes)
 
-            with menu("Other Themes"):
-                add_menu_item("Purple", callback = ThemeCallback)
-                add_menu_item("Gold", callback = ThemeCallback)
-                add_menu_item("Red", callback = ThemeCallback)
+other_themes = add_menu("Other Themes", parent=themes)
+add_menu_item(label="Purple", parent=other_themes)
+add_menu_item(label="Gold", parent=other_themes)
+add_menu_item(label="Red", parent=other_themes)
 
-        with menu("Tools"):
-            add_menu_item("Show Logger", callback = show_logger)
-            add_menu_item("Show About", callback = show_about)
+tools = add_menu(label="Tools", parent=mb)
+add_menu_item(label="Show Logger", parent=tools)
+add_menu_item(label="Show About", parent=tools)
 
-        with menu("Oddities"):
-            add_button("A Button")
-            add_simple_plot("A menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
+oddities = add_menu(label="Oddities")
+add_button(label="A Button", parent=oddities)
+add_simple_plot(label="A menu plot", (0.3, 0.9, 2.5, 8.9), height=80, parent=oddities)
+
+start_dearpygui()
+```
+
+---
+
+### Parent Stack Operations:
+```python
+from dearpygui.core import *
+from dearpygui.simple import *  # note: this module name will change
+
+push_parent_stack(add_window(label="Main"))
+
+push_parent_stack(add_menu_bar())
+
+push_parent_stack(add_menu(label="Themes"))
+add_menu_item(label="Dark")
+add_menu_item(label="Light")
+pop_parent_stack()
+
+push_parent_stack(add_menu(label="Tools"))
+add_menu_item(label="Show Logger")
+add_menu_item(label="Show About")
+pop_parent_stack()
+
+# remove menu_bar from parent stack
+pop_parent_stack()
+
+# remove window from parent stack
+pop_parent_stack()
 
 start_dearpygui()
 ```
