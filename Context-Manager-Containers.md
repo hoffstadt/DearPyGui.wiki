@@ -25,8 +25,8 @@ We have added context managers as helpers for all container items. They are acce
 
 
 ### Benefits:
-1. Automatically push the container to the parent stack.
-2. Automatically pop the container off the parent stack.
+1. Automatically push the container to the container stack.
+2. Automatically pop the container off the container stack.
 2. They make the code more readable and structured.
 
 ---
@@ -94,30 +94,30 @@ start_dearpygui()
 
 ---
 
-### Parent Stack Operations:
+### Container Stack Operations:
 ```python
 from dearpygui.core import *
 from dearpygui.simple import *  # note: this module name will change
 
-push_parent_stack(add_window(label="Main"))
+push_container_stack(add_window(label="Main"))
 
-push_parent_stack(add_menu_bar())
+push_container_stack(add_menu_bar())
 
-push_parent_stack(add_menu(label="Themes"))
+push_container_stack(add_menu(label="Themes"))
 add_menu_item(label="Dark")
 add_menu_item(label="Light")
-pop_parent_stack()
+pop_container_stack()
 
-push_parent_stack(add_menu(label="Tools"))
+push_container_stack(add_menu(label="Tools"))
 add_menu_item(label="Show Logger")
 add_menu_item(label="Show About")
-pop_parent_stack()
+pop_container_stack()
 
-# remove menu_bar from parent stack
-pop_parent_stack()
+# remove menu_bar from container stack
+pop_container_stack()
 
-# remove window from parent stack
-pop_parent_stack()
+# remove window from container stack
+pop_container_stack()
 
 start_dearpygui()
 ```
