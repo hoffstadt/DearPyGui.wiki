@@ -3,7 +3,7 @@ Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Context-Manager-Contain
 
 ## 0.7.x
 
-We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.simple import *``` and include:
+We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.contexts import *``` and include:
 
 | Core Command | Context Manager |
 |--------------|-----------------|
