@@ -15,22 +15,24 @@ DPG items can be broken down into :
 New widget are created by calling the various add_xxxx commands or using context managers for container widgets. These commands all return a unique identifier than can be used to refer to the widget at a later time. Below is a simple example for creating a window with a few simple widgets:
 
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
 
-with window(label="Tutorial"):
-    add_button(label="Apply")
-    add_same_line(spacing=10)
-    add_button(label="Apply")
-    add_same_line(spacing=10)
-    add_button(label="Apply")
-    add_spacing(count=5)
+with cxt.window(label="Tutorial"):
+
+    dpg.add_button(label="Apply")
+    dpg.add_same_line(spacing=10)
+    dpg.add_button(label="Apply")
+    dpg.add_same_line(spacing=10)
+    dpg.add_button(label="Apply")
+    dpg.add_spacing(count=5)
 
     # printing the widgets unique id
-    id=add_button(label="Press me")
+    id=dpg.add_button(label="Press me")
     print(id)
 
-start_dearpygui() 
+smpl.start_dearpygui() 
 ```
 
 Result:
@@ -44,13 +46,14 @@ Container items are used to hold other items and are implemented using the corre
 When container items are "added", they are pushed onto the container stack. Any item added after will belong to the container on the top of the stack.
 
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
 
-with window(label="Tutorial"):
-    add_text("This is some text on window 2")
+with cxt.window(label="Tutorial"):
+    dpg.add_text("This is some text on window 2")
 
-start_dearpygui() 
+smpl.start_dearpygui() 
 ```
 
 Result:
