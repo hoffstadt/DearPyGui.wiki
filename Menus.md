@@ -1,3 +1,8 @@
+## 0.6.x
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Menus).
+
+## 0.7.x
+
 The menu bar consists of the following components:
 
 * Menu Bar - The main menu ribbon
@@ -12,39 +17,37 @@ Any widget can be added to a menu.
 ## Basic Usage
 
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
 
 
 def print_me(sender, data):
-    log_debug(f"Menu Item: {sender}")
+    print(f"Menu Item: {sender}")
 
+with cxt.window(label="Tutorial"):
 
-show_logger()
+    with cxt.menu_bar():
 
-with window("Tutorial"):
+        with cxt.menu(label="File"):
 
-    with menu_bar("Main Menu Bar"):
+            dpg.add_menu_item(label="Save", callback=print_me)
+            dpg.add_menu_item(label="Save As", callback=print_me)
 
-        with menu("File"):
+            with dpg.menu(label="Settings"):
 
-            add_menu_item("Save", callback=print_me)
-            add_menu_item("Save As", callback=print_me)
+                dpg.add_menu_item(label="Setting 1", callback=print_me)
+                dpg.add_menu_item(label"Setting 2", callback=print_me)
 
-            with menu("Settings"):
+        dpg.add_menu_item(label="Help", callback=print_me)
 
-                add_menu_item("Setting 1", callback=print_me)
-                add_menu_item("Setting 2", callback=print_me)
+        with dpg.menu(label="Widget Items"):
 
-        add_menu_item("Help", callback=print_me)
+            dpg.add_checkbox(label="Pick Me", callback=print_me)
+            dpg.add_button(label="Press Me", callback=print_me)
+            dpg.add_color_picker4(label="Color Me", callback=print_me)
 
-        with menu("Widget Items"):
-
-            add_checkbox("Pick Me", callback=print_me)
-            add_button("Press Me", callback=print_me)
-            add_color_picker4("Color Me", callback=print_me)
-
-start_dearpygui()
+smple.start_dearpygui()
 ```
 
 Results:
