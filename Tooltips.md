@@ -1,19 +1,23 @@
+## 0.6.x
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Tooltips).
+
 ## Basics
 Tooltips are windows that appear when a widget is hovered. In _Dear PyGui_ tooltips are containers that can contain any other widget. Tooltips are 1 of 2 widgets in which the first argument is not the name of the tooltip, but widget that the tooltip is associated with.
 
 ## Usage
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
 
-with window("Tutorial"):
+with cxt.window(label="Tutorial"):
     
-    add_text("Hover me")
+    tooltip_parent = dpg.add_text("Hover me")
     
-    with tooltip("Hover me", "Tooltip ID"):
-        add_text("A tooltip")
+    with cxt.tooltip(parent=tooltip_parent):
+        dpg.add_text("A tooltip")
 
-start_dearpygui()
+smpl.start_dearpygui()
 ```
 
 Results:
