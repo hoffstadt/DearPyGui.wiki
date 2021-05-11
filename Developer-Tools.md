@@ -1,18 +1,5 @@
-_Dear PyGui_ constains several useful developer tools which can help debug _Dear PyGui_ applications. They can be seen below:
+## 0.6.x
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Developer-Tools).
 
-```python
-from dearpygui.core import *
-from dearpygui.simple import *
-
-show_documentation()
-show_debug()
-show_about()
-show_metrics()
-show_logger()
-
-start_dearpygui() 
-```
-
-Results:
-
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/developer_tools.PNG)
+## 0.7.x
+Under construction
