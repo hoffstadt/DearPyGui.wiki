@@ -28,7 +28,7 @@ Each example is linked to the source code on Github by clicking the GIF
 
 ## Table
 ---
-[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/table_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/tables/table_example.py)
+[![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples/table_example.gif)](https://github.com/Pcothren/DearPyGui-Examples/blob/main/tables/table.py)
 
 ## Custom Smart Table
 ---
