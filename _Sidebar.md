@@ -47,7 +47,6 @@
 - [[Examples | Examples]]
 - [[Showcase]]
 - [[Platform Specific Features|Platform Specific Features]]
-- [[Framework Comparison|Framework Comparison]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://hoffstadt.github.io/DearPyGui/)
 
