@@ -40,6 +40,12 @@
 | mvTooltip | `add_window` | | ✅ |  |
 | mvTreeNode | `add_window` | | ✅ |  |
 | mvLogger | `add_logger` |
+| mvSimplePlot |
+| mvDummy |
+| mvProgressBar |
+| mvSameLine |
+| mvSeparator |
+| mvSpacing |
 
 ## Date/Time
 | Widget | Command | Root | Container | Value Type |
@@ -51,6 +57,23 @@
 | Widget | Command | Root | Container | Value Type |
 |--------|---------|------|-----------|------------|
 | mvPlot | `add_plot` | | ✅ |  |
+| mvAnnotation |
+| mvAreaSeries |
+| mvBarSeries |
+| mvCandleSeries |
+| mvDragLine |
+| mvDragPoint |
+| mvErrorSeries |
+| mvImageSeries |
+| mvVLineSeries |
+| mvHLineSeries |
+| mvLabelSeries |
+| mvLineSeries |
+| mvPieSeries |
+| mvScatterSeries |
+| mvShadeSeries |
+| mvStairSeries |
+| mvStemSeries |
 
 ## File Dialogs
 | Widget | Command | Root | Container | Value Type |
@@ -86,6 +109,17 @@
 | mvViewportDrawlist | `add_viewport_drawlist` | ✅ | ✅ |  |
 | mvDrawLayer | `add_draw_layer` | | ✅ |  |
 | mvDrawList | `add_drawlist` | | ✅ |  |
+| mvDrawArrow |
+| mvDrawBezierCurve |
+| mvDrawCircle |
+| mvDrawImage |
+| mvDrawLine |
+| mvDrawPolygon |
+| mvDrawPolyline |
+| mvDrawQuad |
+| mvDrawRect |
+| mvDrawText |
+| mvDrawTriangle |
 
 ## Tabs
 | Widget | Command | Root | Container | Value Type |
