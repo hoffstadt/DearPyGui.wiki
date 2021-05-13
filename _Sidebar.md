@@ -34,7 +34,7 @@
 
 
 ## Documentation
-
+- [[Widgets]]
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Value Storage System]]
