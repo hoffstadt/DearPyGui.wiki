@@ -23,7 +23,7 @@ Thank you to all of our past and present supporters!
 * [Marco Studer](https://github.com/Mstpyt)
 
 ### 🥇 Gold
-* [Caden Bloxham](https://github.com/cubic-unit)
+* [Caden Bloxham](https://github.com/cbxm)
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
