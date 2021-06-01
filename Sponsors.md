@@ -21,6 +21,7 @@ Thank you to all of our past and present supporters!
 * [Anthony Doupe](https://github.com/Atlamillias)
 * [Ray Heasman](https://github.com/rheasman)
 * [Marco Studer](https://github.com/Mstpyt)
+* [Anthony Hernandex](https://github.com/scriptslol)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cbxm)
