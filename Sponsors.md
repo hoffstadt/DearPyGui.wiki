@@ -40,6 +40,7 @@ Thank you to all of our past and present supporters!
 * [Tollis Hunt](https://github.com/MrSassyBritches)
 * [Torsten Rehn](https://github.com/trehn)
 * [Storm Coates](https://github.com/STORMAYY)
+* [Arad F.](https://github.com/Downmoto)
 
 ### ❤️ Supporter
 * [Jan Kolda](https://github.com/jendakolda)
