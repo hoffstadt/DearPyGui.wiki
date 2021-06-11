@@ -1,3 +1,8 @@
+## 0.6.x
+Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Getting-Started).
+
+## 0.7.x
+
 ## What is Dear PyGui
 
 Dear PyGui is a simple to use (but powerful) Python GUI framework. Dear PyGui provides a wrapping of Dear ImGui that simulates a traditional retained mode GUI, as opposed to Dear ImGui's immediate mode paradigm.
@@ -34,28 +39,22 @@ The main script must always conclude with `start_dearpygui()`.
 Code:
 
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
 
-def save_callback(sender, data):
+def save_callback():
     print("Save Clicked")
 
-with window("Example Window"):
-    add_text("Hello, world")
-    add_button("Save", callback=save_callback)
-    add_input_text("string", default_value="Quick brown fox")
-    add_slider_float("float", default_value=0.273, max_value=1)
+with cxt.window(label="Example Window"):
+    dpg.add_text("Hello, world")
+    dpg.add_button(label="Save", callback=save_callback)
+    dpg.add_input_text(label="string", default_value="Quick brown fox")
+    dpg.add_slider_float(label="float", default_value=0.273, max_value=1)
 
-start_dearpygui()
+smpl.start_dearpygui()
 ```
 
 Result:
 
 ![Dear PyGui Example](https://raw.githubusercontent.com/hoffstadt/DearPyGui/assets/BasicUsageExample1.PNG)
-
-## Highlights
-
-* Themes - 10 built-in themes and a custom theming system
-* Graphing - graphing API (wrapping of ImPlot)
-* Canvas - low level drawing API
-* Logging - logging API
