@@ -8,48 +8,50 @@ Callbacks are used to give functionality to widgets. Callbacks can either be ass
 
 ## Callback Basics
 
-Callbacks in _Dear PyGui_ typically take in a **sender** and **data** argument.
+Callbacks in _Dear PyGui_ take **sender**, **app_data**, **user_data** arguments.
 
 The **sender** argument is used by _Dear PyGui_ to inform the callback which widget triggered the callback by sending the id.
 
-The **data** argument is used by various standard callbacks to send additional data by specifying the callback **callback_data**.
+The **app_data** argument is used _Dear PyGui_ to send information to the callback.
+
+The **user_data** argument is data passed to callback when using the **user_data** keyword.
 
 ```python
 import dearpygui.core as dpg
 import dearpygui.contexts as cxt
 import dearpygui.simple as smpl
 
-def button_callback(sender, data):
+def button_callback(sender, app_data, user_data):
     print(f"sender is: {sender}")
-    print(f"data is: {data}")
+    print(f"app_data is: {app_data}")
+    print(f"user_data is: {user_data}")
 
 with cxt.window(label="Tutorial"):
 
-    dpg.add_input_text(label="Input Text", default_value="Hello World!")
-    dpg.add_button(label="Apply", callback=button_callback, callback_data="Some Data")
+    dpg.add_button(label="Apply", callback=button_callback, user_data="Some Data")
 
 smpl.start_dearpygui() 
 ```
 
-## Callback Data
-In order to send data to the **data** keyword of your callback, you need to use the **callback_data** keyword when you create the widget. This can be any python object. 
+## User Data
+In order to send data to the **user_data** keyword of your callback, you need to use the **user_data** keyword when you create the widget. This can be any python object. 
 
 ### Note
-* **If the _callback_data_ object is a callable, it will run and return the result each time the callback is ran**.
+* **If the _user_data_ object is a callable, it will run and return the result each time the callback is ran**.
 
 ```python
 import dearpygui.core as dpg
 import dearpygui.contexts as cxt
 import dearpygui.simple as smpl
 
-def callback(sender, data):
-    print(sender, "\t", data)
+def callback(sender, app_data, user_data):
+    print(sender, "\t", app_data, "\t", user_data)
 
 with cxt.window(label="Tutorial"):
     
     widget = dpg.add_input_text(label="Input")
-    dpg.add_button(label="Press me 1", callback=callback, callback_data=5) # simply sends value through
-    dpg.add_button(label="Press me 2", callback=callback, callback_data=lambda: dpg.get_value(widget)) # calls the lambda and sends result through
+    dpg.add_button(label="Press me 1", callback=callback, user_data=5) # simply sends value through
+    dpg.add_button(label="Press me 2", callback=callback, user_data=lambda: dpg.get_value(widget)) # calls the lambda and sends result through
 
 smpl.start_dearpygui() 
 ```
