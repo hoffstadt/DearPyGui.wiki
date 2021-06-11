@@ -48,7 +48,7 @@
 - [[Showcase]]
 - [[Platform Specific Features|Platform Specific Features]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
-- [API Documentation](https://hoffstadt.github.io/DearPyGui/)
+- [API Documentation](https://hoffstadt.github.io/DearPyGui_06/)
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
