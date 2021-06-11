@@ -12,13 +12,13 @@ import dearpygui.core as dpg
 import dearpygui.contexts as cxt
 import dearpygui.simple as smpl
 
-with cxt.window("Tutorial"):
+with cxt.window(label="Tutorial"):
 
-    dpg.add_checkbox("Radio Button", default_value=False)
-    print("First value of the Radio Button is: ", dpg.get_value("Radio Button"))
+    cb = dpg.add_checkbox(label="Radio Button", default_value=False)
+    print("First value of the Radio Button is: ", dpg.get_value(cb))
 
-    dpg.set_value("Radio Button", True)
-    print("Value after setting the Radio Button is: ", dpg.get_value("Radio Button"))
+    dpg.set_value(cb, True)
+    print("Value after setting the Radio Button is: ", dpg.get_value(cb))
 
 smpl.start_dearpygui()
 ```
