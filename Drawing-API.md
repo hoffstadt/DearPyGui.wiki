@@ -63,14 +63,14 @@ Results:
 
 ## Viewport and Window
 
-You can also draw to a window by just using the windows name or you can draw to the viewport foreground or background using "##FOREGROUND" or "##BACKGROUND" after the application has started.
+You can also draw to a window by just using the windows id or you can draw to the viewport foreground or background using a viewport_drawlist.
 
 ```python
 import dearpygui.core as dpg
 import dearpygui.simple as smpl
 import dearpygui.contexts as cxt
 
-viewport_id = dpg.add_viewport_drawlist()
+viewport_id = dpg.add_viewport_drawlist(front=True)
 
 def draw():
     dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255), parent=viewport_id)
