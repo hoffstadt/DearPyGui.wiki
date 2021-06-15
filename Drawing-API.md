@@ -43,7 +43,7 @@ import dearpygui.core as dpg
 import dearpygui.simple as smpl
 import dearpygui.contexts as cxt
 
-with cxt.texture_container():
+with cxt.texture_registry():
     image_id = dpg.add_static_texture(100, 100, [], file='SpriteMapExample.png')
 
 with cxt.window(label="Tutorial"):
