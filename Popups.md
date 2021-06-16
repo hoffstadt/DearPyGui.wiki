@@ -56,3 +56,25 @@ Mouse Button options include:
 * _mvMouseButton_Middle_
 * _mvMouseButton_X1_
 * _mvMouseButton_X2_
+
+## Dialog Usage
+Simple dialog usage:
+```python
+import dearpygui.core as dpg
+import dearpygui.simple as smpl
+import dearpygui.contexts as cxt
+
+with cxt.window(label="Delete Files", modal=True, show=False) as modal_id:
+    dpg.add_text("All those beautiful files will be deleted.\nThis operation cannot be undone!")
+    dpg.add_separator()
+    dpg.add_checkbox(label="Don't ask me next time")
+    dpg.add_button(label="OK", width=75, callback=lambda: dpg.configure_item(modal_id, show=False))
+    dpg.add_same_line()
+    dpg.add_button(label="Cancel", width=75, callback=lambda: dpg.configure_item(modal_id, show=False))
+
+with cxt.window(label="Tutorial"):
+
+    dpg.add_button(label="Open Dialog", callback=lambda:dpg.configure_item(modal_id, show=True))
+
+smpl.start_dearpygui()
+```
