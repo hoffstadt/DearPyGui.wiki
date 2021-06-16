@@ -2,4 +2,57 @@
 Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Popups).
 
 ## 0.7.x
-Under construction
+
+## Basics
+Popups are windows that disappear when clicked off of. They are typically used as context menus when right-clicking a widget or as dialogs. In _Dear PyGui_ popups are just windows with *popup* set to **True**, *show* set to **False**, and a *clicked_handler* attached to a widget that shows the window when clicked.
+
+## Regular Usage
+Normally when used, a popup exist until you click away from it. By default, a right click activates the popup. An example is found below:
+```python
+import dearpygui.core as dpg
+import dearpygui.simple as smpl
+import dearpygui.contexts as cxt
+
+with cxt.window(label="Tutorial"):
+
+    dpg.add_text("Right Click Me")
+
+    # check out simple module for details
+    with cxt.popup(dpg.last_item()):
+        dpg.add_text("A popup")
+
+smpl.start_dearpygui()
+```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/popups1.PNG)
+
+## Modal Usage
+When the modal keyword is set to **True**, the popup will be modal. This prevents the user from interacting with other windows until the popup is closed. To close the popup, you must hide it. Below is an example:
+```python
+import dearpygui.core as dpg
+import dearpygui.simple as smpl
+import dearpygui.contexts as cxt
+
+with cxt.window(label="Tutorial"):
+
+    dpg.add_text("Left Click Me")
+
+    # check out simple module for details
+    with cxt.popup(dpg.last_item(), mousebutton=dpg.mvMouseButton_Left, modal=True) as modal_id:
+        dpg.add_button(label="Close", callback=lambda: dpg.configure_item(modal_id, show=False))
+
+smpl.start_dearpygui()
+```
+
+Results:
+
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/popup2.PNG)
+
+Mouse Button options include:
+* _mvMouseButton_Right_
+* _mvMouseButton_Left_
+* _mvMouseButton_Middle_
+* _mvMouseButton_X1_
+* _mvMouseButton_X2_
