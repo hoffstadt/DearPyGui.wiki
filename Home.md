@@ -23,7 +23,7 @@ Live Demo: A mostly complete showcase of Dear PyGui can be found by running the 
 
 [Online API Reference](https://hoffstadt.github.io/DearPyGui/index.html)
 
-[Online API Reference (0.7 Early Release)](https://pcothren.github.io/dpg-test-py-docs/)
+[Online API Reference (0.7 Early Release)](https://hoffstadt.github.io/dpg-test-py-docs/)
 
 ## Discussions
 - [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using _Dear PyGui_.
