@@ -49,7 +49,7 @@
 - [[Platform Specific Features|Platform Specific Features]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://hoffstadt.github.io/DearPyGui_06/)
-- [API Documentation (0.7 Early Release)](https://pcothren.github.io/dpg-test-py-docs/)
+- [API Documentation (0.7 Early Release)](https://hoffstadt.github.io/dpg-test-py-docs/)
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
