@@ -22,7 +22,7 @@ import dearpygui.contexts as cxt
 import dearpygui.simple as smpl
 
 
-def print_me(sender, data):
+def print_me(sender):
     print(f"Menu Item: {sender}")
 
 with cxt.window(label="Tutorial"):
