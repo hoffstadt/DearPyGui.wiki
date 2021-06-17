@@ -16,7 +16,7 @@ with cxt.window(label="Tutorial"):
     
     tooltip_parent = dpg.add_text("Hover me")
     
-    with cxt.tooltip(parent=tooltip_parent):
+    with cxt.tooltip(tooltip_parent):
         dpg.add_text("A tooltip")
 
 smpl.start_dearpygui()
