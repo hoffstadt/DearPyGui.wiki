@@ -39,20 +39,19 @@ The main script must always conclude with `start_dearpygui()`.
 Code:
 
 ```python
-from dearpygui import core, simple
-
-def save_callback(sender, data):
+import dearpygui.core as dpg
+import dearpygui.contexts as cxt
+import dearpygui.simple as smpl
+def save_callback():
     print("Save Clicked")
-
-with simple.window("Example Window"):
-    core.add_text("Hello world")
-    core.add_button("Save", callback=save_callback)
-    core.add_input_text("string")
-    core.add_slider_float("float")
-
-core.start_dearpygui()
+with cxt.window(label="Example Window"):
+    dpg.add_text("Hello, world")
+    dpg.add_button(label="Save", callback=save_callback)
+    dpg.add_input_text(label="string", default_value="Quick brown fox")
+    dpg.add_slider_float(label="float", default_value=0.273, max_value=1)
+smpl.start_dearpygui()
 ```
 
 Result:
 
-![Dear PyGui Example](https://github.com/hoffstadt/DearPyGui/raw/assets/BasicUsageExample1.PNG?raw=true)
+![Dear PyGui Example](https://raw.githubusercontent.com/hoffstadt/DearPyGui/assets/BasicUsageExample1.PNG)
