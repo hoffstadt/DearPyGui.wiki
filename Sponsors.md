@@ -28,7 +28,6 @@ Thank you to all of our past and present supporters!
 * [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
-* [Derek Barker](https://github.com/LordOdin)
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
 * [RB Blackstone](https://github.com/RBBlackstone)
