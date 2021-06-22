@@ -20,12 +20,10 @@ In the [Resources/](https://github.com/hoffstadt/DearPyGui/tree/master/Resources
 To add your own fonts, you must first create a font registry to add fonts to. Next, add fonts to the registry. By default only basic latin and latin supplement glyphs are added (0x0020 - 0x00FF).
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
 # add a font registry
-with cxt.font_registry():
+with dpg.font_registry():
     
     # add font (set as default for entire app)
     dpg.add_font("path/to/font/file/CoolFont.otf", 20, default_font=True)
@@ -33,26 +31,24 @@ with cxt.font_registry():
     # add second font
     secondary_font = dpg.add_font("path/to/font/file/AnotherCoolFont.ttf", 13)
 
-with cxt.window(label="Font Example"):
+with dpg.window(label="Font Example"):
     dpg.add_button(label="Default font")
     dpg.add_button(label="Secondary font")
     
     # set font of specific widget
     dpg.set_item_font(dpg.last_item(), secondary_font)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ## Loading Specific Unicode Characters
 There are several ways to add specific characters from a font file. You can use range hints, ranges, and specific characters. You can also remap characters. See Below:
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.font_registry():
+with dpg.font_registry():
     
-    with cxt.font("path/to/font/file/CoolFont.otf", 20, default_font=True):
+    with dpg.font("path/to/font/file/CoolFont.otf", 20, default_font=True):
 
         # add the default font range
         dpg.add_font_range_hint(dpg.mvFontRangeHint_Default)
@@ -77,7 +73,7 @@ with cxt.font_registry():
         # remap や to %
         dpg.add_char_remap(0x3084, 0x0025)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ## Where to find the unicode character codes?
