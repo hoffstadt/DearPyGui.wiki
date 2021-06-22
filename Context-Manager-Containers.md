@@ -3,7 +3,7 @@ Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Context-Manager-Contain
 
 ## 0.7.x
 
-We have added context managers as helpers for all container items. They are accessed with ```from dearpygui.contexts import *``` and include:
+We have added context managers as helpers for most container items.
 
 | Core Command | Context Manager |
 |--------------|-----------------|
@@ -33,91 +33,88 @@ We have added context managers as helpers for all container items. They are acce
 
 ### Context Managers:
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *  # note: this module name will change
+import dearpygui.dearpygui as dpg
 
-with window(label="Main"):
+with dpg.window(label="Main"):
 
-    with menu_bar():
+    with dpg.menu_bar():
 
-        with menu(label="Themes"):
-            add_menu_item(label="Dark")
-            add_menu_item(label="Light")
-            add_menu_item(label="Classic")
+        with dpg.menu(label="Themes"):
+            dpg.add_menu_item(label="Dark")
+            dpg.add_menu_item(label="Light")
+            dpg.add_menu_item(label="Classic")
 
-            with menu(label="Other Themes"):
-                add_menu_item(label="Purple")
-                add_menu_item(label="Gold")
-                add_menu_item(label="Red")
+            with dpg.menu(label="Other Themes"):
+                dpg.add_menu_item(label="Purple")
+                dpg.add_menu_item(label="Gold")
+                dpg.add_menu_item(label="Red")
 
-        with menu(label="Tools"):
-            add_menu_item(label="Show Logger")
-            add_menu_item(label="Show About")
+        with dpg.menu(label="Tools"):
+            dpg.add_menu_item(label="Show Logger")
+            dpg.add_menu_item(label="Show About")
 
-        with menu(label="Oddities"):
-            add_button(label="A Button")
-            add_simple_plot(label="Menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
+        with dpg.menu(label="Oddities"):
+            dpg.add_button(label="A Button")
+            dpg.add_simple_plot(label="Menu plot", (0.3, 0.9, 2.5, 8.9), height = 80)
 
-start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ---
 
 ### Explicit Parental Assignment:
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *  # note: this module name will change
+import dearpygui.dearpygui as dpg
 
-w = add_window(label="Main")
+w = dpg.add_window(label="Main")
 
-mb = add_menu_bar(parent=w)
+mb = dpg.add_menu_bar(parent=w)
 
-themes = add_menu("Themes", parent=mb)
-add_menu_item(label="Dark", parent=themes)
-add_menu_item(label="Light", parent=themes)
+themes = dpg.add_menu("Themes", parent=mb)
+dpg.add_menu_item(label="Dark", parent=themes)
+dpg.add_menu_item(label="Light", parent=themes)
 
-other_themes = add_menu("Other Themes", parent=themes)
-add_menu_item(label="Purple", parent=other_themes)
-add_menu_item(label="Gold", parent=other_themes)
+other_themes = dpg.add_menu("Other Themes", parent=themes)
+dpg.add_menu_item(label="Purple", parent=other_themes)
+dpg.add_menu_item(label="Gold", parent=other_themes)
 add_menu_item(label="Red", parent=other_themes)
 
-tools = add_menu(label="Tools", parent=mb)
-add_menu_item(label="Show Logger", parent=tools)
-add_menu_item(label="Show About", parent=tools)
+tools = dpg.add_menu(label="Tools", parent=mb)
+dpg.add_menu_item(label="Show Logger", parent=tools)
+dpg.add_menu_item(label="Show About", parent=tools)
 
-oddities = add_menu(label="Oddities")
-add_button(label="A Button", parent=oddities)
-add_simple_plot(label="A menu plot", (0.3, 0.9, 2.5, 8.9), height=80, parent=oddities)
+oddities = dpg.add_menu(label="Oddities")
+dpg.add_button(label="A Button", parent=oddities)
+dpg.add_simple_plot(label="A menu plot", (0.3, 0.9, 2.5, 8.9), height=80, parent=oddities)
 
-start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ---
 
 ### Container Stack Operations:
 ```python
-from dearpygui.core import *
-from dearpygui.simple import *  # note: this module name will change
+import dearpygui.dearpygui as dpg
 
-push_container_stack(add_window(label="Main"))
+dpg.push_container_stack(dpg.add_window(label="Main"))
 
-push_container_stack(add_menu_bar())
+dpg.push_container_stack(dpg.add_menu_bar())
 
-push_container_stack(add_menu(label="Themes"))
-add_menu_item(label="Dark")
-add_menu_item(label="Light")
-pop_container_stack()
+dpg.push_container_stack(dpg.add_menu(label="Themes"))
+dpg.add_menu_item(label="Dark")
+dpg.add_menu_item(label="Light")
+dpg.pop_container_stack()
 
-push_container_stack(add_menu(label="Tools"))
-add_menu_item(label="Show Logger")
-add_menu_item(label="Show About")
-pop_container_stack()
+dpg.push_container_stack(dpg.add_menu(label="Tools"))
+dpg.add_menu_item(label="Show Logger")
+dpg.add_menu_item(label="Show About")
+dpg.pop_container_stack()
 
 # remove menu_bar from container stack
-pop_container_stack()
+dpg.pop_container_stack()
 
 # remove window from container stack
-pop_container_stack()
+dpg.pop_container_stack()
 
-start_dearpygui()
+dpg.start_dearpygui()
 ```
