@@ -9,19 +9,17 @@ Drawing commands can be issued to a drawlist, viewport_drawlist, or a window.
 A drawlist widget is created by calling `add_drawlist` then items can be added by calling their respective draw commands. The origin for the drawing is in the top left and the y axis points down.
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
-    with cxt.drawlist(width=300, height=300): # or you could use dpg.add_drawlist and set parents manually
+    with dpg.drawlist(width=300, height=300): # or you could use dpg.add_drawlist and set parents manually
 
         dpg.draw_line((10, 10), (100, 100), color=(255, 0, 0, 255), thickness=1)
         dpg.draw_text((0, 0), "Origin", color=(250, 250, 250, 255), size=15)
         dpg.draw_arrow((50, 70), (100, 65), color=(0, 200, 255), thickness=1, size=10)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
@@ -39,22 +37,20 @@ With keywords **uv_min** and **uv_max** we can define a scalar number of what ar
 To be able to demonstrate these features you must update the directory to that of an image on your computer, such as [SpriteMapExample.png](https://github.com/Pcothren/DearPyGui-Examples/blob/main/images/SpriteMapExample.png).
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.texture_registry():
+with dpg.texture_registry():
     image_id = dpg.add_static_texture(100, 100, [], file='SpriteMapExample.png')
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
-    with cxt.drawlist(width=700, height=700):
+    with dpg.drawlist(width=700, height=700):
 
         dpg.draw_image(image_id, (0, 400), (200, 600), uv_min=(0, 0), uv_max=(1, 1))
         dpg.draw_image(image_id, (400, 300), (600, 500), uv_min=(0, 0), uv_max=(0.5, 0.5))
         dpg.draw_image(image_id, (0, 0), (300, 300), uv_min=(0, 0), uv_max=(2.5, 2.5))
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
@@ -66,9 +62,7 @@ Results:
 You can also draw to a window by just using the windows id or you can draw to the viewport foreground or background using a viewport_drawlist.
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
 viewport_id = dpg.add_viewport_drawlist(front=True)
 
@@ -76,10 +70,10 @@ def draw():
     dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255), parent=viewport_id)
     dpg.draw_circle((200, 200), 25, color=(255, 255, 255, 255), parent=viewport_id)
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
     dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255))
     dpg.add_button(label="Draw", callback=draw)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
