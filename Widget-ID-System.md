@@ -16,59 +16,53 @@ unique_id = add_button(label="Press me")
 ## Example
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
 unique_id = 0
 
 def callback():
     print(dpg.get_value(unique_id))
 
-with cxt.window(label="Example"):
+with dpg.window(label="Example"):
 
     dpg.add_button(label="Press me", callback=callback)
     unique_id = dpg.add_input_int(label="Input")
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ## Generated IDs
 The previous example could also be handled by generating the id beforehand like this:
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
 unique_id = dpg.generate_uuid()
 
 def callback():
     print(dpg.get_value(unique_id))
 
-with cxt.window(label="Example"):
+with dpg.window(label="Example"):
 
     dpg.add_button(label="Press me", callback=callback)
     dpg.add_input_int(label="Input", id=unique_id)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 ## Recent IDs
 The most recent ID is stored for the last item, container, and root:
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Example"):
+with dpg.window(label="Example"):
 
-    with cxt.group():
+    with dpg.group():
         dpg.add_button(label="Press me")
         print(dpg.last_item())
         print(dpg.last_container())
         print(dpg.last_root())
         
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
