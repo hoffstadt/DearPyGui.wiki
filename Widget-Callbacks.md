@@ -17,20 +17,18 @@ The **app_data** argument is used _Dear PyGui_ to send information to the callba
 The **user_data** argument is data passed to callback when using the **user_data** keyword.
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.contexts as cxt
-import dearpygui.simple as smpl
+import dearpygui.dearpygui as dpg
 
 def button_callback(sender, app_data, user_data):
     print(f"sender is: {sender}")
     print(f"app_data is: {app_data}")
     print(f"user_data is: {user_data}")
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
     dpg.add_button(label="Apply", callback=button_callback, user_data="Some Data")
 
-smpl.start_dearpygui() 
+dpg.start_dearpygui() 
 ```
 
 ## User Data
@@ -40,18 +38,16 @@ In order to send data to the **user_data** keyword of your callback, you need to
 * **If the _user_data_ object is a callable, it will run and return the result each time the callback is ran**.
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.contexts as cxt
-import dearpygui.simple as smpl
+import dearpygui.dearpygui as dpg
 
 def callback(sender, app_data, user_data):
     print(sender, "\t", app_data, "\t", user_data)
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
     
     widget = dpg.add_input_text(label="Input")
     dpg.add_button(label="Press me 1", callback=callback, user_data=5) # simply sends value through
     dpg.add_button(label="Press me 2", callback=callback, user_data=lambda: dpg.get_value(widget)) # calls the lambda and sends result through
 
-smpl.start_dearpygui() 
+dpg.start_dearpygui() 
 ```
