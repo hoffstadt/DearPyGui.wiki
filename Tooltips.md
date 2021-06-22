@@ -8,18 +8,16 @@ Tooltips are windows that appear when a widget is hovered. In _Dear PyGui_ toolt
 
 ## Usage
 ```python
-import dearpygui.core as dpg
-import dearpygui.contexts as cxt
-import dearpygui.simple as smpl
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
     
     tooltip_parent = dpg.add_text("Hover me")
     
-    with cxt.tooltip(tooltip_parent):
+    with dpg.tooltip(tooltip_parent):
         dpg.add_text("A tooltip")
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
