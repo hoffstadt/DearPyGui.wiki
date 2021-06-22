@@ -5,15 +5,15 @@ Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Developer-Tools).
 _Dear PyGui_ constains several useful developer tools which can help debug _Dear PyGui_ applications. They can be seen below:
 
 ```python
-import dearpygui.simple as smpl
+import dearpygui.dearpygui as dpg
 
-smpl.show_documentation()
-smpl.show_debug()
-smpl.show_about()
-smpl.show_metrics()
-smpl.show_logger()
+dpg.show_documentation()
+dpg.show_debug()
+dpg.show_about()
+dpg.show_metrics()
+dpg.show_logger()
 
-smpl.start_dearpygui() 
+dpg.start_dearpygui() 
 ```
 
 Results:
