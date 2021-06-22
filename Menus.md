@@ -17,19 +17,16 @@ Any widget can be added to a menu.
 ## Basic Usage
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.contexts as cxt
-import dearpygui.simple as smpl
-
+import dearpygui.dearpygui as dpg
 
 def print_me(sender):
     print(f"Menu Item: {sender}")
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
-    with cxt.menu_bar():
+    with dpg.menu_bar():
 
-        with cxt.menu(label="File"):
+        with dpg.menu(label="File"):
 
             dpg.add_menu_item(label="Save", callback=print_me)
             dpg.add_menu_item(label="Save As", callback=print_me)
@@ -47,7 +44,7 @@ with cxt.window(label="Tutorial"):
             dpg.add_button(label="Press Me", callback=print_me)
             dpg.add_color_picker4(label="Color Me", callback=print_me)
 
-smple.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
