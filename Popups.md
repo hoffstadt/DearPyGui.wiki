@@ -9,19 +9,17 @@ Popups are windows that disappear when clicked off of. They are typically used a
 ## Regular Usage
 Normally when used, a popup exist until you click away from it. By default, a right click activates the popup. An example is found below:
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
     dpg.add_text("Right Click Me")
 
     # check out simple module for details
-    with cxt.popup(dpg.last_item()):
+    with dpg.popup(dpg.last_item()):
         dpg.add_text("A popup")
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
@@ -31,19 +29,17 @@ Results:
 ## Modal Usage
 When the modal keyword is set to **True**, the popup will be modal. This prevents the user from interacting with other windows until the popup is closed. To close the popup, you must hide it. Below is an example:
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
     dpg.add_text("Left Click Me")
 
     # check out simple module for details
-    with cxt.popup(dpg.last_item(), mousebutton=dpg.mvMouseButton_Left, modal=True) as modal_id:
+    with dpg.popup(dpg.last_item(), mousebutton=dpg.mvMouseButton_Left, modal=True) as modal_id:
         dpg.add_button(label="Close", callback=lambda: dpg.configure_item(modal_id, show=False))
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
 
 Results:
@@ -60,11 +56,9 @@ Mouse Button options include:
 ## Dialog Usage
 Simple dialog usage:
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
-with cxt.window(label="Delete Files", modal=True, show=False) as modal_id:
+with dpg.window(label="Delete Files", modal=True, show=False) as modal_id:
     dpg.add_text("All those beautiful files will be deleted.\nThis operation cannot be undone!")
     dpg.add_separator()
     dpg.add_checkbox(label="Don't ask me next time")
@@ -72,9 +66,9 @@ with cxt.window(label="Delete Files", modal=True, show=False) as modal_id:
     dpg.add_same_line()
     dpg.add_button(label="Cancel", width=75, callback=lambda: dpg.configure_item(modal_id, show=False))
 
-with cxt.window(label="Tutorial"):
+with dpg.window(label="Tutorial"):
 
     dpg.add_button(label="Open Dialog", callback=lambda:dpg.configure_item(modal_id, show=True))
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
