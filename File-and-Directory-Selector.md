@@ -8,9 +8,7 @@ File dialogs are used by calling open_file_dialog which must be given a return c
 Typically file dialog are called by another widget such as a button so this is how it will be done in the example.
 
 ```python
-import dearpygui.core as dpg
-import dearpygui.simple as smpl
-import dearpygui.contexts as cxt
+import dearpygui.dearpygui as dpg
 
 
 def directory_picker(sender, app_data, user_dat):
@@ -26,11 +24,11 @@ def apply_selected_directory(sender, app_data, user_data):
         else:
             dpg.set_value(item, folder)
 
-with cxt.window(label="Tutorial", width=800, height=300):
-    with cxt.group() as info:
+with dpg.window(label="Tutorial", width=800, height=300):
+    with dpg.group() as info:
         dpg.add_text(label="Directory Path", default_value="directory", show_label=True, color=[255, 0, 0])
         dpg.add_text(label="Folder", default_value="folder", show_label=True, color=[255, 0, 0])
     dpg.add_button(label="Directory Selector", callback=directory_picker, user_data=info)
 
-smpl.start_dearpygui()
+dpg.start_dearpygui()
 ```
