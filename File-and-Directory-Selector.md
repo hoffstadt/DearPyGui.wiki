@@ -2,10 +2,13 @@
 Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/File-and-Directory-Selector).
 
 ## 0.7.x
-### UNDER CONSTRUCTION
-File dialogs are used by calling open_file_dialog which must be given a return callback. The return callback's app_data argument will be filled out with the directory path & file path as a list of strings. Extensions are an optional keyword to the file dialog that will give selections to filter the displayed files in the dialog based on their extensions.
+File Dialog widget has 2 main functions it can act as a normal file selector or a directory selector when `directory_selector` is set enabled.
 
-Typically file dialog are called by another widget such as a button so this is how it will be done in the example.
+File dialogs can be accessed by calling add_file_dialog and must be given a return callback that will run only if the user selects the "OK" button. If the window is closed any other way the callback will not be ran.  
+
+The return callback's app_data argument will be filled out with the directory path, file name and other info as a list of strings.
+
+The extension keyword can be used to filter the displayed files in the dialog based on their extensions.
 
 ```python
 import dearpygui.dearpygui as dpg
@@ -32,3 +35,5 @@ with dpg.window(label="Tutorial", width=800, height=300):
 
 dpg.start_dearpygui()
 ```
+
+File dialog widgets can be highly modified by using them as a container and adding widgets to it
