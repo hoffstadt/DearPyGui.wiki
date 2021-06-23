@@ -10,16 +10,16 @@ Typically file dialog are called by another widget such as a button so this is h
 ```python
 import dearpygui.dearpygui as dpg
 
-
 def directory_picker(sender, app_data, user_dat):
     dpg.add_file_dialog(callback=apply_selected_directory, directory_selector=True, user_data=user_dat)
 
 def apply_selected_directory(sender, app_data, user_data):
     directory = app_data['file_path_name']
     folder = app_data['file_name']
-    info_items = dpg.get_item_info(user_data)['children'][1]
+    info_items = dpg.get_item_children(user_data)[1]
+    print(info_items)
     for item in info_items:
-        if smpl.get_item_label(item) == "Directory Path":
+        if dpg.get_item_label(item) == "Directory Path":
             dpg.set_value(item, directory)
         else:
             dpg.set_value(item, folder)
