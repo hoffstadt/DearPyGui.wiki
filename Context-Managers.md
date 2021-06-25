@@ -1,8 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Context-Manager-Containers).
+| [Basics](#basics) - [Example](#example) - [Benefits](#benefits) - [Context Managers](#context-managers) - [Explicit Parental Assignment](#explicit-parental-assignment) - [Container Stack Operations](#container-stack-operations) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Context-Manager-Containers) |
+|-|
 
-## 0.7.x
-
+## Basics
 We have added context managers as helpers for most container items.
 
 | Core Command | Context Manager |
