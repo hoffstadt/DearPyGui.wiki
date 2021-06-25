@@ -1,7 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Drawing-API).
+| [Basics](#basics) - [Images](#images) - [Viewport & Window](#viewport-and-window) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Drawing-API)|
+|-|
 
-## 0.7.x
+## Basics
 _Dear PyGui_ has a low level drawing API that is well suited for primitive drawing, custom widgets or even dynamic drawings.
 
 Drawing commands can be issued to a drawlist, viewport_drawlist, or a window.
