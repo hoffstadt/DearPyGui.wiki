@@ -28,7 +28,6 @@
 
 - Advanced
   - [[Inputs and Input Polling]]
-  - [[Delta Time and Internal Clock]]
   - [[Value and Data Storage]]
   - [[Runtime Adding and Deleting Widgets]]
 
