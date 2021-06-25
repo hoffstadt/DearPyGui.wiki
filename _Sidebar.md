@@ -28,7 +28,7 @@
 
 - Advanced
   - [[Inputs and Input Polling]]
-  - [[Value and Data Storage]]
+  - [[Values]]
   - [[Runtime Adding and Deleting Widgets]]
 
 
