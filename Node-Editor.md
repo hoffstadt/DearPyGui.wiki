@@ -1,7 +1,6 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Node-Editor).
-
-## 0.7.x
+| [Basics](#basics) - [Regular usage](#regular-usage) - [Selection Querying](#selection-querying) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Node-Editor)|
+|-|
+| [Node Attribute Types](#node-attribute-types) - [Node Attribute Pin Shapes](#node-attribute-pin-shapes) - [Associated App Items](#associated-app-items) |
 
 ## Basics
 A Node Editor presents an editable schematic or graph, displaying nodes and the connections between their attributes. It allows you to view, modify, and create new node connections. You can see an example below:
