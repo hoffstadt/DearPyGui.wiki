@@ -1,7 +1,5 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Getting-Started).
-
-## 0.7.x
+| [What?](#what-is-dear-pygui) - [Why?](#why-use-dear-pygui) - [Installing](#installing) - [First Run](#first-run)|
+|-|
 
 ## What is Dear PyGui
 
