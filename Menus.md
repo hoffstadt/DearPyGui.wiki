@@ -1,7 +1,5 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Menus).
-
-## 0.7.x
+| [Basic Usage](#basic-usage) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Menus) |
+|-|
 
 The menu bar consists of the following components:
 
