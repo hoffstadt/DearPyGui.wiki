@@ -42,14 +42,12 @@
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
-- [[Video Tutorials]]
+- [[Video Tutorials 0.6.x]]
 - [[Examples | Examples]]
 - [[Showcase]]
-- [[Platform Specific Features|Platform Specific Features]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
-- [API Documentation](https://hoffstadt.github.io/DearPyGui_06/)
-- [API Documentation (0.7 Early Release)](https://hoffstadt.github.io/dpg-test-py-docs/)
+- [API Documentation 0.6.x](https://hoffstadt.github.io/DearPyGui_06/)
+- [API Documentation 0.7.x](https://hoffstadt.github.io/dpg-test-py-docs/)
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
-- [[Building a Local Wheel]]
