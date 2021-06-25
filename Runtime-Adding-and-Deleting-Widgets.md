@@ -1,12 +1,11 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Runtime-Adding-and-Deleting-Widgets).
+| [Basics](#basics) - [Adding/Deleting App Items](#adding-and-deleting-app-items) - [Deleting Only Children](#deleting-only-children) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Runtime-Adding-and-Deleting-Widgets) |
+|-|
 
-## 0.7.x
-
+## Basics
 With _Dear PyGui_ you can dynamically add and delete any items at runtime. This can be done by using a callback to run the desired item's `add_***` command and specifying the parent the item will belong to.
 By using the **before** keyword when adding a item you can control which item in the parent the new item will come before. Default will place the new widget at the end.
 
-## Adding/Deleting App Items
+## Adding and Deleting App Items
 Below is an example demonstrating adding and deleting app items during runtime:
 
 ```python
