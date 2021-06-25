@@ -8,6 +8,7 @@ We have added context managers as helpers for most container items.
 | Core Command | Context Manager |
 |--------------|-----------------|
 | **add_table** | **with table(...):** |
+| **add_table_row** | **with table_row(...):** |
 | **add_window** | **with window(...):** |
 | **add_menu_bar** | **with menu_bar(...):** |
 | **add_child** | **with child(...):** |
@@ -22,7 +23,18 @@ We have added context managers as helpers for most container items.
 | **add_tree_node** | **with tree_node(...):** |
 | **add_tooltip** | **with tooltip(...):** |
 | **add_popup** | **with popup(...):** |
-
+| **add_drag_payload** | **with payload(...):** |
+| **add_drawlist** | **with drawlist(...):** |
+| **add_viewport_drawlist** | **with viewport_drawlist(...):** |
+| **add_file_dialog** | **with file_dialog(...):** |
+| **add_filter_set** | **with filter_set(...):** |
+| **add_font** | **with font(...):** |
+| **add_font_registry** | **with font_registry(...):** |
+| **add_handler_registry** | **with handler_registry(...):** |
+| **add_plot** | **with plot(...):** |
+| **add_texture_registry** | **with texture_registry(...):** |
+| **add_value_registry** | **with value_registry(...):** |
+| **add_theme** | **with theme(...):** |
 
 ### Benefits:
 1. Automatically push the container to the container stack.
