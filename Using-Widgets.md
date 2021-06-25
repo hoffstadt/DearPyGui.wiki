@@ -1,8 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Using-Widgets).
+| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Using-Widgets) |
+|-|
 
-## 0.7.x
-
+## Basics
 Every input widget has a value which can be set using the **default_value** keyword when being created or at runtime by the command `set_value`.
 
 To access the value of a widget we can use the command `get_value`.
