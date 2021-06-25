@@ -37,7 +37,7 @@
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [Value Storage System (0.6)](https://github.com/hoffstadt/DearPyGui_06/wiki/Value-Storage-System)
-- [[Context Manager Containers | Context Manager Containers]]
+- [[Context Managers | Context Managers]]
 - [[Fonts and Unicode|Fonts]]
 
 ## Resources
