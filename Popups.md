@@ -15,7 +15,6 @@ with dpg.window(label="Tutorial"):
 
     dpg.add_text("Right Click Me")
 
-    # check out simple module for details
     with dpg.popup(dpg.last_item()):
         dpg.add_text("A popup")
 
