@@ -1,7 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Simple-Plots).
+| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Simple-Plots) |
+|-|
 
-## 0.7.x
+## Basics
 Simple plots take in a list and plot y-axis data against the number of items in the list. These can be line graphs or histograms and are demonstrated below:
 
 ```python
