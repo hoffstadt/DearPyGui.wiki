@@ -1,7 +1,7 @@
-## 0.6.x 
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Widget-ID-System).
+| [Basics](#basics) - [Example](#example) - [Generated IDs](#generated-ids) - [Recent IDs](#recent-ids) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Widget-ID-System) |
+|-|
 
-## 0.7.x
+## Basics
 In _Dear PyGui_, all items must have an associated unique ID. This is stricter than _Dear ImGui_ in which some widgets do not need an ID at all. The reasons for this:
 
 * To satisfy _Dear ImGui_'s requirements.
