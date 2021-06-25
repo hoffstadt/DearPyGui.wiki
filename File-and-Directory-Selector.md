@@ -63,7 +63,7 @@ with dpg.window(label="Tutorial", width=800, height=300):
 dpg.start_dearpygui()
 ```
 ## Customize
-File dialog widgets can be highly modified by using them as a container and adding widgets to it either by naming the fil dialog as the (as done in the above example with extension) or using context manager.
+File dialog widgets can be highly modified by using them as a container and adding widgets to it either by naming the file dialog as the (as done in the above example with extension) or using context manager.
 ```python
 import dearpygui.dearpygui as dpg
 
