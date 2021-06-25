@@ -42,7 +42,7 @@
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
-- [[Video Tutorials 0.6.x]]
+- [[Video Tutorials 0.6.x| Video Tutorials]]
 - [[Examples | Examples]]
 - [[Showcase]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
