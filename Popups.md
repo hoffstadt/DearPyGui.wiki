@@ -1,7 +1,5 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Popups).
-
-## 0.7.x
+| [Basics](#basics) - [Regular Usage](#regular-usage) - [Modal Usage](#modal-usage) - [Dialog Usage](#dialog-usage) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Popups) |
+|-|
 
 ## Basics
 Popups are windows that disappear when clicked off of. They are typically used as context menus when right-clicking a widget or as dialogs. In _Dear PyGui_ popups are just windows with *popup* set to **True**, *show* set to **False**, and a *clicked_handler* attached to a widget that shows the window when clicked.
