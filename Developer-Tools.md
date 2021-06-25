@@ -8,10 +8,12 @@ _Dear PyGui_ constains several useful developer tools which can help debug _Dear
 import dearpygui.dearpygui as dpg
 
 dpg.show_documentation()
+dpg.show_style_editor()
 dpg.show_debug()
 dpg.show_about()
 dpg.show_metrics()
-dpg.show_logger()
+dpg.show_font_manager()
+dpg.show_item_registry()
 
 dpg.start_dearpygui() 
 ```
