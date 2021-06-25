@@ -1,7 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Plots).
+| [Basics](#basics) - [Tips](#tips) - [Updating Series](#updating-series) - [Gallery](#gallery) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Plots) |
+|-|
 
-## 0.7.x
+## Basics
 Plots are composed of multiple components. These include plot axes, data series, and an optional legend. Below is the minimal example for creating a plot:
 ```python
 import dearpygui.dearpygui as dpg
