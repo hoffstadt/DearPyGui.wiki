@@ -1,8 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Creating-Widgets).
+| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Creating-Widgets) |
+|-|
 
-## 0.7.x
-
+## Basics
 DPG items can be broken down into :
 
 * regular items (i.e. inputs, buttons)
