@@ -1,8 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/File-and-Directory-Selector).
+| [Basics](#basics) - [File Extension](#file-extension) - [Customize](#customize) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/File-and-Directory-Selector) |
+|-|
 
-## 0.7.x
-## File and Directory Selector
+## Basics
 File Dialog widget has 2 main functions it can act as a normal file selector or a directory selector when `directory_selector` is set enabled.
 
 File dialogs can be accessed by calling add_file_dialog and must be given a return callback that will run only if the user selects the "OK" button. If the window is closed any other way the callback will not be ran.  
