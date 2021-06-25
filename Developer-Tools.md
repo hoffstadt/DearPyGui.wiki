@@ -1,7 +1,7 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Developer-Tools).
+| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Developer-Tools) |
+|-|
 
-## 0.7.x
+## Basics
 _Dear PyGui_ constains several useful developer tools which can help debug _Dear PyGui_ applications. They can be seen below:
 
 ```python
