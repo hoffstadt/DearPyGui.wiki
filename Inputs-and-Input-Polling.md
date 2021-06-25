@@ -1,5 +1,5 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Inputs-and-Input-Polling).
+| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Inputs-and-Input-Polling) |
+|-|
 
-## 0.7.x
+## Basics
 Under construction
