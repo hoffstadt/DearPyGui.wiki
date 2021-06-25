@@ -8,10 +8,7 @@ The primary window fills the viewport and resizes with it. It will also always r
 import dearpygui.dearpygui as dpg
 
 with dpg.window(label="Tutorial") as main_window:
-    radio = dpg.add_checkbox(label="Checkbox", default_value=False)
-    print("First value of the Radio Button is: ", dpg.get_value(radio))
-    dpg.set_value(radio, True)
-    print("Value after setting the Radio Button is: ", dpg.get_value(radio))
+    dpg.add_checkbox(label="Checkbox")
 
 dpg.set_primary_window(main_window, True)
 dpg.start_dearpygui()
