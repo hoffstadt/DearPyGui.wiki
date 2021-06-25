@@ -1,15 +1,11 @@
-## 0.6.x
-Go [here](https://github.com/hoffstadt/DearPyGui_06/wiki/Widget-Callbacks).
-
-## 0.7.x
-Most widgets have a callback which is submitted to a **queue of callbacks** when the widget is interacted with.
-
-Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
-
-| [Callback Basics](#callback-basics) - [User Data](#user-data) |
+| [Callback Basics](#callback-basics) - [User Data](#user-data) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Widget-Callbacks)|
 |-------------------------------------|
 
 ## Callback Basics
+
+Most widgets have a callback which is submitted to a **queue of callbacks** when the widget is interacted with.
+
+Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
 
 Callbacks in _Dear PyGui_ take **sender**, **app_data**, **user_data** arguments.
 
