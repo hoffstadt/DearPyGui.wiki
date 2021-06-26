@@ -6,6 +6,9 @@ _Dear PyGui_ constains several useful developer tools which can help debug _Dear
 
 ```python
 import dearpygui.dearpygui as dpg
+import dearpygui.logger as dpg_logger
+
+logger = dpg_logger.mvLogger()
 
 dpg.show_documentation()
 dpg.show_style_editor()
