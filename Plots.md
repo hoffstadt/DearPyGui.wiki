@@ -1,5 +1,16 @@
-| [Basics](#basics) - [Tips](#tips) - [Updating Series](#updating-series) - [Gallery](#gallery) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Plots) |
+| Table of Contents |
 |-|
+| [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Plots) |
+| [Basics](#basics) |
+| [Tips](#tips) |
+| [Updating Series](#updating-series) |
+| [Custom Axis Labels](#custom-axis-labels) |
+| [Multiple Y Axes](#multiple-y-axes) |
+| [Annotations](#annotations) |
+| [Drag Points & Lines](#drag-points-and-lines) |
+| [Querying](#querying) |
+| [Custom Context Menus](#custom-context-menus) |
+| [Gallery](#gallery) |
 
 ## Basics
 Plots are composed of multiple components. These include plot axes, data series, and an optional legend. Below is the minimal example for creating a plot:
@@ -30,9 +41,6 @@ with dpg.window(label="Tutorial"):
 
 dpg.start_dearpygui()
 ```
-Results:
-
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/plots.PNG)
 
 ## Tips
 
@@ -83,6 +91,192 @@ with dpg.window(label="Tutorial"):
 
 dpg.start_dearpygui()
 ```
+
+## Custom Axis Labels
+Custom labels can be set per axis using `set_axis_limits(...)`. For example:
+```python
+import dearpygui.dearpygui as dpg
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    with dpg.plot(label="Bar Series", height=-1, width=-1):
+        dpg.add_plot_legend()
+
+        # create x axis
+        dpg.add_plot_axis(dpg.mvXAxis, label="Student", no_gridlines=True)
+        dpg.set_axis_ticks(dpg.last_item(), (("S1", 11), ("S2", 21), ("S3", 31)))
+                
+        # create y axis
+        yaxis_id = dpg.add_plot_axis(dpg.mvYAxis, label="Score")      
+
+        # add series to y axis
+        dpg.add_bar_series([10, 20, 30], [100, 75, 90], label="Final Exam", weight=1, parent=yaxis_id)
+        dpg.add_bar_series([11, 21, 31], [83, 75, 72], label="Midterm Exam", weight=1, parent=yaxis_id)
+        dpg.add_bar_series([12, 22, 32], [42, 68, 23], label="Course Grade", weight=1, parent=yaxis_id)
+
+dpg.start_dearpygui()
+```
+## Multiple Y Axes
+In _Dear PyGui_ you can have up to 3 Y axes. Below is an example:
+```python
+import dearpygui.dearpygui as dpg
+from math import sin
+
+sindatax = []
+sindatay = []
+for i in range(0, 100):
+    sindatax.append(i/100)
+    sindatay.append(0.5 + 0.5*sin(50*i/100))
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    with dpg.plot(label="Multi Axes Plot", height=400, width=-1):
+
+        dpg.add_plot_legend()
+
+        # create x axis
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+
+        # create y axis 1
+        dpg.add_plot_axis(dpg.mvYAxis, label="y1")
+        dpg.add_line_series(sindatax, sindatay, label="y1 lines", parent=dpg.last_item())
+
+        # create y axis 2
+        dpg.add_plot_axis(dpg.mvYAxis, label="y2")
+        dpg.add_stem_series(sindatax, sindatay, label="y2 stem", parent=dpg.last_item())
+                
+        # create y axis 3
+        dpg.add_plot_axis(dpg.mvYAxis, label="y3 scatter")
+        dpg.add_scatter_series(sindatax, sindatay, label="y3", parent=dpg.last_item())
+
+dpg.start_dearpygui()
+```
+## Annotations
+Annotations can be used to mark locations on a plot. They do NOT belong to an axis in the same manner that series do. They are owned by the plot. The coordinates correspond to the 1st y axis. They are clamped by default. Below is an example:
+```python
+import dearpygui.dearpygui as dpg
+from math import sin
+
+sindatax = []
+sindatay = []
+for i in range(0, 100):
+    sindatax.append(i/100)
+    sindatay.append(0.5 + 0.5*sin(50*i/100))
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    with dpg.plot(label="Annotations", height=-1, width=-1):
+
+        dpg.add_plot_legend()
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=dpg.last_item())
+
+        # annotations belong to the plot NOT axis
+        dpg.add_plot_annotation(label="BL", default_value=(0.25, 0.25), offset=(-15, 15), color=[255, 255, 0, 255])
+        dpg.add_plot_annotation(label="BR", default_value=(0.75, 0.25), offset=(15, 15), color=[255, 255, 0, 255])
+        dpg.add_plot_annotation(label="TR not clampled", default_value=(0.75, 0.75), offset=(-15, -15), color=[255, 255, 0, 255], clamped=False)
+        dpg.add_plot_annotation(label="TL", default_value=(0.25, 0.75), offset=(-15, -15), color=[255, 255, 0, 255])
+        dpg.add_plot_annotation(label="Center", default_value=(0.5, 0.5), color=[255, 255, 0, 255])
+
+dpg.start_dearpygui()
+```
+
+## Drag Points and Lines
+Similar to annotations, drag lines/points belong to the plot and the values correspond to the 1st y axis. These items can be moved by clicking and dragging. You can also set a callback to be ran when they are interacted with! Below is a simple example:
+```python
+import dearpygui.dearpygui as dpg
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    with dpg.plot(label="Drag Lines/Points", height=-1, width=-1):
+        dpg.add_plot_legend()
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+        dpg.set_axis_limits(dpg.last_item(), -5, 5)
+        dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.set_axis_limits(dpg.last_item(), -5, 5)
+
+        # drag lines/points belong to the plot NOT axis
+        dpg.add_drag_line(label="dline1", color=[255, 0, 0, 255], default_value=2.0)
+        dpg.add_drag_line(label="dline2", color=[255, 255, 0, 255], vertical=False, default_value=-2)
+        dpg.add_drag_point(label="dpoint1", color=[255, 0, 255, 255], default_value=(1.0, 1.0))
+        dpg.add_drag_point(label="dpoint2", color=[255, 0, 255, 255], default_value=(-1.0, 1.0))
+
+dpg.start_dearpygui()
+```
+
+## Querying
+Querying allows the user to query a region of the plot by clicking and dragging the middle mouse button. Querying requires setting `query` to **True** when creating the plot. If you would like to be notified when the user is querying, you just set the callback of the plot. DPG will send the query area through the `app_data` argument as `(x_min, x_max, y_min, y_max)`. Alternatively, you can poll the plot for the query area by calling: `get_plot_query_area(...)` and `is_plot_queried(...)`. Below is an example using the callback:
+
+```python
+import dearpygui.dearpygui as dpg
+from math import sin
+
+sindatax = []
+sindatay = []
+for i in range(0, 100):
+    sindatax.append(i/100)
+    sindatay.append(0.5 + 0.5*sin(50*i/100))
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    dpg.add_text("Click and drag the middle mouse button!")
+    def query(sender, app_data, user_data):
+        dpg.set_axis_limits(user_data[0], app_data[0], app_data[1])
+        dpg.set_axis_limits(user_data[1], app_data[2], app_data[3])
+
+    # plot 1
+    with dpg.plot(no_title=True, height=400, callback=query, query=True, no_menus=True, width=-1) as plot_id:
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.add_line_series(sindatax, sindatay, parent=dpg.last_item())
+
+    # plot 2
+    with dpg.plot(no_title=True, height=400, no_menus=True, width=-1):          
+        xaxis_id2 = dpg.add_plot_axis(dpg.mvXAxis, label="x1")
+        yaxis_id2 = dpg.add_plot_axis(dpg.mvYAxis, label="y1")
+        dpg.add_line_series(sindatax, sindatay, parent=yaxis_id2)
+
+    # set plot 1 user data to axis so the query callback has access
+    dpg.configure_item(plot_id, user_data=(xaxis_id2,yaxis_id2))
+
+dpg.start_dearpygui()
+```
+
+## Custom Context Menus
+Plot series are actually containers! If you add widgets to a plot series, they will show up when you right-click the series in the legend. Below is an example:
+```python
+import dearpygui.dearpygui as dpg
+from math import sin
+
+sindatax = []
+sindatay = []
+for i in range(0, 100):
+    sindatax.append(i/100)
+    sindatay.append(0.5 + 0.5*sin(50*i/100))
+
+with dpg.window(label="Tutorial", width=400, height=400):
+
+    # create plot
+    dpg.add_text("Right click a series in the legend!")
+    with dpg.plot(label="Line Series", height=-1, width=-1):
+
+        dpg.add_plot_legend()
+
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+        yaxis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+
+        # series 1
+        dpg.add_line_series(sindatax, sindatay, label="series 1", parent=yaxis)
+        dpg.add_button(label="Delete Series 1", user_data = dpg.last_item(), parent=dpg.last_item(), callback=lambda s, a, u: dpg.delete_item(u))
+
+        # series 2
+        dpg.add_line_series(sindatax, sindatay, label="series 2", parent=yaxis)
+        dpg.add_button(label="Delete Series 2", user_data = dpg.last_item(), parent=dpg.last_item(), callback=lambda s, a, u: dpg.delete_item(u))
+
+dpg.start_dearpygui()
+```
+
 
 ## Gallery
 
