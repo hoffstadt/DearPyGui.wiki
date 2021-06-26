@@ -8,11 +8,11 @@ This logger has basic functionality
 Log levels can be set by setting the member log level to a desired level. Any new log lower than the set level will not show.
 Avaliable levels are:
 - Trace = 0
+- Debug = 1
 - Info = 2
-- Debug = 3
+- Warning = 3
 - Error = 4
-- Warning = 5
-- Critical = 6
+- Critical = 5
 
 Log can be cleared by setting the message count to zero `logger.count = 0`
 
@@ -31,10 +31,10 @@ logger.log("This is my logger. Just like an onion it has many levels.")
 
 def log_things(sender, app_data, user_data):
     user_data.log("We can log to a trace level.")
-    user_data.log_info("We can log to an info level.")
     user_data.log_debug("We can log to a debug level.")
-    user_data.log_error("We can log to a error level.")
+    user_data.log_info("We can log to an info level.")
     user_data.log_warning("We can log to a warning level.")
+    user_data.log_error("We can log to a error level.")
     user_data.log_critical("We can log to a critical level.")
 
 def set_level(sender, app_data, user_data):
@@ -48,7 +48,7 @@ def set_level(sender, app_data, user_data):
 
 with dpg.window():
     dpg.add_button(label="Log to logger", callback=log_things, user_data=logger)
-    level_options = {"Trace": 0, "Info": 1, "Debug": 2, "Error": 3, "Warning": 4, "Critical": 5}
+    level_options = {"Trace": 0, "Debug": 1, "Info": 2,  "Warning": 3, "Error": 4, "Critical": 5}
     dpg.add_radio_button(list(level_options.keys()), callback=set_level, user_data=[logger, level_options])
 
 dpg.start_dearpygui()
