@@ -1,9 +1,9 @@
-| [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Inputs-and-Input-Polling) |
+| [Handlers](#Handlers) - [Widget Handlers](#Widget-Handlers) - [Global Handlers](#Global-Handlers) - [Polling Item State](#Polling-Item-State)  - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Inputs-and-Input-Polling) |
 |-|
-## Polling
 
 ## Handlers
 Handlers are widgets that listen for certain events then run a callback when that event occurs.
+Handlers can be activated or deactivated by showing or hiding them. 
 
 ## Widget Handlers
 Widget handlers listen for events related to a widget such as:
@@ -49,7 +49,8 @@ Global handlers listen for events related to the viewport such as:
 * Release
 * Wheel
 
-Global handlers are required to be added to a handler registry. Shown below:
+Global handlers are required to be added to a handler registry. 
+Registries provide a grouping aspect to handlers allowing separation by input device. For example this can allow a mouse registry or a keyboard registry ect. Registries also give the ability to deactivate all their children handlers by simply turning off the show keyword in the registry.
 
 ```Python
 import dearpygui.dearpygui as dpg
@@ -78,6 +79,25 @@ def change_text(sender, app_data, user_data):
 with dpg.window(width=500, height=300):
     text_widget = dpg.add_text("Press any mouse button")
     dpg.add_mouse_down_handler(callback=change_text, user_data=text_widget)
+
+dpg.start_dearpygui()
+```
+
+## Polling Item State
+Polling item state is accessible through `get_item_state()` or all the light wrappers provided. These can be very powerful when combined with handlers as shown below.
+```python
+import dearpygui.dearpygui as dpg
+
+dpg.setup_registries()
+
+def change_text(sender, app_data, user_data):
+    if (dpg.is_item_hovered(user_data)):
+        dpg.set_value(user_data, f"Stop Hovering Me, Go away!!")
+    else:
+        dpg.set_value(user_data, f"Hover Me!")
+with dpg.window(width=500, height=300):
+    text_widget = dpg.add_text("Hover Me!")
+    dpg.add_mouse_move_handler(callback=change_text, user_data=text_widget)
 
 dpg.start_dearpygui()
 ```
