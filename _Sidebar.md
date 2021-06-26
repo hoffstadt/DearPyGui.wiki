@@ -27,7 +27,7 @@
   - [[3D Scene Widget and Engine]]
 
 - Advanced
-  - [[Inputs and Input Polling]]
+  - [[Events, Inputs, and Item Polling]]
   - [[Values]]
   - [[Runtime Adding and Deleting Widgets]]
 
