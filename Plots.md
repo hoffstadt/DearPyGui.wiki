@@ -93,7 +93,7 @@ dpg.start_dearpygui()
 ```
 
 ## Custom Axis Labels
-Custom labels can be set per axis using `set_axis_limits(...)`. For example:
+Custom labels can be set per axis using `set_axis_ticks(...)`. They can be reset with `reset_axis_ticks(...)`. An example can be found below:
 ```python
 import dearpygui.dearpygui as dpg
 
