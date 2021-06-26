@@ -1,5 +1,83 @@
 | [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Inputs-and-Input-Polling) |
 |-|
+## Polling
 
-## Basics
-Under construction
+## Handlers
+Handlers are widgets that listen for certain events then run a callback when that event occurs.
+
+## Widget Handlers
+Widget handlers listen for events related to a widget such as:
+* Activated
+* Active
+* Clicked
+* Deactivated
+* Edited
+* Focus
+* Hover
+* Resize
+* Toggled
+* Visible
+
+```Python
+import dearpygui.dearpygui as dpg
+
+def change_text(sender, app_data):
+    handler = sender
+    text_item = dpg.get_item_parent(handler)
+    dpg.set_value(text_item, f"Mouse Button ID: {app_data}")
+
+with dpg.window(width=500, height=300):
+    text_widget = dpg.add_text("Click me with any mouse button")
+    dpg.add_clicked_handler(text_widget, callback=change_text, user_data=text_widget)
+
+dpg.start_dearpygui()
+```
+ 
+
+## Global Handlers
+Global handlers listen for events related to the viewport such as:
+### Keys
+* Down
+* Press
+* Release
+### Mouse
+* Click
+* Double Click
+* Down
+* Drag
+* Move
+* Release
+* Wheel
+
+Global handlers are required to be added to a handler registry. Shown below:
+
+```Python
+import dearpygui.dearpygui as dpg
+
+def change_text(sender, app_data, user_data):
+    dpg.set_value(user_data, f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
+
+with dpg.window(width=500, height=300):
+    text_widget = dpg.add_text("Press any mouse button")
+    with dpg.handler_registry():
+        dpg.add_mouse_down_handler(callback=change_text, user_data=text_widget)
+
+dpg.start_dearpygui()
+```
+
+**However** if you call `dpg.setup_registries()` before using global handlers this will allow the creation of global handlers anywhere. This is because setup_registries creates a default registry that handlers can fall back to. 
+
+```Python
+import dearpygui.dearpygui as dpg
+
+dpg.setup_registries()
+
+def change_text(sender, app_data, user_data):
+    dpg.set_value(user_data, f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
+
+with dpg.window(width=500, height=300):
+    text_widget = dpg.add_text("Press any mouse button")
+    dpg.add_mouse_down_handler(callback=change_text, user_data=text_widget)
+
+dpg.start_dearpygui()
+```
