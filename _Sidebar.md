@@ -47,7 +47,7 @@
 - [[Showcase (0.6.x) | Showcase]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation 0.6.x](https://hoffstadt.github.io/DearPyGui_06/)
-- [API Documentation 0.7.x](https://hoffstadt.github.io/dpg-test-py-docs/)
+- [API Documentation](https://hoffstadt.github.io/DearPyGui/)
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
