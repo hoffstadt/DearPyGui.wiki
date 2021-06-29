@@ -24,6 +24,7 @@
   - [[Tooltips]]
   - [[Popups]]
   - [[Node Editor]]
+  - [[Filter Set]]
   - [[3D Scene Widget and Engine]]
 
 - Advanced
