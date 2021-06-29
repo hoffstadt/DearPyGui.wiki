@@ -18,7 +18,6 @@
   - [[Drawing API]]
   - [[Events, Inputs, and Item Polling]]
   - [[Runtime Adding and Deleting Widgets]]
-  - [[Item Configuration]]
   - [[Fonts and Unicode|Fonts]]
   - [[Themes]]
 
@@ -27,6 +26,10 @@
   - [[Textures]]
   - [[Child Operations, Slots]]
   - [[Filter Set]]
+  - [[Widget ID System]]
+  - [[Item Configuration]]
+  - [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
+  - [[Context Managers | Context Managers]]
 
 - Widgets
   - [[Simple Plots]]
@@ -37,11 +40,6 @@
   - [[Tooltips]]
   - [[Popups]]
   - [[Node Editor]]
-
-## Documentation
-- [[Widget ID System]]
-- [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
-- [[Context Managers | Context Managers]]
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
