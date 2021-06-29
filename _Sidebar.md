@@ -34,7 +34,6 @@
   - [[Runtime Adding and Deleting Widgets]]
 
 ## Documentation
-- [[Widgets]]
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Textures]]
