@@ -13,7 +13,7 @@
 | [Core Styles](#core-styles) - [Plot Styles](#plot-styles) - [Node Styles](#node-styles) |
 
 ## Basics
-In _Dear PyGui_, there is an app item called a "theme". A theme item is composed of theme colors and styles which are themselves app items. The theme can either be set as the default theme, attached to an app item type, or attached to a specific item. 
+In _Dear PyGui_, there is an app item container called a "theme". A theme is composed of theme colors and styles which are themselves app items. The theme can either be set as the default theme, attached to an app item type, a item container, or a specific item. 
 
 ## Categories
 Theme colors and styles fall into the following categories:
@@ -23,10 +23,10 @@ Theme colors and styles fall into the following categories:
 
 ## How does an app item decide its color/style?
 Every app item requires certain styles/colors to be set. When an app item is drawn, it performs several checks to locate the colors/styles its needs. The search order is:
-1. Locally attached theme item.
-2. Globally attached theme item (for current item type).
-3. Ancestor tree attached theme.
-4. User set default theme.
+1. [Locally attached theme item.](#apply-theme-to-specific-item)
+2. [Globally attached theme item.](#apply-theme-to-a-type)
+3. [Ancestor tree attached theme.](#apply-theme-to-a-container)
+4. [User set default theme.](#apply-default-theme)
 5. _Dear PyGui_ default theme.
 
 ## Apply theme to specific item
@@ -48,19 +48,21 @@ dpg.set_item_theme(button1, theme_id)
 dpg.start_dearpygui()
 ```
 
-## Apply default theme
-Below is an example of applying a default theme:
+## Apply theme to a type
+By applying a theme to a type, the theme only effects a specific app item type:
 ```python
 import dearpygui.dearpygui as dpg
 
+with dpg.window(label="tutorial") as window_id:
+    button1 = dpg.add_button(label="Button 1")
+    button2 = dpg.add_button(label="Button 2")
+
 # create a theme
-with dpg.theme(default_theme=True) as theme_id:
+with dpg.theme() as theme_id:
     dpg.add_theme_color(dpg.mvThemeCol_Button, (255, 140, 23), category=dpg.mvThemeCat_Core)
     dpg.add_theme_style(dpg.mvStyleVar_FrameRounding, 5, category=dpg.mvThemeCat_Core)
 
-with dpg.window(label="tutorial"):
-    button1 = dpg.add_button(label="Button 1")
-    button2 = dpg.add_button(label="Button 2")
+dpg.set_item_type_theme(dpg.mvButton, theme_id)
 
 dpg.start_dearpygui()
 ```
@@ -84,21 +86,20 @@ dpg.set_item_theme(window_id, theme_id)
 dpg.start_dearpygui()
 ```
 
-## Apply theme to a type
-By applying a theme to a type, the theme only effects a specific app item type:
+## Apply default theme
+Default themes will replace the default theme for every new item created.
+Below is an example of applying a default theme:
 ```python
 import dearpygui.dearpygui as dpg
 
-with dpg.window(label="tutorial") as window_id:
-    button1 = dpg.add_button(label="Button 1")
-    button2 = dpg.add_button(label="Button 2")
-
 # create a theme
-with dpg.theme() as theme_id:
+with dpg.theme(default_theme=True) as theme_id:
     dpg.add_theme_color(dpg.mvThemeCol_Button, (255, 140, 23), category=dpg.mvThemeCat_Core)
     dpg.add_theme_style(dpg.mvStyleVar_FrameRounding, 5, category=dpg.mvThemeCat_Core)
 
-dpg.set_item_type_theme(dpg.mvButton, theme_id)
+with dpg.window(label="tutorial"):
+    button1 = dpg.add_button(label="Button 1")
+    button2 = dpg.add_button(label="Button 2")
 
 dpg.start_dearpygui()
 ```
