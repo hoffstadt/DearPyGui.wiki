@@ -38,6 +38,7 @@
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Textures]]
+- [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
 - [[Context Managers | Context Managers]]
 - [[Fonts and Unicode|Fonts]]
 
