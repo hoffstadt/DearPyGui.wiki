@@ -33,23 +33,25 @@
   - [[Values]]
   - [[Runtime Adding and Deleting Widgets]]
 
-
 ## Documentation
 - [[Widgets]]
 - [[Item Configuration]]
 - [[Widget ID System]]
-- [Value Storage System (0.6)](https://github.com/hoffstadt/DearPyGui_06/wiki/Value-Storage-System)
+- [[Textures]]
 - [[Context Managers | Context Managers]]
 - [[Fonts and Unicode|Fonts]]
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
-- [[Video Tutorials 0.6.x| Video Tutorials]]
 - [[Examples | Examples]]
-- [[Showcase (0.6.x) | Showcase]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
-- [API Documentation 0.6.x](https://hoffstadt.github.io/DearPyGui_06/)
 - [API Documentation](https://hoffstadt.github.io/DearPyGui/)
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
+
+## 0.6.x
+- [[Video Tutorials 0.6.x| Video Tutorials]]
+- [[Showcase (0.6.x) | Showcase]]
+- [Value Storage System (0.6)](https://github.com/hoffstadt/DearPyGui_06/wiki/Value-Storage-System)
+- [API Documentation 0.6.x](https://hoffstadt.github.io/DearPyGui_06/)
