@@ -22,11 +22,9 @@ Next, consider looking through the Tutorial list on the sidebar!
 
 Internal Documentation: Run the `show_documentation` command from within the library to view the reference guide.
 
-Live Demo: A mostly complete showcase of Dear PyGui can be found by running the `show_demo` command in the dearpygui.demo module.
+Live Demo: A mostly complete showcase of _Dear PyGui_ can be found by running the `show_demo` command in the dearpygui.demo module.
 
 [Online API Reference](https://hoffstadt.github.io/DearPyGui/index.html)
-
-[Online API Reference (0.7 Early Release)](https://hoffstadt.github.io/dpg-test-py-docs/)
 
 ## Discussions
 - [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using _Dear PyGui_.
