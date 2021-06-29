@@ -1,97 +1,97 @@
-| [Basics](#basics) - [File Extension](#file-extension) - [Customize](#customize) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/File-and-Directory-Selector) |
+| [Basics](#basics) - [File Extension](#file-extension) - [Customizing](#customizing) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/File-and-Directory-Selector) - [Selecting Multiple Files](#selecting-multiple-files) - [Bookmarks](#bookmarks) |
 |-|
 
 ## Basics
-File Dialog widget has 2 main functions it can act as a normal file selector or a directory selector when `directory_selector` is set enabled.
-
-File dialogs can be accessed by calling add_file_dialog and must be given a return callback that will run only if the user selects the "OK" button. If the window is closed any other way the callback will not be ran.  
-
-The return callback's app_data argument will be filled out with the directory path, file name and other info as a list of strings.
+The file dialog widget can be used to select a single file, multiple files, or a directory. When the user clicks the **Ok** button, the dialog's callback is ran. Information is passed through the app_data argument. The simplest case is as a director picker. Below is the example:
 
 ```python
 import dearpygui.dearpygui as dpg
 
-def directory_picker(sender, app_data, user_dat):
-    dpg.add_file_dialog(callback=apply_selected_directory, directory_selector=True, user_data=user_dat)
+def callback(sender, app_data, user_data):
+    print("Sender: ", sender)
+    print("App Data: ", app_data)
 
-def apply_selected_directory(sender, app_data, user_data):
-    directory = app_data['file_path_name']
-    folder = app_data['file_name']
-    info_items = dpg.get_item_children(user_data)[1]
-    print(info_items)
-    for item in info_items:
-        if dpg.get_item_label(item) == "Directory Path":
-            dpg.set_value(item, directory)
-        else:
-            dpg.set_value(item, folder)
+file_dialog_id = dpg.add_file_dialog(directory_selector=True, show=False, callback=callback)
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    with dpg.group() as info:
-        dpg.add_text(label="Directory Path", default_value="directory", show_label=True, color=[255, 0, 0])
-        dpg.add_text(label="Folder", default_value="folder", show_label=True, color=[255, 0, 0])
-    dpg.add_button(label="Directory Selector", callback=directory_picker, user_data=info)
+    dpg.add_button(label="Directory Selector", callback=lambda: dpg.show_item(file_dialog_id))
 
 dpg.start_dearpygui()
 ```
-## File Extension
-File Extensions can be added after a file dialog has been opened. Do this by using `add_file_extension()` and setting the parent keyword to the file dialog. 
-```Python
-import dearpygui.dearpygui as dpg
-
-def directory_picker(sender, app_data, user_data):
-    dialog = dpg.add_file_dialog(callback=apply_selected_directory, user_data=user_data, default_filename="happy little file name" )
-    dpg.add_file_extension(".py", parent=dialog)
-
-def apply_selected_directory(sender, app_data, user_data):
-    directory = app_data['file_path_name']
-    folder = app_data['file_name']
-    info_items = dpg.get_item_children(user_data)[1]
-    print(info_items)
-    for item in info_items:
-        if dpg.get_item_label(item) == "Directory Path":
-            dpg.set_value(item, directory)
-        else:
-            dpg.set_value(item, folder)
-
-with dpg.window(label="Tutorial", width=800, height=300):
-    with dpg.group() as info:
-        dpg.add_text(label="Directory Path", default_value="directory", show_label=True, color=[255, 0, 0])
-        dpg.add_text(label="Folder", default_value="folder", show_label=True, color=[255, 0, 0])
-    dpg.add_button(label="Directory Selector", callback=directory_picker, user_data=info)
-
-dpg.start_dearpygui()
-```
-## Customize
-File dialog widgets can be highly modified by using them as a container and adding widgets to it either by naming the file dialog as the (as done in the above example with extension) or using context manager.
+## File Extensions
+File extensions are app items that are added to the file dialog. You can even set the color of the file extensions. Below is a simple example:
 ```python
 import dearpygui.dearpygui as dpg
 
-def directory_picker(sender, app_data, user_data):
-    with dpg.file_dialog(callback=apply_selected_directory, user_data=user_data, default_filename="happy little file name" ):
-        dpg.add_file_extension(".py")
-        dpg.add_button(label="fancy file dialog")
-        with dpg.child():
-            dpg.add_selectable(label="bookmark 1")
-            dpg.add_selectable(label="bookmark 2")
-            dpg.add_selectable(label="bookmark 3")
-        
+def callback(sender, app_data, user_data):
+    print("Sender: ", sender)
+    print("App Data: ", app_data)
 
-def apply_selected_directory(sender, app_data, user_data):
-    directory = app_data['file_path_name']
-    folder = app_data['file_name']
-    info_items = dpg.get_item_children(user_data)[1]
-    print(info_items)
-    for item in info_items:
-        if dpg.get_item_label(item) == "Directory Path":
-            dpg.set_value(item, directory)
-        else:
-            dpg.set_value(item, folder)
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as file_dialog_id:
+    dpg.add_file_extension(".*", color=(255, 255, 255, 255))
+    dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
+    dpg.add_file_extension(".h", color=(255, 0, 255, 255))
+    dpg.add_file_extension(".py", color=(0, 255, 0, 255))
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    with dpg.group() as info:
-        dpg.add_text(label="Directory Path", default_value="directory", show_label=True, color=[255, 0, 0])
-        dpg.add_text(label="Folder", default_value="folder", show_label=True, color=[255, 0, 0])
-    dpg.add_button(label="Directory Selector", callback=directory_picker, user_data=info)
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
 
 dpg.start_dearpygui()
 ```
+## Customizing
+File dialogs can be customized with a panel by just adding app items to the file dialog as if it were a regular container. Below is an example:
+```python
+
+import dearpygui.dearpygui as dpg
+
+def callback(sender, app_data, user_data):
+    print("Sender: ", sender)
+    print("App Data: ", app_data)
+
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as file_dialog_id:
+    dpg.add_file_extension(".*", color=(255, 255, 255, 255))
+    dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
+    dpg.add_file_extension(".h", color=(255, 0, 255, 255))
+    dpg.add_file_extension(".py", color=(0, 255, 0, 255))
+
+    dpg.add_button(label="fancy file dialog")
+    with dpg.child():
+        dpg.add_selectable(label="bookmark 1")
+        dpg.add_selectable(label="bookmark 2")
+        dpg.add_selectable(label="bookmark 3")
+
+with dpg.window(label="Tutorial", width=800, height=300):
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
+
+dpg.start_dearpygui()
+```
+
+## Selecting Multiple Files
+You can select multiple files by setting the `file_count` keywork:
+```python
+import dearpygui.dearpygui as dpg
+
+def callback(sender, app_data, user_data):
+    print("Sender: ", sender)
+    print("App Data: ", app_data)
+
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback, file_count=3) as file_dialog_id:
+    dpg.add_file_extension(".*", color=(255, 255, 255, 255))
+    dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
+    dpg.add_file_extension(".h", color=(255, 0, 255, 255))
+    dpg.add_file_extension(".py", color=(0, 255, 0, 255))
+
+    dpg.add_button(label="fancy file dialog")
+    with dpg.child():
+        dpg.add_selectable(label="bookmark 1")
+        dpg.add_selectable(label="bookmark 2")
+        dpg.add_selectable(label="bookmark 3")
+
+with dpg.window(label="Tutorial", width=800, height=300):
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
+
+dpg.start_dearpygui()
+```
+
+## Bookmarks
+Not ready yet.
