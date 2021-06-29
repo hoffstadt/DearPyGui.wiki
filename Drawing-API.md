@@ -28,7 +28,7 @@ Results:
 
 ## Images
 
-Drawlists can display images of types PNG, JPEG, or BMP. Images are drawn using draw_image
+Drawlists can display any textures including images of types PNG, JPEG, or BMP (See [Textures](https://github.com/hoffstadt/DearPyGui/wiki/Textures) for more detail). Images are drawn using draw_image.
 
 Using the keywords **pmin** and **pmax** we can define the upper left and lower right area of the rectangle that the image will be draw onto the canvas. The image will scale to fit the specified area.
 
