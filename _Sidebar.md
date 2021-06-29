@@ -51,6 +51,7 @@
 - [[Building For Contributors]]
 
 ## 0.6.x
+- [0.6.x Wiki](https://github.com/hoffstadt/DearPyGui_06/wiki)
 - [[Video Tutorials 0.6.x| Video Tutorials]]
 - [[Showcase (0.6.x) | Showcase]]
 - [Value Storage System (0.6)](https://github.com/hoffstadt/DearPyGui_06/wiki/Value-Storage-System)
