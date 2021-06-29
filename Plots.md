@@ -11,6 +11,8 @@
 | [Drag Points & Lines](#drag-points-and-lines) |
 | [Querying](#querying) |
 | [Custom Context Menus](#custom-context-menus) |
+| [Colors & Styles](#colors-and-styles) |
+| [Colormaps](#colormaps) |
 | [Gallery](#gallery) |
 
 ## Basics
@@ -321,6 +323,54 @@ with dpg.window(label="Tutorial", width=400, height=400):
 dpg.start_dearpygui()
 ```
 
+## Colors and Styles
+The color and styles of a plot and series can be changed using theme app item (see [this](https://github.com/hoffstadt/DearPyGui/wiki/Themes) for more details). Below is a simple example demonstrating this:
+```python
+import dearpygui.dearpygui as dpg
+from math import sin
+
+sindatax = []
+sindatay = []
+for i in range(0, 100):
+    sindatax.append(i/100)
+    sindatay.append(0.5 + 0.5*sin(50*i/100))
+
+with dpg.window(label="Tutorial"):
+
+    # create a theme for the plot
+    with dpg.theme() as plot_theme:
+        dpg.add_theme_color(dpg.mvPlotCol_XAxisGrid, (0, 255, 0), category=dpg.mvThemeCat_Plots)
+        dpg.add_theme_style(dpg.mvPlotStyleVar_MarkerSize, 5, category=dpg.mvThemeCat_Plots)
+
+    # create plot
+    with dpg.plot(label="Line Series", height=-1, width=-1):
+
+        # apply theme to plot
+        dpg.set_item_theme(dpg.last_item(), plot_theme)
+
+        # optionally create legend
+        dpg.add_plot_legend()
+
+        # REQUIRED: create x and y axes
+        dpg.add_plot_axis(dpg.mvXAxis, label="x")
+        yaxis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+
+        # create a theme for the series
+        with dpg.theme() as series_theme:
+            dpg.add_theme_color(dpg.mvPlotCol_Line, (0, 255, 0), category=dpg.mvThemeCat_Plots)
+            dpg.add_theme_style(dpg.mvPlotStyleVar_Marker, dpg.mvPlotMarker_Diamond, category=dpg.mvThemeCat_Plots)
+
+        # series belong to a y axis
+        dpg.add_stem_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=yaxis)
+
+        # apply theme to series
+        dpg.set_item_theme(dpg.last_item(), series_theme)
+
+dpg.start_dearpygui()
+``` 
+
+## Colormaps
+Under construction
 
 ## Gallery
 
