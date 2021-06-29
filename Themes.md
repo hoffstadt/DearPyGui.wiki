@@ -9,6 +9,7 @@
 | [Apply default theme](#apply-default-theme) |
  [Apply theme to a container](#apply-theme-to-a-container) |
 | [Apply theme to a type](#apply-theme-to-a-type) |
+| [Plot Markers](#plot-markers) |
 | [Core Colors](#core-colors) - [Plot Colors](#plot-colors) - [Node Colors](#node-colors) |
 | [Core Styles](#core-styles) - [Plot Styles](#plot-styles) - [Node Styles](#node-styles) |
 
@@ -103,6 +104,16 @@ with dpg.window(label="tutorial"):
 
 dpg.start_dearpygui()
 ```
+
+## Plot Markers
+| | |
+|-|-|
+| mvPlotMarker_None | mvPlotMarker_Circle |
+| mvPlotMarker_Square | mvPlotMarker_Diamond |
+| mvPlotMarker_Up | mvPlotMarker_Down |
+| mvPlotMarker_Left | mvPlotMarker_Right |
+| mvPlotMarker_Cross | mvPlotMarker_Plus |
+| mvPlotMarker_Asterisk |
 
 ## Core Colors
 | | | |
