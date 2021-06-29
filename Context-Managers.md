@@ -2,7 +2,7 @@
 |-|
 
 ## Basics
-We have added context managers as helpers for most container items.
+We have added context managers as helpers for most container items. For more detail, see [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack).
 
 | Core Command | Context Manager |
 |--------------|-----------------|
