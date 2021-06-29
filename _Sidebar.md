@@ -2,49 +2,53 @@
 * [[Sponsors]]
 * [[Glossary]]
 
-## Tutorials
+## Tutorials & Docs
 
 - [[Getting Started]]
 
-## Basics
-- [[Creating Widgets]]
-- [[Using Widgets]]
-- [[Widget Callbacks]]
-- [[Logging]]
-- [[Drawing API]]
-- [[Primary Window]]
-- [[Developer Tools]]
+- Basic
+  - [[Creating Widgets]]
+  - [[Using Widgets]]
+  - [[Widget Callbacks]]
+  - [[Logging]]
+  - [[Primary Window]]
+  - [[Developer Tools]]
 
-## Widgets
-- [[Simple Plots]]
-- [[Plots]]
-- [[Table API]]
-- [[File and Directory Selector]]
-- [[Menus]]
-- [[Tooltips]]
-- [[Popups]]
-- [[Node Editor]]
-- [[Filter Set]]
-- [[Themes]]
-- [[3D Scene Widget and Engine]]
+- Intermediate
+  - [[Drawing API]]
+  - [[Events, Inputs, and Item Polling]]
+  - [[Runtime Adding and Deleting Widgets]]
+  - [[Item Configuration]]
+  - [[Fonts and Unicode|Fonts]]
+  - [[Themes]]
+
+- Advanced
+  - [[Values]]
+  - [[Textures]]
+  - [[Child Operations, Slots]]
+  - [[Filter Set]]
+
+- Widgets
+  - [[Simple Plots]]
+  - [[Plots]]
+  - [[Table API]]
+  - [[File and Directory Selector]]
+  - [[Menus]]
+  - [[Tooltips]]
+  - [[Popups]]
+  - [[Node Editor]]
 
 ## Documentation
-- [[Events, Inputs, and Item Polling]]
-- [[Values]]
-- [[Runtime Adding and Deleting Widgets]]
-- [[Item Configuration]]
 - [[Widget ID System]]
-- [[Textures]]
-- [[Child Operations, Slots]]
 - [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
 - [[Context Managers | Context Managers]]
-- [[Fonts and Unicode|Fonts]]
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
 - [[Examples | Examples]]
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://hoffstadt.github.io/DearPyGui/)
+- [[3D Scene Widget and Engine]]
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
