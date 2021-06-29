@@ -6,37 +6,36 @@
 
 - [[Getting Started]]
 
-- Basic
-  - [[Creating Widgets]]
-  - [[Using Widgets]]
-  - [[Widget Callbacks]]
-  - [[Logging]]
-  - [[Drawing API]]
-  - [[Primary Window]]
-  - [[Developer Tools]]
+## Basics
+- [[Creating Widgets]]
+- [[Using Widgets]]
+- [[Widget Callbacks]]
+- [[Logging]]
+- [[Drawing API]]
+- [[Primary Window]]
+- [[Developer Tools]]
 
-- Widgets
-  - [[Simple Plots]]
-  - [[Plots]]
-  - [[Table API]]
-  - [[File and Directory Selector]]
-  - [[Menus]]
-  - [[Tooltips]]
-  - [[Popups]]
-  - [[Node Editor]]
-  - [[Filter Set]]
-  - [[Themes]]
-  - [[3D Scene Widget and Engine]]
-
-- Advanced
-  - [[Events, Inputs, and Item Polling]]
-  - [[Values]]
-  - [[Runtime Adding and Deleting Widgets]]
+## Widgets
+- [[Simple Plots]]
+- [[Plots]]
+- [[Table API]]
+- [[File and Directory Selector]]
+- [[Menus]]
+- [[Tooltips]]
+- [[Popups]]
+- [[Node Editor]]
+- [[Filter Set]]
+- [[Themes]]
+- [[3D Scene Widget and Engine]]
 
 ## Documentation
+- [[Events, Inputs, and Item Polling]]
+- [[Values]]
+- [[Runtime Adding and Deleting Widgets]]
 - [[Item Configuration]]
 - [[Widget ID System]]
 - [[Textures]]
+- [[Child Operations, Slots]]
 - [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
 - [[Context Managers | Context Managers]]
 - [[Fonts and Unicode|Fonts]]
