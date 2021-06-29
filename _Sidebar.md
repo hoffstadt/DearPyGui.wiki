@@ -18,7 +18,7 @@
 - Widgets
   - [[Simple Plots]]
   - [[Plots]]
-  - [Simple Table API 0.6](https://github.com/hoffstadt/DearPyGui_06/wiki/Simple-Table-API)
+  - [[Table API]]
   - [[File and Directory Selector]]
   - [[Menus]]
   - [[Tooltips]]
