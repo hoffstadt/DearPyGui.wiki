@@ -18,6 +18,9 @@ with dpg.window(label="Tutorial", width=800, height=300):
 
 dpg.start_dearpygui()
 ```
+### Notes:
+* If no file extensions have been added, the selector defaults to directories.
+
 ## File Extensions
 File extensions are app items that are added to the file dialog. You can even set the color of the file extensions. Below is a simple example:
 ```python
