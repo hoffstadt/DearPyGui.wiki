@@ -126,10 +126,10 @@ The following formats are currently supported:
 | Format | Static Texture | Dynamic Texture | Raw Texture |
 |--------|----------------|-----------------|-------------|
 | **mvFormat_Float_rgba** | ✅ | ✅ | ✅ |
-| **mvFormat_Float_rgb** | - | - | ✅ |
-| **mvFormat_Int_rgba** | - | - | ✅ |
-| **mvFormat_Int_rgb** | - | - | ✅* |
+| **mvFormat_Float_rgb** | - | - | ✅* |
+| **mvFormat_Int_rgba** | - | - | - |
+| **mvFormat_Int_rgb** | - | - | * |
 
 ### Notes:
-* **mvFormat_Int_rgb** not currently supported on MacOS
+* **mvFormat_Float_rgb** not currently supported on MacOS
 * More formats will be added in the future.
