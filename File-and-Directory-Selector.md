@@ -67,7 +67,7 @@ dpg.start_dearpygui()
 ```
 
 ## Selecting Multiple Files
-You can select multiple files by setting the `file_count` keywork:
+You can select multiple files by setting the `file_count` keyword:
 ```python
 import dearpygui.dearpygui as dpg
 
