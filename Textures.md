@@ -13,7 +13,7 @@ This textures are then used in the following App Items:
 * **mvImageButton**
 * **mvImageSeries**
 
-They are always 1D list or arrays.
+They are always 1D lists or arrays.
 
 ## Static Textures
 Static textures are used for images that do not change often. They are typically loaded at startup. If they need to be updated, you would delete and recreate them. These can either be regular data or an image file (using the `file` word). These accept python lists, tuples, numpy arrays, and any type that supports python's buffer protocol with contiguous data. Below is a simple example:
