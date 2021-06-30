@@ -39,8 +39,10 @@ To be able to demonstrate these features you must update the directory to that o
 ```python
 import dearpygui.dearpygui as dpg
 
+image_data = dpg.load_image('SpriteMapExample.png') # 0: width, 1: height, 2: channels, 3: data
+
 with dpg.texture_registry():
-    image_id = dpg.add_static_texture(100, 100, [], file='SpriteMapExample.png')
+    image_id = dpg.add_static_texture(image_data[0], image_data[1], image_data[3])
 
 with dpg.window(label="Tutorial"):
 
