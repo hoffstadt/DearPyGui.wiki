@@ -64,8 +64,6 @@ You can also draw to a window by just using the windows id or you can draw to th
 ```python
 import dearpygui.dearpygui as dpg
 
-import dearpygui.dearpygui as dpg
-
 # creating font and back viewport drawlists
 viewport_front = dpg.add_viewport_drawlist()
 viewport_back = dpg.add_viewport_drawlist(front=False)
