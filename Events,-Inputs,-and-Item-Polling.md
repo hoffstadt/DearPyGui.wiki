@@ -32,7 +32,7 @@ with dpg.window(width=500, height=300):
 
 dpg.start_dearpygui()
 ```
- 
+ ![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/widget_handlers.gif)
 
 ## Global Handlers
 Global handlers listen for events related to the viewport such as:
@@ -82,6 +82,7 @@ with dpg.window(width=500, height=300):
 
 dpg.start_dearpygui()
 ```
+ ![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/global_hanlders_global_registries.gif)
 
 ## Polling Item State
 Polling item state is accessible through `get_item_state()` or all the light wrappers provided. These can be very powerful when combined with handlers as shown below.
