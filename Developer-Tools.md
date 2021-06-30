@@ -23,4 +23,4 @@ dpg.start_dearpygui()
 
 Results:
 
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/developer_tools_2.PNG)
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/builtin_Dev_tools.PNG)
