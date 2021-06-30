@@ -55,7 +55,7 @@ dpg.start_dearpygui()
 
 Results:
 
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/drawing_api_2.PNG)
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/draw_images.PNG)
 
 ## Viewport and Window
 
@@ -77,3 +77,5 @@ with dpg.window(label="Tutorial"):
 
 dpg.start_dearpygui()
 ```
+Results:
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/draw_viewport.gif)
