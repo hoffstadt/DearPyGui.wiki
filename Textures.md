@@ -1,4 +1,4 @@
-| [Basics](#basics) - [Static Textures](#static-textures) - [Dynamic Textures](#dynamic-textures) - [Raw Textures](#raw-textures) - [Formats](#formats) |
+| [Basics](#basics) - [Static Textures](#static-textures) - [Dynamic Textures](#dynamic-textures) - [Raw Textures](#raw-textures) - [Formats](#formats) -[Loading Images](#loading-images) |
 |-|
 
 ## Basics
@@ -16,7 +16,7 @@ This textures are then used in the following App Items:
 They are always 1D lists or arrays.
 
 ## Static Textures
-Static textures are used for images that do not change often. They are typically loaded at startup. If they need to be updated, you would delete and recreate them. These can either be regular data or an image file (using the `file` word). These accept python lists, tuples, numpy arrays, and any type that supports python's buffer protocol with contiguous data. Below is a simple example:
+Static textures are used for images that do not change often. They are typically loaded at startup. If they need to be updated, you would delete and recreate them. These accept python lists, tuples, numpy arrays, and any type that supports python's buffer protocol with contiguous data. Below is a simple example:
 ```python
 import dearpygui.dearpygui as dpg
 
@@ -35,8 +35,6 @@ with dpg.window(label="Tutorial"):
 
 dpg.start_dearpygui()
 ```
-
-You could use an image with `dpg.add_static_texture(100, 100, [], file='SpriteMapExample.png')`.
 
 ## Dynamic Textures
 Dynamic textures are used for small to medium sized textures that can change per frame. These can be updated with `set_value(...)` but the width and height must be the same as when the texture was first created. These are similar to raw textures except these perform safety checks and conversion. Below is a simple example:
@@ -133,3 +131,41 @@ The following formats are currently supported:
 ### Notes:
 * **mvFormat_Float_rgb** not currently supported on MacOS
 * More formats will be added in the future.
+
+## Loading Images
+_Dear PyGui_ provides the function `load_image(...)` for loading image data from a file. This function returns a tuple where:
+* 0 -> width
+* 1 -> height
+* 2 -> channels
+* 3 -> data (1D array, mvBuffer)
+On failure, returns **None**.
+
+The accepted file types include:
+* JPEG (no 12-bit-per-channel JPEG OR JPEG with arithmetic coding)
+* PNG
+* BMP
+* PSD
+* GIF
+* HDR
+* PIC
+* PPM
+* PGM
+
+A simple example can be found below:
+```python
+import dearpygui.dearpygui as dpg
+
+image_info = dpg.load_image("Somefile.png")
+width = image_info[0]
+height = image_info[1]
+channels = image_info[2] # always 4
+data = image_info[3]     # actual 1D array
+
+with dpg.texture_registry():
+    texture_id = dpg.add_static_texture(width, height, data)
+
+with dpg.window(label="Tutorial"):
+    dpg.add_image(texture_id)
+
+dpg.start_dearpygui()
+```
