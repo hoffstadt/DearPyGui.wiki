@@ -155,11 +155,7 @@ A simple example can be found below:
 ```python
 import dearpygui.dearpygui as dpg
 
-image_info = dpg.load_image("Somefile.png")
-width = image_info[0]
-height = image_info[1]
-channels = image_info[2] # always 4
-data = image_info[3]     # actual 1D array
+width, height, channels, data = dpg.load_image("Somefile.png")
 
 with dpg.texture_registry():
     texture_id = dpg.add_static_texture(width, height, data)
