@@ -24,7 +24,7 @@ dpg.start_dearpygui()
 
 Results:
 
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/drawing_api_1.PNG)
+![](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/draw_items.PNG)
 
 ## Images
 
@@ -34,7 +34,7 @@ Using the keywords **pmin** and **pmax** we can define the upper left and lower 
 
 With keywords **uv_min** and **uv_max** we can define a scalar number of what area on the image should be drawn to the canvas. The default of uv_min = [0,0] and uv_max = [1,1] will display the entire image while uv_min = [0,0] uv_max = [0.5,0.5] will only show the first quarter of the drawing.
 
-To be able to demonstrate these features you must update the directory to that of an image on your computer, such as [SpriteMapExample.png](https://github.com/Pcothren/DearPyGui-Examples/blob/main/images/SpriteMapExample.png).
+To be able to demonstrate these features you must update the directory to that of an image on your computer, such as [SpriteMapExample.png](https://github.com/hoffstadt/DearPyGui/blob/assets/examples_wiki_0.8.x/draw_images.PNG).
 
 ```python
 import dearpygui.dearpygui as dpg
