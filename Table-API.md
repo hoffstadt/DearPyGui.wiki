@@ -128,7 +128,7 @@ import dearpygui.dearpygui as dpg
 
 with dpg.window(label="tutorial"):
 
-    with dpg.table(header_row=False, resizable=True, policy=dpg.mvTable_SizingStretch,
+    with dpg.table(header_row=False, resizable=True, policy=dpg.mvTable_SizingStretchProp,
                 borders_outerH=True, borders_innerV=True, borders_outerV=True):
 
         dpg.add_table_column(label="Header 1")
