@@ -11,7 +11,7 @@ Widget handlers listen for events related to a widget such as:
 * Active
 * Clicked
 * Deactivated
-* Edited
+* Deactivated After Edited
 * Focus
 * Hover
 * Resize
