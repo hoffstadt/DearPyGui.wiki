@@ -252,7 +252,7 @@ dpg.start_dearpygui()
 ```
 
 ## Querying
-Querying allows the user to query a region of the plot by clicking and dragging the middle mouse button. Querying requires setting `query` to **True** when creating the plot. If you would like to be notified when the user is querying, you just set the callback of the plot. DPG will send the query area through the `app_data` argument as `(x_min, x_max, y_min, y_max)`. Alternatively, you can poll the plot for the query area by calling: `get_plot_query_area(...)` and `is_plot_queried(...)`. Below is an example using the callback:
+Querying allows the user to select a region of the plot by clicking and dragging the middle mouse button. Querying requires setting `query` to **True** when creating the plot. If you would like to be notified when the user is querying, you just set the callback of the plot. DPG will send the query area through the `app_data` argument as `(x_min, x_max, y_min, y_max)`. Alternatively, you can poll the plot for the query area by calling: `get_plot_query_area(...)` and `is_plot_queried(...)`. Below is an example using the callback:
 
 ```python
 import dearpygui.dearpygui as dpg
