@@ -16,36 +16,37 @@ A Node Editor presents an editable schematic or graph, displaying nodes and the 
 ## Regular usage
 You must first create a node editor, followed by nodes which contains attributes. Attributes can contain any _Dear PyGui_ widgets. When a user attempts to link attributes, the node editor's callback is ran. DPG sends the attribute ID's through the _app_data_ argument of the callback. It is the developer's responsibility to create the link. Below is a basic example. You can grab an output pin and connect it to an input pin. You can detach a link by **ctrl** clicking and dragging the link away.
 ```python
+import dearpygui.dearpygui as dpg
 
-# callback runs when user attempts to connect attributes
-def link_callback(sender, app_data):
+with dpg.window(label="Tutorial", width=400, height=400):
+    # callback runs when user attempts to connect attributes
+    def link_callback(sender, app_data):
+        # app_data -> (link_id1, link_id2)
+        dpg.add_node_link(app_data[0], app_data[1], parent=sender)
 
-    # app_data -> (link_id1, link_id2)
-    dpg.add_node_link(app_data[0], app_data[1], parent=sender)
 
-# callback runs when user attempts to disconnect attributes
-def delink_callback(sender, app_data):
+    # callback runs when user attempts to disconnect attributes
+    def delink_callback(sender, app_data):
+        # app_data -> link_id
+        dpg.delete_item(app_data)
 
-   # app_data -> link_id
-   dpg.delete_item(app_data)
 
-with dpg.node_editor(callback=link_callback, delink_callback=delink_callback):
+    with dpg.node_editor(callback=link_callback, delink_callback=delink_callback):
+        with dpg.node(label="Node 1"):
+            with dpg.node_attribute(label="Node A1"):
+                dpg.add_input_float(label="F1", width=150)
 
-    with dpg.node(label="Node 1"):
+            with dpg.node_attribute(label="Node A2", attribute_type=dpg.mvNode_Attr_Output):
+                dpg.add_input_float(label="F2", width=150)
 
-        with dpg.node_attribute(label="Node A1"):
-            dpg.add_input_float(label="F1", width=150)
+        with dpg.node(label="Node 2"):
+            with dpg.node_attribute(label="Node A3"):
+                dpg.add_input_float(label="F3", width=200)
 
-        with dpg.node_attribute(label="Node A2", attribute_type=dpg.mvNode_Attr_Output):
-            dpg.add_input_float(label="F2", width=150)
+            with dpg.node_attribute(label="Node A4", attribute_type=dpg.mvNode_Attr_Output):
+                dpg.add_input_float(label="F4", width=200)
 
-    with dpg.node(label="Node 2"):
-
-        with dpg.node_attribute(label="Node A3"):
-            dpg.add_input_float(label="F3", width=200)
-
-        with dpg.node_attribute(label="Node A4", attribute_type=dpg.mvNode_Attr_Output):
-            dpg.add_input_float(label="F4", width=200)
+dpg.start_dearpygui()
 ```
 
 ## Selection Querying
