@@ -2,7 +2,8 @@
 |-|
 
 ## Basics
-For most use cases the render loop does not need to be considered and completely handled by `start_dearpygui()`. For more advanced use cases full access to the render loop is necessary.
+For most use cases the render loop does not need to be considered and is completely handled by `start_dearpygui()`. 
+For more advanced use cases full access to the render loop is necessary.
 
 To do this we have to do the following:
 1. create a viewport
