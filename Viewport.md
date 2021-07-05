@@ -23,7 +23,7 @@ with dpg.window(label="Example Window", width=300):
 dpg.start_dearpygui()
 ```
 
-## Manual Vieport
+## Manual Viewport
 A more general approach to viewport creation and modification can be seen below.
 
 To do this the viewport must be manually setup before applying settings.
