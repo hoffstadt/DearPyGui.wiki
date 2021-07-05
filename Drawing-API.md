@@ -4,7 +4,7 @@
 ## Basics
 _Dear PyGui_ has a low level drawing API that is well suited for primitive drawing, custom widgets or even dynamic drawings.
 
-Drawing commands can be issued to a drawlist, viewport_drawlist, or a window.
+Drawing commands can be used in containers like drawlist, viewport_drawlist, or a window.
 
 A drawlist widget is created by calling `add_drawlist` then items can be added by calling their respective draw commands. The origin for the drawing is in the top left and the y axis points down.
 
@@ -61,7 +61,7 @@ Results:
 
 ## Viewport and Window
 
-You can also draw to a window by just using the windows id or you can draw to the viewport foreground or background using a viewport_drawlist.
+You can also use all the same draw_* drawings commands with a window as the parent. Similarly you can draw to the viewport foreground or background by using a viewport_drawlist.
 
 ```python
 import dearpygui.dearpygui as dpg
