@@ -3,9 +3,8 @@
 
 ## Basics
 The viewport is the window created by the operating system that dpg will render onto. Default viewport creation is handled by `start_dearpygui()`.
-However it may be desired to control aspects of the viewport such as title, width, height, icons, ect.
 
-To do this the viewport must be manually setup before applying settings.
+It may be desired to control aspects of the viewport such as title, width, height, icons, ect. To do this the viewport must be manually setup before applying settings.
 
 ```Python
 import dearpygui.dearpygui as dpg
