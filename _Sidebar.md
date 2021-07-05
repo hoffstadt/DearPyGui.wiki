@@ -30,6 +30,7 @@
   - [[Item Configuration]]
   - [Parent Deduction & Container Stack](https://github.com/hoffstadt/DearPyGui/wiki/Parent-Deduction-&-Container-Stack)
   - [[Context Managers | Context Managers]]
+  - [[Render Loop | Render Loop]]
 
 - Widgets
   - [[Simple Plots]]
