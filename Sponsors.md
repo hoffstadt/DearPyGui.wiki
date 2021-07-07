@@ -41,6 +41,7 @@ Thank you to all of our past and present supporters!
 * [Torsten Rehn](https://github.com/trehn)
 * [Storm Coates](https://github.com/STORMAYY)
 * [Arad F.](https://github.com/Downmoto)
+* [John S.](https://github.com/Jah-On)
 
 ### ❤️ Supporter
 * [Jan Kolda](https://github.com/jendakolda)
