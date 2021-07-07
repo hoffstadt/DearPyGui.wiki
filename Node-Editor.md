@@ -18,18 +18,18 @@ You must first create a node editor, followed by nodes which contains attributes
 ```python
 import dearpygui.dearpygui as dpg
 
+# callback runs when user attempts to connect attributes
+def link_callback(sender, app_data):
+    # app_data -> (link_id1, link_id2)
+    dpg.add_node_link(app_data[0], app_data[1], parent=sender)
+
+
+# callback runs when user attempts to disconnect attributes
+def delink_callback(sender, app_data):
+    # app_data -> link_id
+    dpg.delete_item(app_data)
+
 with dpg.window(label="Tutorial", width=400, height=400):
-    # callback runs when user attempts to connect attributes
-    def link_callback(sender, app_data):
-        # app_data -> (link_id1, link_id2)
-        dpg.add_node_link(app_data[0], app_data[1], parent=sender)
-
-
-    # callback runs when user attempts to disconnect attributes
-    def delink_callback(sender, app_data):
-        # app_data -> link_id
-        dpg.delete_item(app_data)
-
 
     with dpg.node_editor(callback=link_callback, delink_callback=delink_callback):
         with dpg.node(label="Node 1"):
