@@ -11,7 +11,7 @@ Callbacks in _Dear PyGui_ take **sender**, **app_data**, **user_data** arguments
 
 The **sender** argument is used by _Dear PyGui_ to inform the callback which widget triggered the callback by sending the id.
 
-The **app_data** argument is used _Dear PyGui_ to send information to the callback.
+The **app_data** argument is used _Dear PyGui_ to send information to the callback. This includes the current value of most basic widgets.
 
 The **user_data** argument is data passed to callback when using the **user_data** keyword.
 
