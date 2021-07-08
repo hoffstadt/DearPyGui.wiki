@@ -12,11 +12,8 @@ import dearpygui.dearpygui as dpg
 filter_id = dpg.generate_uuid()
 input_id = dpg.generate_uuid()
 
-def callback(sender):
+def callback(sender, filter_string):
     
-    # get value from input box
-    filter_string = dpg.get_value(sender)
-
     # set value of filter set
     dpg.set_value(filter_id, filter_string)
 
