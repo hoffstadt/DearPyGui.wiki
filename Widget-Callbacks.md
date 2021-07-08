@@ -32,21 +32,3 @@ dpg.start_dearpygui()
 
 ## User Data
 In order to send data to the **user_data** keyword of your callback, you need to use the **user_data** keyword when you create the widget. This can be any python object. 
-
-### Note
-* **If the _user_data_ object is a callable, it will run and return the result each time the callback is ran**.
-
-```python
-import dearpygui.dearpygui as dpg
-
-def callback(sender, app_data, user_data):
-    print(sender, "\t", app_data, "\t", user_data)
-
-with dpg.window(label="Tutorial"):
-    
-    widget = dpg.add_input_text(label="Input")
-    dpg.add_button(label="Press me 1", callback=callback, user_data=5) # simply sends value through
-    dpg.add_button(label="Press me 2", callback=callback, user_data=lambda: dpg.get_value(widget)) # calls the lambda and sends result through
-
-dpg.start_dearpygui() 
-```
