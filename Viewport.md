@@ -38,6 +38,8 @@ A more general approach to viewport creation and modification can be seen below.
 import dearpygui.dearpygui as dpg
 
 vp = dpg.create_viewport(title='Custom Title', width=600, height=200) # create viewport takes in config options too!
+
+# must be called before showing viewport
 dpg.set_viewport_small_icon("path/to/icon.ico")
 dpg.set_viewport_large_icon("path/to/icon.ico")
 
