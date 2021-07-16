@@ -20,6 +20,7 @@
   - [[Runtime Adding and Deleting Widgets]]
   - [[Fonts and Unicode|Fonts]]
   - [[Themes]]
+  - [[Init Files]]
 
 - Advanced
   - [[Values]]
