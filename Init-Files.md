@@ -13,6 +13,9 @@
 * table column visible state
 * table column sorting state
 
+### Notes
+* Init files use the ID of the window. Make sure the ID does not change between sessions by generating the ID beforehand.
+
 ## Creating init files
 There are two procedures for creating **init** files:
 1. Use `save_init_file(...)` while your application is running.
