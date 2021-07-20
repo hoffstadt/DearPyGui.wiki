@@ -25,7 +25,6 @@ Thank you to all of our past and present supporters!
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cbxm)
-* [Michael Kadziela](https://github.com/Innominus)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
 * [Trinnik](https://github.com/Trinnik)
 * [Barney Mannerings](https://github.com/barnabee)
