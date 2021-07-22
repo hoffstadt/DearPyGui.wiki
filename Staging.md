@@ -58,12 +58,9 @@ import dearpygui.dearpygui as dpg
 class Button:
 
     def __init__(self, label):
-
         dpg.set_staging_mode(True)
-
         with dpg.staging_container() as self._staging_container_id:
             self._id = dpg.add_button(label=label)
-
         dpg.set_staging_mode(False)
 
     def set_callback(self, callback):
@@ -92,7 +89,6 @@ dpg.start_dearpygui()
 ```python
 import dearpygui.dearpygui as dpg
 
-
 class Window:
 
     def __init__(self, label):
@@ -106,7 +102,6 @@ class Window:
 
     def submit(self):
         dpg.unstage_items([self._id])
-
 
 class Button:
 
