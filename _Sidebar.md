@@ -33,6 +33,7 @@
   - [[Context Managers | Context Managers]]
   - [[Render Loop | Render Loop]]
   - [[Viewport | Viewport]]
+  - [Staging System](https://github.com/hoffstadt/DearPyGui/wiki/Staging)
 
 - Widgets
   - [[Simple Plots]]
