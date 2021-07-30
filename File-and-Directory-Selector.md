@@ -32,9 +32,10 @@ def callback(sender, app_data, user_data):
 
 with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as file_dialog_id:
     dpg.add_file_extension(".*", color=(255, 255, 255, 255))
+    dpg.add_file_extension("Source files (*.cpp *.h *.hpp){.cpp,.h,.hpp}", color=(0, 255, 255, 255))
     dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
-    dpg.add_file_extension(".h", color=(255, 0, 255, 255))
-    dpg.add_file_extension(".py", color=(0, 255, 0, 255))
+    dpg.add_file_extension(".h", color=(255, 0, 255, 255), custom_text="header")
+    dpg.add_file_extension("Python(.py){.py}", color=(0, 255, 0, 255))
 
 with dpg.window(label="Tutorial", width=800, height=300):
     dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
