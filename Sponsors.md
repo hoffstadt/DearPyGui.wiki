@@ -30,11 +30,11 @@ Thank you to all of our past and present supporters!
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
 * [RB Blackstone](https://github.com/RBBlackstone)
+* [Charles Ray](https://github.com/ray-5050)
 
 ### 🥈 Silver
 * [Jonathan Matthysen](https://github.com/JMatthysen)
 * [Keith Cuff](https://github.com/Cuffgp)
-* [Charles Ray](https://github.com/ray-5050)
 * [Emmanuel Aubert](https://github.com/Doudou3D)
 * [Tollis Hunt](https://github.com/MrSassyBritches)
 * [Torsten Rehn](https://github.com/trehn)
