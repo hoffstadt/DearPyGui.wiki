@@ -1,4 +1,4 @@
-Upcoming 3D Scene Widget and Engine. Can be found [here](https://github.com/hoffstadt/Marvel3D).
+Upcoming 3D Scene Widget and Engine. Can be found [here](https://github.com/hoffstadt/DearPy3D).
 
 ## Gallery
 
