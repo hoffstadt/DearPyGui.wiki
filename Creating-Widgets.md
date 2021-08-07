@@ -15,6 +15,7 @@ New items can be created by calling various `add_*` or `draw_*` functions. These
 Below is an example for creating a **window** container that parents a few other widgets:
 
 ```python
+
 import dearpygui.dearpygui as dpg
 
 
@@ -26,20 +27,20 @@ with dpg.window(label="Tutorial") as window:
 
     button1 = dpg.add_button(label="Press Me!")
 
-    slider_int = dpg.add_slider_int(label="Slide to the left!")
+    slider_int = dpg.add_slider_int(label="Slide to the left!",width=100)
     dpg.add_same_line(spacing=10)
-    slider_float = dpg.add_slider_float(label="Slide to the right!")
+    slider_float = dpg.add_slider_float(label="Slide to the right!",width=100)
 
     # An item's unique identifier (id) is returned when
-    # creating items. 
+    # creating items.
     print(f"Printing item id's: {window}, {button1}, {slider_int}, {slider_float}")
 
 # If you want to add an item to an existing container, you
-# can specify which by passing the container's id as the 
+# can specify which by passing the container's id as the
 # "parent" parameter.
-button2 = dpg.add_button(label="Don't forget me!", parent=window)
+button2=dpg.add_button(label="Don't forget me!", parent=window)
 
-dpg.start_dearpygui() 
+dpg.start_dearpygui()
 ```
 
 Result (needs update):
