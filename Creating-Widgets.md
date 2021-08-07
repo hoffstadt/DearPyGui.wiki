@@ -32,7 +32,7 @@ with dpg.window(label="Tutorial") as window:
 
     # An item's unique identifier (id) is returned when
     # creating items. 
-    print(f"Printing item id's: {window}, {button1}, {slider_int}, {slider_float}",
+    print(f"Printing item id's: {window}, {button1}, {slider_int}, {slider_float}")
 
 # If you want to add an item to an existing container, you
 # can specify which by passing the container's id as the 
