@@ -1,7 +1,6 @@
 | [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Creating-Widgets) |
 |-|
 
-## Basics
 DPG items can be broken down into a couple of categories:
 * **container** items (i.e. `window`, `popup`, `child`, `tooltip`)
 * **widget**, or "regular" items (i.e. most non-container items)
