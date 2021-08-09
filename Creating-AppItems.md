@@ -62,6 +62,7 @@ button2=dpg.add_button(label="Don't forget me!", parent=window)
 dpg.start_dearpygui()
 
 ```
+![](https://github.com/Atlamillias/DearPyGui-Stuff/blob/main/dpg_creating_widgets_ex1.png)
 
 ## Other AppItems (i.e. everything else)
 Event **handlers**, **registries**, **group**, **same_line**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
