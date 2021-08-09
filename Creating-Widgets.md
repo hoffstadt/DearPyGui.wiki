@@ -24,6 +24,7 @@ Event **handlers**, **registries**, and **themes** are also appitems. These are 
 
 
 
+# Example
 Below is an example for creating a **window** container that parents a few other widgets:
 
 ```python
