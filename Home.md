@@ -5,7 +5,6 @@
   <img src="https://github.com/hoffstadt/DearPyGui/blob/assets/newlogo.jpg?raw=true" alt="Dear PyGui">
 </div>
 
-## Introduction
 
 Welcome to the _Dear PyGui_ wiki! Always in construction - feel free to edit and contribute!
 
@@ -16,7 +15,7 @@ Features include traditional GUI elements to display text, images and various co
 As a GUI toolkit, it is well suited for creating simple user interfaces to wrap basic command line interfaces as well as to developing complex and demanding graphical interfaces. It offers a solid framework for developing science, engineering, games, data science and other applications that require fast and interactive interfaces.
 
 ## How To Use The Docs
-If you're ready to start using _Dear PyGui_ visit the [[Getting Started]].
+If you're ready to start using _Dear PyGui_ visit the [[introduction]].
 
 Next, consider looking through the Tutorial list on the sidebar!
 
