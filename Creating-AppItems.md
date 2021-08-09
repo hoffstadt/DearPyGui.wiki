@@ -30,7 +30,7 @@ dpg.start_dearpygui()
 ![](https://github.com/Atlamillias/DearPyGui-Stuff/blob/main/wiki%20images/dpg_creating_appitems_ex2.png)
 
 ## Widgets
-**Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include **buttons**, **sliders**, **inputs**, and even other containers such as **windows** and **tree nodes**.
+**Widgets** are appitems that are considered to be a visual (and usually interactable) element in your user interface. These include **buttons**, **sliders**, **inputs**, and even other containers such as **windows** and **tree nodes**.
 
 Below is an example for creating a **window** container that parents a few other widgets:
 
