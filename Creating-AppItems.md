@@ -10,7 +10,7 @@ DearPyGui can be broken down into a few of categories:
 ## AppItems
 Everything created in DearPyGui is an **appitem**. New appitems can be created by calling various `add_*` or `draw_*` functions. These commands return a unique identifier that can be used to later refer to the item. **Widgets** and **containers** are also appitems - but not every appitem is necessarily a widget or container. All appitems must be parented by another appitem (with the *sole* exception being **window** items).
 
-All appitems have the following optional parameters: `label`, `id`, `user_data`, `indent`, and `use_internal_label`. The `id` is generated automatically and normally does not need to be included. A `label` serves as the display name for an appitem. Passing a value to `indent` will allow you some control on an item's horizontal position, while `user_data` can be any value and is frequently used for `callbacks`.
+All appitems have the following optional parameters: `label`, `id`, `user_data`, `indent`, and `use_internal_label`. The `id` is generated automatically and normally does not need to be included. A `label` serves as the display name for an appitem. Passing a value to `indent` will allow you some control on an item's horizontal position, while `user_data` can be any value and is frequently used for **callbacks**.
 
 
 ## Containers
