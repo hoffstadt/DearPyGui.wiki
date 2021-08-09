@@ -1,15 +1,27 @@
 | [Basics](#basics) - [0.6.x](https://github.com/hoffstadt/DearPyGui_06/wiki/Creating-Widgets) |
 |-|
 
-DPG items can be broken down into a couple of categories:
-* **container** items (i.e. `window`, `popup`, `child`, `tooltip`)
-* **widget**, or "regular" items (i.e. most non-container items)
+DearPyGui can be broken down into a few of categories:
+* **appitems**
+* **widgets**
+* **containers**
 
-New items can be created by calling various `add_*` or `draw_*` functions. These commands return a unique identifier that can be used to refer to an item later.
+
+# AppItems
+Everything created in DearPyGui is an **appitem**. New appitems can be created by calling various `add_*` or `draw_*` functions. These commands return a unique identifier that can be used to later refer to the item. **Widgets** and **containers** are also appitems - but not every appitem is necessarily a widget or container. All appitems must be parented by another appitem (with the *sole* exception being **window** items).
 
 
-## Containers
-**Container** items act as -- well, *containers*. They are used to parent and store other widgets (including other containers). Not only can most be created by calling their corresponding `add_` function, but they can also be created by calling appropriately-named context manager functions. Using the context-manager-decorated functions is the most convenient (and recommended) way to create new containers.
+# Containers
+**Container** items act as -- well, *containers*. They are used to parent and store other widgets (including other containers). Not only can most be created by calling their corresponding `add_` function, but they can also be created by calling appropriately-named context manager functions. Using these functions is the most convenient (and recommended) way to create new containers.
+
+
+# Widgets
+**Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include buttons, sliders, inputs, and even other containers such as windows and tree nodes.
+
+
+# Other AppItems (i.e. everything else)
+Event **handlers**, **registries**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
+
 
 Below is an example for creating a **window** container that parents a few other widgets:
 
@@ -40,4 +52,5 @@ with dpg.window(label="Tutorial") as window:
 button2=dpg.add_button(label="Don't forget me!", parent=window)
 
 dpg.start_dearpygui()
+
 ```
