@@ -16,11 +16,11 @@ Everything created in DearPyGui is an **appitem**. New appitems can be created b
 
 
 ## Widgets
-**Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include buttons, sliders, inputs, and even other containers such as windows and tree nodes.
+**Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include **buttons**, **sliders**, **inputs**, and even other containers such as **windows** and **tree nodes**.
 
 
 ## Other AppItems (i.e. everything else)
-Event **handlers**, **registries**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
+Event **handlers**, **registries**, **group**, **same_line**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
 
 
 
