@@ -2,9 +2,9 @@
 |-|
 
 DearPyGui can be broken down into a few of categories:
-* **appitems**
-* **widgets**
-* **containers**
+* **AppItems**
+* **Widgets**
+* **Containers**
 
 
 ## AppItems
