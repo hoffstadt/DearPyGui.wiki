@@ -12,19 +12,25 @@ Everything created in DearPyGui is an **appitem**. New appitems can be created b
 
 
 ## Containers
-**Container** items act as -- well, *containers*. They are used to parent and store other widgets (including other containers). Not only can most be created by calling their corresponding `add_` function, but they can also be created by calling appropriately-named context manager functions. Using these functions is the most convenient (and recommended) way to create new containers.
+**Container** items act as -- well, *containers*. They are used to parent and store other widgets (including other containers). In addition to creating them by calling their corresponding `add_` function, they can also be created by calling their appropriately-named context manager function. Using these functions is the most convenient (and recommended) way to create new containers.
 
+Below is an example of creating two new **window** items using their context manager function and starting the application:
+```python
+import dearpygui.dearpygui as dpg
+
+# Python context managers are used using the `with` statement 
+with dpg.window(label="Window1", pos=(0,0)) as window1:
+    ...
+
+with dpg.window(label="Window2", pos=(100,0)) as window2:
+    ...
+
+dpg.start_dearpygui()
+```
 
 ## Widgets
 **Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include **buttons**, **sliders**, **inputs**, and even other containers such as **windows** and **tree nodes**.
 
-
-## Other AppItems (i.e. everything else)
-Event **handlers**, **registries**, **group**, **same_line**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
-
-
-
-# Example
 Below is an example for creating a **window** container that parents a few other widgets:
 
 ```python
@@ -56,3 +62,8 @@ button2=dpg.add_button(label="Don't forget me!", parent=window)
 dpg.start_dearpygui()
 
 ```
+
+## Other AppItems (i.e. everything else)
+Event **handlers**, **registries**, **group**, **same_line**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
+
+
