@@ -4,7 +4,7 @@
 **Widgets** make up the bulk of a DearPyGui interface. They are your go-to appitems for **accepting input**, **displaying information**, and overall **interaction** between user and application. Some containers such as **tree nodes** are also considered widgets.
 
 ## Input Widgets
-You can think of an **input widget** as your typical text field, slider - anything that would serve to accept information. All widgets that accept and store data have the `default_value` parameter, which is empty by default. By including a value to this parameter when creating the widget, you can change the widget's initial starting value. The **type** that this value can be depends on the widget. For example, an `input_int`'s default value needs to be an integer, or `int`. See the below example of a **window** container parenting two **input_text**'s, and two **slider_float**'s - passing one of each a `default_value`:
+You can think of an **input widget** as your typical text field, slider, or anything that would serve to accept information. All widgets that accept and store data have the `default_value` parameter, which is empty by default. By including a value to this parameter when creating the widget, you can change the widget's initial starting value. The **type** that this value can be depends on the widget. For example, an `input_int`'s default value needs to be an integer, or `int`. See the below example of a **window** container parenting two **input_text**'s, and two **slider_float**'s - passing one of each a `default_value`:
 
 ```python
 import dearpygui.dearpygui as dpg
