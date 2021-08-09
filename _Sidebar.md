@@ -4,10 +4,9 @@
 
 ## Tutorials & Docs
 
-- [[Getting Started]]
-
 - Basics
-  - [Creating AppItems](https://github.com/hoffstadt/DearPyGui/wiki/Creating-AppItems)
+  - [[Getting Started]]
+  - [[Creating AppItems]]
   - [[Using Widgets]]
   - [[Widget Callbacks]]
   - [[Logging]]
