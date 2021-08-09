@@ -41,7 +41,3 @@ button2=dpg.add_button(label="Don't forget me!", parent=window)
 
 dpg.start_dearpygui()
 ```
-
-Result (needs update):
-
-![](https://github.com/hoffstadt/DearPyGui/blob/assets/wiki_images/creating_widgets_1.PNG)
