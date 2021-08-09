@@ -4,8 +4,8 @@
 
 ## Tutorials & Docs
 
-- Basics
-  - [[Getting Started]]
+- Getting Started
+  - [[Introduction]]
   - [[Creating AppItems]]
   - [[Using Widgets]]
   - [[Widget Callbacks]]
