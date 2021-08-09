@@ -27,6 +27,7 @@ with dpg.window(label="Window2", pos=(100,0)) as window2:
 
 dpg.start_dearpygui()
 ```
+![](https://github.com/Atlamillias/DearPyGui-Stuff/blob/main/wiki%20images/dpg_creating_appitems_ex2.png)
 
 ## Widgets
 **Widgets** are appitems that are considered to be a visual (and sometimes interactable) element in your user interface. These include **buttons**, **sliders**, **inputs**, and even other containers such as **windows** and **tree nodes**.
@@ -62,7 +63,7 @@ button2=dpg.add_button(label="Don't forget me!", parent=window)
 dpg.start_dearpygui()
 
 ```
-![](https://github.com/Atlamillias/DearPyGui-Stuff/blob/main/dpg_creating_widgets_ex1.png)
+![](https://github.com/Atlamillias/DearPyGui-Stuff/blob/main/wiki%20images/dpg_creating_widgets_ex1.png)
 
 ## Other AppItems (i.e. everything else)
 Event **handlers**, **registries**, **group**, **same_line**, and **themes** are also appitems. These are under-the-hood items for customizing the functionality, flow, and overall look of your interface.
