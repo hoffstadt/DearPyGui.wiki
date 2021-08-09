@@ -7,7 +7,7 @@
 - [[Getting Started]]
 
 - Basics
-  - [Creating Items](https://github.com/hoffstadt/DearPyGui/wiki/Creating-Widgets)
+  - [Creating AppItems](https://github.com/hoffstadt/DearPyGui/wiki/Creating-AppItems)
   - [[Using Widgets]]
   - [[Widget Callbacks]]
   - [[Logging]]
