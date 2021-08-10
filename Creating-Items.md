@@ -10,7 +10,7 @@ DearPyGui can be broken down into a few of categories:
 ## Items
 Everything created in _Dear_PyGui_ is an **item**. New items can be created by calling various `add_*` or `draw_*` functions. These commands return a unique identifier that can be used to later refer to the item. **UI items** and **containers** are also **items** - but not every **item** is necessarily a **UI item** or **container**. Most items must be parented by another item.
 
-All items have the following optional parameters: `label`, `id`, `user_data`, `indent`, and `use_internal_label`. The `id` is generated automatically and normally does not need to be included. A `label` serves as the display name for an item. Passing a value to `indent` will allow you some control on an item's horizontal position, while `user_data` can be any value and is frequently used for **callbacks**.
+All items have the following optional parameters: `label`, `id`, `user_data`, and `use_internal_label`. The `id` is generated automatically and normally does not need to be included. A `label` serves as the display name for an item, while `user_data` can be any value and is frequently used for **callbacks**.
 
 
 ## Containers
