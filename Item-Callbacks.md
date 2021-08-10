@@ -3,13 +3,13 @@
 
 ## Callback Basics
 
-Most widgets have a callback which is submitted to a **queue of callbacks** when the widget is interacted with.
+Most UI items have a callback which is submitted to a **queue of callbacks** when the item is interacted with.
 
-Callbacks are used to give functionality to widgets. Callbacks can either be assigned to the widget upon creation or after creation using `set_item_callback` as shown in the code below.
+Callbacks are used to give functionality to items. Callbacks can either be assigned to the item upon creation or after creation using `set_item_callback` as shown in the code below.
 
 Callbacks in _Dear PyGui_ take **sender**, **app_data**, **user_data** arguments.
 
-The **sender** argument is used by _Dear PyGui_ to inform the callback which widget triggered the callback by sending the id.
+The **sender** argument is used by _Dear PyGui_ to inform the callback which item triggered the callback by sending the id.
 
 The **app_data** argument is used _Dear PyGui_ to send information to the callback. This includes the current value of most basic widgets.
 
@@ -31,4 +31,4 @@ dpg.start_dearpygui()
 ```
 
 ## User Data
-In order to send data to the **user_data** keyword of your callback, you need to use the **user_data** keyword when you create the widget. This can be any python object. 
+In order to send data to the **user_data** keyword of your callback, you need to use the **user_data** keyword when you create the item (it actually just needs a second positional argument). This can be any python object. 
