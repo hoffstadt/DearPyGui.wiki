@@ -6,9 +6,9 @@
 
 - Getting Started
   - [[Introduction]]
-  - [[Creating AppItems]]
-  - [[Using Widgets]]
-  - [[Widget Callbacks]]
+  - [[Creating Items]]
+  - [[Using Items]]
+  - [[Item Callbacks]]
   - [[Logging]]
   - [[Primary Window]]
   - [[Developer Tools]]
