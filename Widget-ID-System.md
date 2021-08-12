@@ -2,7 +2,7 @@
 |-|
 
 ## Basics
-In _Dear PyGui_, all items must have an associated unique ID. This is stricter than _Dear ImGui_ in which some widgets do not need an ID at all. The reasons for this:
+In _Dear PyGui_, all items must have an associated unique ID (UUID). This is stricter than _Dear ImGui_ in which some widgets do not need an ID at all. The reasons for this:
 
 * To satisfy _Dear ImGui_'s requirements.
 * To allow for modifications of the item at runtime.
@@ -46,6 +46,24 @@ with dpg.window(label="Example"):
 
     dpg.add_button(label="Press me", callback=callback)
     dpg.add_input_int(label="Input", id=unique_id)
+
+dpg.start_dearpygui()
+```
+
+## Aliases (added in 0.8.62)
+An alias is a string that takes the place of the regular **int** ID. Aliases can be used anywhere UUID's can be used. It is the user's responsibility to make sure aliases are unique. For more details, see [Aliases](https://github.com/hoffstadt/DearPyGui/wiki/Aliases).
+A simple example can be seen below:
+
+```python
+import dearpygui.dearpygui as dpg
+
+def callback():
+    print(dpg.get_value("unique_id"))
+
+with dpg.window(label="Example"):
+
+    dpg.add_button(label="Press me", callback=callback)
+    dpg.add_input_int(label="Input", id="unique_id")
 
 dpg.start_dearpygui()
 ```
