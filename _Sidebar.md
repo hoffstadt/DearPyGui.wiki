@@ -23,6 +23,7 @@
 
 - Advanced
   - [[Values]]
+  - [[Aliases]]
   - [[Textures]]
   - [[Child Operations, Slots]]
   - [[Filter Set]]
