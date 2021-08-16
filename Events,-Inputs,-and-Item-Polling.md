@@ -90,10 +90,11 @@ import dearpygui.dearpygui as dpg
 dpg.setup_registries()
 
 def change_text(sender, app_data):
-    if (dpg.is_item_hovered("text_item")):
+    if dpg.is_item_hovered("text_item"):
         dpg.set_value("text_item", f"Stop Hovering Me, Go away!!")
     else:
         dpg.set_value(user_data, f"Hover Me!")
+
 with dpg.window(width=500, height=300):
     dpg.add_text("Hover Me!", id="text_item")
     dpg.add_mouse_move_handler(callback=change_text)
