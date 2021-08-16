@@ -42,15 +42,15 @@ import dearpygui.dearpygui as dpg
 width, height, channels, data = dpg.load_image('SpriteMapExample.png') # 0: width, 1: height, 2: channels, 3: data
 
 with dpg.texture_registry():
-    image_id = dpg.add_static_texture(width, height, data)
+    dpg.add_static_texture(width, height, data, id="image_id")
 
 with dpg.window(label="Tutorial"):
 
     with dpg.drawlist(width=700, height=700):
 
-        dpg.draw_image(image_id, (0, 400), (200, 600), uv_min=(0, 0), uv_max=(1, 1))
-        dpg.draw_image(image_id, (400, 300), (600, 500), uv_min=(0, 0), uv_max=(0.5, 0.5))
-        dpg.draw_image(image_id, (0, 0), (300, 300), uv_min=(0, 0), uv_max=(2.5, 2.5))
+        dpg.draw_image("image_id", (0, 400), (200, 600), uv_min=(0, 0), uv_max=(1, 1))
+        dpg.draw_image("image_id", (400, 300), (600, 500), uv_min=(0, 0), uv_max=(0.5, 0.5))
+        dpg.draw_image("image_id", (0, 0), (300, 300), uv_min=(0, 0), uv_max=(2.5, 2.5))
 
 dpg.start_dearpygui()
 ```
@@ -67,14 +67,14 @@ You can also use all the same draw_* drawings commands with a window as the pare
 import dearpygui.dearpygui as dpg
 
 # creating font and back viewport drawlists
-viewport_front = dpg.add_viewport_drawlist()
-viewport_back = dpg.add_viewport_drawlist(front=False)
+dpg.add_viewport_drawlist(id="viewport_front")
+dpg.add_viewport_drawlist(front=False, id="viewport_back")
 
 with dpg.window(label="Tutorial", width=300, height=300):
     dpg.add_text("Move the window over the drawings to see the effects.", wrap=300)
     dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255))
-    dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255), parent=viewport_front)
-    dpg.draw_circle((200, 200), 25, color=(255, 255, 255, 255), parent=viewport_back)
+    dpg.draw_circle((100, 100), 25, color=(255, 255, 255, 255), parent="viewport_front")
+    dpg.draw_circle((200, 200), 25, color=(255, 255, 255, 255), parent="viewport_back")
 
 dpg.start_dearpygui()
 ```
