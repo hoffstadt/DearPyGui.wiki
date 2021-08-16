@@ -7,9 +7,9 @@ The primary window fills the viewport and resizes with it. It will also always r
 ```python
 import dearpygui.dearpygui as dpg
 
-with dpg.window(label="Tutorial") as main_window:
+with dpg.window(label="Tutorial", id="main_window"):
     dpg.add_checkbox(label="Checkbox")
 
-dpg.set_primary_window(main_window, True)
+dpg.set_primary_window("main_window", True)
 dpg.start_dearpygui()
 ```
