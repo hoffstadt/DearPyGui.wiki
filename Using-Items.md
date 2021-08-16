@@ -41,11 +41,11 @@ import dearpygui.dearpygui as dpg
 with dpg.window(width=300):
     # Creating a slider_int widget and setting the
     # default value to 15.
-    slider_int = dpg.add_slider_int(default_value=15)
+    dpg.add_slider_int(default_value=15, id="slider_int")
     
 # On second thought, we're gonna set the value to 40
 # instead - for no reason in particular...
-dpg.set_value(slider_int, 40)
+dpg.set_value("slider_int", 40)
 
 dpg.start_dearpygui()
 ```
