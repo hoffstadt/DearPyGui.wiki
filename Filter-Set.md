@@ -8,19 +8,15 @@ The filter set app item is a container that can be used to filter its children b
 ```python
 import dearpygui.dearpygui as dpg
 
-# generate ids
-filter_id = dpg.generate_uuid()
-input_id = dpg.generate_uuid()
-
 def callback(sender, filter_string):
     
     # set value of filter set
-    dpg.set_value(filter_id, filter_string)
+    dpg.set_value("filter_id", filter_string)
 
 with dpg.window(label="tutorial"):
 
     dpg.add_input_text(label="Filter (inc, -exc)", callback=callback)
-    with dpg.filter_set(id=filter_id):
+    with dpg.filter_set(id="filter_id"):
         dpg.add_text("aaa1.c", filter_key="aaa1.c", bullet=True)
         dpg.add_text("bbb1.c", filter_key="bbb1.c", bullet=True)
         dpg.add_text("ccc1.c", filter_key="ccc1.c", bullet=True)
