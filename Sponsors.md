@@ -48,3 +48,4 @@ Thank you to all of our past and present supporters!
 * [Alex Davies](https://github.com/traverseda)
 * [Sepehr Ghavam](https://github.com/robot-love)
 * [Rahul Ravikumar](https://github.com/tikurahul)
+* [Alex (Chr0my)](https://github.com/Chr0my1702)
