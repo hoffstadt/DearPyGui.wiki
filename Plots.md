@@ -37,10 +37,10 @@ with dpg.window(label="Tutorial"):
 
         # REQUIRED: create x and y axes
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
-        x_axis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        y_axis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
 
         # series belong to a y axis
-        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=x_axis)
+        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=y_axis)
 
 dpg.start_dearpygui()
 ```
