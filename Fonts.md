@@ -28,14 +28,14 @@ with dpg.font_registry():
     dpg.add_font("path/to/font/file/CoolFont.otf", 20, default_font=True)
 
     # add second font
-    secondary_font = dpg.add_font("path/to/font/file/AnotherCoolFont.ttf", 13)
+    dpg.add_font("path/to/font/file/AnotherCoolFont.ttf", 13, id="secondary_font")
 
 with dpg.window(label="Font Example"):
     dpg.add_button(label="Default font")
     dpg.add_button(label="Secondary font")
     
     # set font of specific widget
-    dpg.set_item_font(dpg.last_item(), secondary_font)
+    dpg.set_item_font(dpg.last_item(), "secondary_font")
 
 dpg.start_dearpygui()
 ```
