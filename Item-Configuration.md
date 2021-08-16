@@ -8,8 +8,8 @@ In _Dear PyGui_, when GUI items are added, various configuration options and fla
 Simple usage can be found below:
 
 ```python
-item = add_button(enabled=True, label="Press me")
+add_button(enabled=True, label="Press me", id="item")
 
 # at a later time, change the item's configuration
-configure_item(item, enabled=False, label="New Label")
+configure_item("item", enabled=False, label="New Label")
 ```
