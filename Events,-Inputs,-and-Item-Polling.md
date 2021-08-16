@@ -22,13 +22,11 @@ Widget handlers listen for events related to a widget such as:
 import dearpygui.dearpygui as dpg
 
 def change_text(sender, app_data):
-    handler = sender
-    text_item = dpg.get_item_parent(handler)
-    dpg.set_value(text_item, f"Mouse Button ID: {app_data}")
+    dpg.set_value("text_item", f"Mouse Button ID: {app_data}")
 
 with dpg.window(width=500, height=300):
-    text_widget = dpg.add_text("Click me with any mouse button")
-    dpg.add_clicked_handler(text_widget, callback=change_text, user_data=text_widget)
+    dpg.add_text("Click me with any mouse button", id="text_item")
+    dpg.add_clicked_handler(text_widget, callback=change_text)
 
 dpg.start_dearpygui()
 ```
@@ -55,13 +53,13 @@ Registries provide a grouping aspect to handlers allowing separation by input de
 ```Python
 import dearpygui.dearpygui as dpg
 
-def change_text(sender, app_data, user_data):
-    dpg.set_value(user_data, f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
+def change_text(sender, app_data):
+    dpg.set_value("text_item", f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
 
 with dpg.window(width=500, height=300):
-    text_widget = dpg.add_text("Press any mouse button")
+    dpg.add_text("Press any mouse button", id="text_item")
     with dpg.handler_registry():
-        dpg.add_mouse_down_handler(callback=change_text, user_data=text_widget)
+        dpg.add_mouse_down_handler(callback=change_text)
 
 dpg.start_dearpygui()
 ```
@@ -73,12 +71,12 @@ import dearpygui.dearpygui as dpg
 
 dpg.setup_registries()
 
-def change_text(sender, app_data, user_data):
-    dpg.set_value(user_data, f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
+def change_text(sender, app_data):
+    dpg.set_value("text_item", f"Mouse Button: {app_data[0]}, Down Time: {app_data[1]} seconds")
 
 with dpg.window(width=500, height=300):
-    text_widget = dpg.add_text("Press any mouse button")
-    dpg.add_mouse_down_handler(callback=change_text, user_data=text_widget)
+    dpg.add_text("Press any mouse button")
+    dpg.add_mouse_down_handler(callback=change_text)
 
 dpg.start_dearpygui()
 ```
@@ -91,14 +89,14 @@ import dearpygui.dearpygui as dpg
 
 dpg.setup_registries()
 
-def change_text(sender, app_data, user_data):
-    if (dpg.is_item_hovered(user_data)):
-        dpg.set_value(user_data, f"Stop Hovering Me, Go away!!")
+def change_text(sender, app_data):
+    if (dpg.is_item_hovered("text_item")):
+        dpg.set_value("text_item", f"Stop Hovering Me, Go away!!")
     else:
         dpg.set_value(user_data, f"Hover Me!")
 with dpg.window(width=500, height=300):
-    text_widget = dpg.add_text("Hover Me!")
-    dpg.add_mouse_move_handler(callback=change_text, user_data=text_widget)
+    dpg.add_text("Hover Me!", id="text_item")
+    dpg.add_mouse_move_handler(callback=change_text)
 
 dpg.start_dearpygui()
 ```
