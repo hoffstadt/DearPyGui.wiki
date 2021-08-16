@@ -40,16 +40,16 @@ Basic usage can be found below:
 import dearpygui.dearpygui as dpg
 
 with dpg.value_registry():
-    bool_value = dpg.add_bool_value(default_value=True)
-    string_value = dpg.add_string_value(default_value="Default string")
+    dpg.add_bool_value(default_value=True, id="bool_value")
+    dpg.add_string_value(default_value="Default string", id="string_value")
 
 with dpg.window(label="Tutorial"):
 
-    dpg.add_checkbox(label="Radio Button1", source=bool_value)
-    dpg.add_checkbox(label="Radio Button2", source=bool_value)
+    dpg.add_checkbox(label="Radio Button1", source="bool_value")
+    dpg.add_checkbox(label="Radio Button2", source="bool_value")
 
-    dpg.add_input_text(label="Text Input 1", source=string_value)
-    dpg.add_input_text(label="Text Input 2", source=string_value, password=True)
+    dpg.add_input_text(label="Text Input 1", source="string_value")
+    dpg.add_input_text(label="Text Input 2", source="string_value", password=True)
 
 dpg.start_dearpygui()
 ```
