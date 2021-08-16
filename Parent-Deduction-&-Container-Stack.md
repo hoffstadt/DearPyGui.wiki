@@ -41,13 +41,13 @@ Parents can be explicitly assigned using the `parent` keyword. This is most ofte
 ```python
 import dearpygui.dearpygui as dpg
 
-w = dpg.add_window(label="Tutorial")
+dpg.add_window(label="Tutorial", id="window")
 
-mb = dpg.add_menu_bar(parent=w)
+dpg.add_menu_bar(parent="window", id="menu_bar")
 
-themes = dpg.add_menu("Themes", parent=mb)
-dpg.add_menu_item(label="Dark", parent=themes)
-dpg.add_menu_item(label="Light", parent=themes)
+dpg.add_menu("Themes", parent="menu_bar", id="themes")
+dpg.add_menu_item(label="Dark", parent="themes")
+dpg.add_menu_item(label="Light", parent="themes")
 
 dpg.start_dearpygui()
 ```
