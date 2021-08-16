@@ -28,10 +28,10 @@ for i in range(0, 100*100):
     texture_data.append(255/255)
 
 with dpg.texture_registry():
-    texture_id = dpg.add_static_texture(100, 100, texture_data)
+    dpg.add_static_texture(100, 100, texture_data, id="texture_id")
 
 with dpg.window(label="Tutorial"):
-    dpg.add_image(texture_id)
+    dpg.add_image("texture_id")
 
 dpg.start_dearpygui()
 ```
@@ -49,7 +49,7 @@ for i in range(0, 100*100):
     texture_data.append(255/255)
 
 with dpg.texture_registry():
-    texture_id = dpg.add_dynamic_texture(100, 100, texture_data)
+    dpg.add_dynamic_texture(100, 100, texture_data, id="texture_id")
 
 def _update_dynamic_textures(sender, app_data, user_data):
 
@@ -66,10 +66,10 @@ def _update_dynamic_textures(sender, app_data, user_data):
         new_texture_data.append(new_color[2])
         new_texture_data.append(new_color[3])
 
-    dpg.set_value(texture_id, new_texture_data)
+    dpg.set_value("texture_id", new_texture_data)
 
 with dpg.window(label="Tutorial"):
-    dpg.add_image(texture_id)
+    dpg.add_image("texture_id")
     dpg.add_color_picker((255, 0, 255, 255), label="Texture", 
         no_side_preview=True, alpha_bar=True, width=200,
         callback=_update_dynamic_textures)
@@ -96,7 +96,7 @@ for i in range(0, 100*100):
 raw_data = array.array('f', texture_data)
 
 with dpg.texture_registry():
-    texture_id = dpg.add_raw_texture(100, 100, raw_data, format=dpg.mvFormat_Float_rgba)
+    dpg.add_raw_texture(100, 100, raw_data, format=dpg.mvFormat_Float_rgba, id="texture_id")
 
 def update_dynamic_texture(sender, app_data, user_data):
 
@@ -110,7 +110,7 @@ def update_dynamic_texture(sender, app_data, user_data):
         raw_data[i] = new_color[i % 4]
 
 with dpg.window(label="Tutorial"):
-    dpg.add_image(texture_id)
+    dpg.add_image("texture_id")
     dpg.add_color_picker((255, 0, 255, 255), label="Texture", 
         no_side_preview=True, alpha_bar=True, width=200,
         callback=update_dynamic_texture)
@@ -158,10 +158,10 @@ import dearpygui.dearpygui as dpg
 width, height, channels, data = dpg.load_image("Somefile.png")
 
 with dpg.texture_registry():
-    texture_id = dpg.add_static_texture(width, height, data)
+    dpg.add_static_texture(width, height, data, id="texture_id")
 
 with dpg.window(label="Tutorial"):
-    dpg.add_image(texture_id)
+    dpg.add_image("texture_id")
 
 dpg.start_dearpygui()
 ```
