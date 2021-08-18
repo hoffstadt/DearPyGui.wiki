@@ -226,31 +226,48 @@ Under construction.
 Under construction
 
 ## Clipping
-Clipping can speed up when a table has a large number of items. 
+Using a clipper can help performance with large tables.
 
-`add_table_row()` or the corresponding context manager must be used when clipping is applied. Clipping can only clip according to the row height. Using the row container will automatically size the row to the largest item it contains in the table row.
-using table row will size the current row to the largest item it contains.
+Because the clipper works on single items, you must group your table rows with `add_table_row()` or the corresponding context manager. For the clipper to work properly, the rows must have uniform height.
 
 Try using the example below with and with out clipping and see the effect on the framerate listed in metrics.
 ```Python
 import dearpygui.dearpygui as dpg
 
-with dpg.window(label="Tutorial"):
-    with dpg.table(header_row=False):
-        # use add_table_column to add columns to the table,
-        # table columns use child slot 0
-        dpg.add_table_column()
-        dpg.add_table_column()
-        dpg.add_table_column()
-        dpg.add_table_column()
-        dpg.add_table_column()
+def clipper_toggle(sender, value):
 
-        # comment out the clipper to see the effect
+    if value:
+        dpg.show_item("clipper")
+        dpg.hide_item("no_clipper")
+    else:
+        dpg.show_item("no_clipper")
+        dpg.hide_item("clipper")
+
+with dpg.window(label="Tutorial"):
+
+    dpg.add_checkbox(label="clipper", default_value=True, callback=clipper_toggle)
+
+    with dpg.table(header_row=False, id="clipper"):
+
+        for i in range(5):
+            dpg.add_table_column()
+
         with dpg.clipper():
-            for i in range(0, 20000):
+            for i in range(20000):
                 with dpg.table_row(): # clipper must use table_row item
-                    for j in range(0, 5):
+                    for j in range(5):
                         dpg.add_text(f"Row{i} Column{j}")
+
+    with dpg.table(header_row=False, id="no_clipper", show=False):
+        
+        for i in range(5):
+            dpg.add_table_column()
+
+        for i in range(20000):
+            with dpg.table_row(): # clipper must use table_row item
+                for j in range(5):
+                    dpg.add_text(f"Row{i} Column{j}")
+
 dpg.show_metrics()
 dpg.start_dearpygui()
 ```
