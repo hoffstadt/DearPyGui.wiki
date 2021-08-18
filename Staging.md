@@ -8,15 +8,15 @@ import dearpygui.dearpygui as dpg
 
 dpg.set_staging_mode(True)
 
-button_id = dpg.add_button(label="Press me")
+dpg.add_button(label="Press me", id="button_id")
 
 # proof the item has been created
-print(dpg.get_item_configuration(button_id))
+print(dpg.get_item_configuration("button_id"))
 
 dpg.set_staging_mode(False)
 
 with dpg.window(label="Tutorial"):
-    dpg.unstage_items([button_id])
+    dpg.unstage_items(["button_id"])
 
 dpg.start_dearpygui()
 ```
@@ -32,7 +32,7 @@ import dearpygui.dearpygui as dpg
 
 dpg.set_staging_mode(True)
 
-with dpg.staging_container() as staging_container_id:
+with dpg.staging_container(id="staging_container_id"):
     dpg.add_button(label="Button 1")
     dpg.add_button(label="Button 2")
     dpg.add_button(label="Button 3")
@@ -42,10 +42,9 @@ with dpg.staging_container() as staging_container_id:
 dpg.set_staging_mode(False)
 
 with dpg.window(label="Tutorial"):
-    dpg.unstage_items([staging_container_id])
+    dpg.unstage_items(["staging_container_id"])
 
 dpg.start_dearpygui()
-
 ```
 
 ## Wrapping Items with Classes
