@@ -9,10 +9,10 @@ Tooltips are windows that appear when a widget is hovered. In _Dear PyGui_ toolt
 import dearpygui.dearpygui as dpg
 
 with dpg.window(label="Tutorial"):
-    
-    tooltip_parent = dpg.add_text("Hover me")
-    
-    with dpg.tooltip(tooltip_parent):
+
+    dpg.add_text("Hover me", id="tooltip_parent")
+
+    with dpg.tooltip("tooltip_parent"):
         dpg.add_text("A tooltip")
 
 dpg.start_dearpygui()
