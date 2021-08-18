@@ -33,8 +33,8 @@ with dpg.window(label="Tutorial"):
     dpg.add_text("Left Click Me")
 
     # check out simple module for details
-    with dpg.popup(dpg.last_item(), mousebutton=dpg.mvMouseButton_Left, modal=True) as modal_id:
-        dpg.add_button(label="Close", callback=lambda: dpg.configure_item(modal_id, show=False))
+    with dpg.popup(dpg.last_item(), mousebutton=dpg.mvMouseButton_Left, modal=True, id="modal_id"):
+        dpg.add_button(label="Close", callback=lambda: dpg.configure_item("modal_id", show=False))
 
 dpg.start_dearpygui()
 ```
@@ -55,17 +55,17 @@ Simple dialog usage:
 ```python
 import dearpygui.dearpygui as dpg
 
-with dpg.window(label="Delete Files", modal=True, show=False) as modal_id:
+with dpg.window(label="Delete Files", modal=True, show=False, id="modal_id"):
     dpg.add_text("All those beautiful files will be deleted.\nThis operation cannot be undone!")
     dpg.add_separator()
     dpg.add_checkbox(label="Don't ask me next time")
-    dpg.add_button(label="OK", width=75, callback=lambda: dpg.configure_item(modal_id, show=False))
+    dpg.add_button(label="OK", width=75, callback=lambda: dpg.configure_item("modal_id", show=False))
     dpg.add_same_line()
-    dpg.add_button(label="Cancel", width=75, callback=lambda: dpg.configure_item(modal_id, show=False))
+    dpg.add_button(label="Cancel", width=75, callback=lambda: dpg.configure_item("modal_id", show=False))
 
 with dpg.window(label="Tutorial"):
 
-    dpg.add_button(label="Open Dialog", callback=lambda:dpg.configure_item(modal_id, show=True))
+    dpg.add_button(label="Open Dialog", callback=lambda:dpg.configure_item("modal_id", show=True))
 
 dpg.start_dearpygui()
 ```
