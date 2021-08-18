@@ -11,7 +11,9 @@ We have added context managers as helpers for most container items. For more det
 | **add_window** | **with window(...):** |
 | **add_menu_bar** | **with menu_bar(...):** |
 | **add_child** | **with child(...):** |
+| **add_clipper** | **with clipper(...):** |
 | **add_collapsing_header** | **with collapsing_header(...):** |
+| **add_colormap_registry** | **with colormap_registry(...):** |
 | **add_group** | **with group(...):** |
 | **add_node** | **with node(...):** |
 | **add_node_attribute** | **with node_attribute(...):** |
@@ -24,6 +26,7 @@ We have added context managers as helpers for most container items. For more det
 | **add_popup** | **with popup(...):** |
 | **add_drag_payload** | **with payload(...):** |
 | **add_drawlist** | **with drawlist(...):** |
+| **add_draw_layer** | **with draw_layer(...):** |
 | **add_viewport_drawlist** | **with viewport_drawlist(...):** |
 | **add_file_dialog** | **with file_dialog(...):** |
 | **add_filter_set** | **with filter_set(...):** |
@@ -31,9 +34,12 @@ We have added context managers as helpers for most container items. For more det
 | **add_font_registry** | **with font_registry(...):** |
 | **add_handler_registry** | **with handler_registry(...):** |
 | **add_plot** | **with plot(...):** |
+| **add_subplots** | **with subplots(...):** |
 | **add_texture_registry** | **with texture_registry(...):** |
 | **add_value_registry** | **with value_registry(...):** |
 | **add_theme** | **with theme(...):** |
+| **add_item_pool** | **with item_pool(...):** |
+| **add_template_registry** | **with template_registry(...):** |
 
 ### Benefits:
 1. Automatically push the container to the container stack.
@@ -73,7 +79,7 @@ dpg.start_dearpygui()
 
 ---
 
-### Explicit Parental Assignment:
+### Explicit Parental Assignment (using UUIDs):
 ```python
 import dearpygui.dearpygui as dpg
 
@@ -97,6 +103,36 @@ dpg.add_menu_item(label="Show About", parent=tools)
 oddities = dpg.add_menu(label="Oddities")
 dpg.add_button(label="A Button", parent=oddities)
 dpg.add_simple_plot(label="A menu plot", (0.3, 0.9, 2.5, 8.9), height=80, parent=oddities)
+
+dpg.start_dearpygui()
+```
+
+---
+
+### Explicit Parental Assignment (using aliases):
+```python
+import dearpygui.dearpygui as dpg
+
+dpg.add_window(label="Main", id="w")
+
+dpg.add_menu_bar(parent=w, id="mb")
+
+dpg.add_menu("Themes", parent="mb", id="themes")
+dpg.add_menu_item(label="Dark", parent="themes")
+dpg.add_menu_item(label="Light", parent="themes")
+
+dpg.add_menu("Other Themes", parent="themes", id="other_themes")
+dpg.add_menu_item(label="Purple", parent="other_themes")
+dpg.add_menu_item(label="Gold", parent="other_themes")
+add_menu_item(label="Red", parent="other_themes")
+
+dpg.add_menu(label="Tools", parent="mb", id="tools")
+dpg.add_menu_item(label="Show Logger", parent="tools")
+dpg.add_menu_item(label="Show About", parent="tools")
+
+dpg.add_menu(label="Oddities", id="Oddities")
+dpg.add_button(label="A Button", parent="Oddities")
+dpg.add_simple_plot(label="A menu plot", (0.3, 0.9, 2.5, 8.9), height=80, parent="Oddities")
 
 dpg.start_dearpygui()
 ```
