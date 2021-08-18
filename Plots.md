@@ -37,10 +37,10 @@ with dpg.window(label="Tutorial"):
 
         # REQUIRED: create x and y axes
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
-        y_axis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y", id="y_axis")
 
         # series belong to a y axis
-        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=y_axis)
+        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent="y_axis")
 
 dpg.start_dearpygui()
 ```
@@ -65,9 +65,6 @@ You can update the series on a plot by either adding a series using the same nam
 import dearpygui.dearpygui as dpg
 from math import sin, cos
 
-# pregenerate id
-series_id = dpg.generate_uuid()
-
 sindatax = []
 sindatay = []
 for i in range(0, 100):
@@ -81,7 +78,7 @@ def update_series():
     for i in range(0, 100):
         cosdatax.append(i/100)
         cosdatay.append(0.5 + 0.5*cos(50*i/100))
-    dpg.set_value(series_id, [cosdatax, cosdatay])
+    dpg.set_value("series_id", [cosdatax, cosdatay])
 
 with dpg.window(label="Tutorial"):
 
@@ -90,7 +87,7 @@ with dpg.window(label="Tutorial"):
     with dpg.plot(label="Line Series", height=400, width=400):
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
         dpg.add_plot_axis(dpg.mvYAxis, label="y")
-        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=dpg.last_item(), id=series_id)
+        dpg.add_line_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=dpg.last_item(), id="series_id")
 
 dpg.start_dearpygui()
 ```
@@ -106,34 +103,31 @@ An example demonstrating some of this can be found below:
 ```python
 import dearpygui.dearpygui as dpg
 
-xaxis = dpg.generate_uuid()
-yaxis = dpg.generate_uuid()
-
 with dpg.window(label="Tutorial", width=400, height=400):
-
+    
     with dpg.group(horizontal=True):
-        dpg.add_button(label="fit y", callback=lambda:dpg.fit_axis_data(yaxis))
-        dpg.add_button(label="unlock x limits", callback=lambda:dpg.set_axis_limits_auto(xaxis))
-        dpg.add_button(label="unlock y limits", callback=lambda:dpg.set_axis_limits_auto(yaxis))
-        dpg.add_button(label="print limits x", callback=lambda:print(dpg.get_axis_limits(xaxis)))
-        dpg.add_button(label="print limits y", callback=lambda:print(dpg.get_axis_limits(yaxis)))
+        dpg.add_button(label="fit y", callback=lambda: dpg.fit_axis_data("yaxis"))
+        dpg.add_button(label="unlock x limits", callback=lambda: dpg.set_axis_limits_auto("xaxis"))
+        dpg.add_button(label="unlock y limits", callback=lambda: dpg.set_axis_limits_auto("yaxis"))
+        dpg.add_button(label="print limits x", callback=lambda: print(dpg.get_axis_limits("xaxis")))
+        dpg.add_button(label="print limits y", callback=lambda: print(dpg.get_axis_limits("yaxis")))
 
     with dpg.plot(label="Bar Series", height=-1, width=-1):
         dpg.add_plot_legend()
 
         # create x axis
-        dpg.add_plot_axis(dpg.mvXAxis, label="Student", no_gridlines=True, id=xaxis)
+        dpg.add_plot_axis(dpg.mvXAxis, label="Student", no_gridlines=True, id="xaxis")
         dpg.set_axis_limits(dpg.last_item(), 9, 33)
         dpg.set_axis_ticks(dpg.last_item(), (("S1", 11), ("S2", 21), ("S3", 31)))
-                
+
         # create y axis
-        dpg.add_plot_axis(dpg.mvYAxis, label="Score", id=yaxis)      
-        dpg.set_axis_limits(yaxis, 0, 110)
+        dpg.add_plot_axis(dpg.mvYAxis, label="Score", id="yaxis")
+        dpg.set_axis_limits("yaxis", 0, 110)
 
         # add series to y axis
-        dpg.add_bar_series([10, 20, 30], [100, 75, 90], label="Final Exam", weight=1, parent=yaxis)
-        dpg.add_bar_series([11, 21, 31], [83, 75, 72], label="Midterm Exam", weight=1, parent=yaxis)
-        dpg.add_bar_series([12, 22, 32], [42, 68, 23], label="Course Grade", weight=1, parent=yaxis)
+        dpg.add_bar_series([10, 20, 30], [100, 75, 90], label="Final Exam", weight=1, parent="yaxis")
+        dpg.add_bar_series([11, 21, 31], [83, 75, 72], label="Midterm Exam", weight=1, parent="yaxis")
+        dpg.add_bar_series([12, 22, 32], [42, 68, 23], label="Course Grade", weight=1, parent="yaxis")
 
 dpg.start_dearpygui()
 ```
@@ -146,22 +140,24 @@ import dearpygui.dearpygui as dpg
 with dpg.window(label="Tutorial", width=400, height=400):
 
     with dpg.plot(label="Bar Series", height=-1, width=-1):
+        
         dpg.add_plot_legend()
 
         # create x axis
         dpg.add_plot_axis(dpg.mvXAxis, label="Student", no_gridlines=True)
         dpg.set_axis_ticks(dpg.last_item(), (("S1", 11), ("S2", 21), ("S3", 31)))
-                
+
         # create y axis
-        yaxis_id = dpg.add_plot_axis(dpg.mvYAxis, label="Score")      
+        dpg.add_plot_axis(dpg.mvYAxis, label="Score", id="yaxis_id")
 
         # add series to y axis
-        dpg.add_bar_series([10, 20, 30], [100, 75, 90], label="Final Exam", weight=1, parent=yaxis_id)
-        dpg.add_bar_series([11, 21, 31], [83, 75, 72], label="Midterm Exam", weight=1, parent=yaxis_id)
-        dpg.add_bar_series([12, 22, 32], [42, 68, 23], label="Course Grade", weight=1, parent=yaxis_id)
+        dpg.add_bar_series([10, 20, 30], [100, 75, 90], label="Final Exam", weight=1, parent="yaxis_id")
+        dpg.add_bar_series([11, 21, 31], [83, 75, 72], label="Midterm Exam", weight=1, parent="yaxis_id")
+        dpg.add_bar_series([12, 22, 32], [42, 68, 23], label="Course Grade", weight=1, parent="yaxis_id")
 
 dpg.start_dearpygui()
 ```
+
 ## Multiple Y Axes
 In _Dear PyGui_ you can have up to 3 Y axes. Below is an example:
 ```python
@@ -171,13 +167,12 @@ from math import sin
 sindatax = []
 sindatay = []
 for i in range(0, 100):
-    sindatax.append(i/100)
-    sindatay.append(0.5 + 0.5*sin(50*i/100))
+    sindatax.append(i / 100)
+    sindatay.append(0.5 + 0.5 * sin(50 * i / 100))
 
 with dpg.window(label="Tutorial", width=400, height=400):
-
+    
     with dpg.plot(label="Multi Axes Plot", height=400, width=-1):
-
         dpg.add_plot_legend()
 
         # create x axis
@@ -190,7 +185,7 @@ with dpg.window(label="Tutorial", width=400, height=400):
         # create y axis 2
         dpg.add_plot_axis(dpg.mvYAxis, label="y2")
         dpg.add_stem_series(sindatax, sindatay, label="y2 stem", parent=dpg.last_item())
-                
+
         # create y axis 3
         dpg.add_plot_axis(dpg.mvYAxis, label="y3 scatter")
         dpg.add_scatter_series(sindatax, sindatay, label="y3", parent=dpg.last_item())
@@ -268,23 +263,20 @@ with dpg.window(label="Tutorial", width=400, height=400):
 
     dpg.add_text("Click and drag the middle mouse button!")
     def query(sender, app_data, user_data):
-        dpg.set_axis_limits(user_data[0], app_data[0], app_data[1])
-        dpg.set_axis_limits(user_data[1], app_data[2], app_data[3])
+        dpg.set_axis_limits("xaxis_id2", app_data[0], app_data[1])
+        dpg.set_axis_limits("yaxis_id2", app_data[2], app_data[3])
 
     # plot 1
-    with dpg.plot(no_title=True, height=400, callback=query, query=True, no_menus=True, width=-1) as plot_id:
+    with dpg.plot(no_title=True, height=400, callback=query, query=True, no_menus=True, width=-1):
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
         dpg.add_plot_axis(dpg.mvYAxis, label="y")
         dpg.add_line_series(sindatax, sindatay, parent=dpg.last_item())
 
     # plot 2
-    with dpg.plot(no_title=True, height=400, no_menus=True, width=-1):          
-        xaxis_id2 = dpg.add_plot_axis(dpg.mvXAxis, label="x1")
-        yaxis_id2 = dpg.add_plot_axis(dpg.mvYAxis, label="y1")
-        dpg.add_line_series(sindatax, sindatay, parent=yaxis_id2)
-
-    # set plot 1 user data to axis so the query callback has access
-    dpg.configure_item(plot_id, user_data=(xaxis_id2,yaxis_id2))
+    with dpg.plot(no_title=True, height=400, no_menus=True, width=-1):
+        dpg.add_plot_axis(dpg.mvXAxis, label="x1", id="xaxis_id2")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y1", id="yaxis_id2")
+        dpg.add_line_series(sindatax, sindatay, parent="yaxis_id2")
 
 dpg.start_dearpygui()
 ```
@@ -310,15 +302,15 @@ with dpg.window(label="Tutorial", width=400, height=400):
         dpg.add_plot_legend()
 
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
-        yaxis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y", id="yaxis")
 
         # series 1
-        dpg.add_line_series(sindatax, sindatay, label="series 1", parent=yaxis)
-        dpg.add_button(label="Delete Series 1", user_data = dpg.last_item(), parent=dpg.last_item(), callback=lambda s, a, u: dpg.delete_item(u))
+        dpg.add_line_series(sindatax, sindatay, label="series 1", parent="yaxis", id="series_1")
+        dpg.add_button(label="Delete Series 1", parent=dpg.last_item(), callback=lambda: dpg.delete_item("series_1"))
 
         # series 2
-        dpg.add_line_series(sindatax, sindatay, label="series 2", parent=yaxis)
-        dpg.add_button(label="Delete Series 2", user_data = dpg.last_item(), parent=dpg.last_item(), callback=lambda s, a, u: dpg.delete_item(u))
+        dpg.add_line_series(sindatax, sindatay, label="series 2", parent="yaxis", id="series_2")
+        dpg.add_button(label="Delete Series 2", parent=dpg.last_item(), callback=lambda: dpg.delete_item("series_2"))
 
 dpg.start_dearpygui()
 ```
@@ -338,7 +330,7 @@ for i in range(0, 100):
 with dpg.window(label="Tutorial"):
 
     # create a theme for the plot
-    with dpg.theme() as plot_theme:
+    with dpg.theme(id="plot_theme"):
         dpg.add_theme_color(dpg.mvPlotCol_XAxisGrid, (0, 255, 0), category=dpg.mvThemeCat_Plots)
         dpg.add_theme_style(dpg.mvPlotStyleVar_MarkerSize, 5, category=dpg.mvThemeCat_Plots)
 
@@ -346,25 +338,25 @@ with dpg.window(label="Tutorial"):
     with dpg.plot(label="Line Series", height=-1, width=-1):
 
         # apply theme to plot
-        dpg.set_item_theme(dpg.last_item(), plot_theme)
+        dpg.set_item_theme(dpg.last_item(), "plot_theme")
 
         # optionally create legend
         dpg.add_plot_legend()
 
         # REQUIRED: create x and y axes
         dpg.add_plot_axis(dpg.mvXAxis, label="x")
-        yaxis = dpg.add_plot_axis(dpg.mvYAxis, label="y")
+        dpg.add_plot_axis(dpg.mvYAxis, label="y", id="yaxis")
 
         # create a theme for the series
-        with dpg.theme() as series_theme:
+        with dpg.theme(id="series_theme"):
             dpg.add_theme_color(dpg.mvPlotCol_Line, (0, 255, 0), category=dpg.mvThemeCat_Plots)
             dpg.add_theme_style(dpg.mvPlotStyleVar_Marker, dpg.mvPlotMarker_Diamond, category=dpg.mvThemeCat_Plots)
 
         # series belong to a y axis
-        dpg.add_stem_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent=yaxis)
+        dpg.add_stem_series(sindatax, sindatay, label="0.5 + 0.5 * sin(x)", parent="yaxis")
 
         # apply theme to series
-        dpg.set_item_theme(dpg.last_item(), series_theme)
+        dpg.set_item_theme(dpg.last_item(), "series_theme")
 
 dpg.start_dearpygui()
 ``` 
