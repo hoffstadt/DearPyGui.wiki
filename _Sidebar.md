@@ -39,6 +39,7 @@
   - [[Simple Plots]]
   - [[Plots]]
   - [Table API (0.8)](https://github.com/hoffstadt/DearPyGui/wiki/Table-API-(0.8))
+  - [Table API (0.9)](https://github.com/hoffstadt/DearPyGui/wiki/Table-API)
   - [[File and Directory Selector]]
   - [[Menus]]
   - [[Tooltips]]
