@@ -38,7 +38,7 @@
 - Widgets
   - [[Simple Plots]]
   - [[Plots]]
-  - [[Table API]]
+  - [Table API (0.8)](https://github.com/hoffstadt/DearPyGui/wiki/Table-API-(0.8))
   - [[File and Directory Selector]]
   - [[Menus]]
   - [[Tooltips]]
