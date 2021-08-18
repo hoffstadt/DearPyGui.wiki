@@ -7,14 +7,14 @@ The file dialog widget can be used to select a single file, multiple files, or a
 ```python
 import dearpygui.dearpygui as dpg
 
-def callback(sender, app_data, user_data):
+def callback(sender, app_data):
     print("Sender: ", sender)
     print("App Data: ", app_data)
 
-file_dialog_id = dpg.add_file_dialog(directory_selector=True, show=False, callback=callback)
+dpg.add_file_dialog(directory_selector=True, show=False, callback=callback, id="file_dialog_id")
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    dpg.add_button(label="Directory Selector", callback=lambda: dpg.show_item(file_dialog_id))
+    dpg.add_button(label="Directory Selector", callback=lambda: dpg.show_item("file_dialog_id"))
 
 dpg.start_dearpygui()
 ```
@@ -30,7 +30,7 @@ def callback(sender, app_data, user_data):
     print("Sender: ", sender)
     print("App Data: ", app_data)
 
-with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as file_dialog_id:
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback, id="file_dialog_id"):
     dpg.add_file_extension(".*", color=(255, 255, 255, 255))
     dpg.add_file_extension("Source files (*.cpp *.h *.hpp){.cpp,.h,.hpp}", color=(0, 255, 255, 255))
     dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
@@ -38,21 +38,20 @@ with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as
     dpg.add_file_extension("Python(.py){.py}", color=(0, 255, 0, 255))
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item("file_dialog_id"))
 
 dpg.start_dearpygui()
 ```
 ## Customizing
 File dialogs can be customized with a panel by just adding app items to the file dialog as if it were a regular container. Below is an example:
 ```python
-
 import dearpygui.dearpygui as dpg
 
-def callback(sender, app_data, user_data):
+def callback(sender, app_data):
     print("Sender: ", sender)
     print("App Data: ", app_data)
 
-with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as file_dialog_id:
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback, id="file_dialog_id"):
     dpg.add_file_extension(".*", color=(255, 255, 255, 255))
     dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
     dpg.add_file_extension(".h", color=(255, 0, 255, 255))
@@ -65,7 +64,7 @@ with dpg.file_dialog(directory_selector=False, show=False, callback=callback) as
         dpg.add_selectable(label="bookmark 3")
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item("file_dialog_id"))
 
 dpg.start_dearpygui()
 ```
@@ -75,11 +74,11 @@ You can select multiple files by setting the `file_count` keyword:
 ```python
 import dearpygui.dearpygui as dpg
 
-def callback(sender, app_data, user_data):
+def callback(sender, app_data):
     print("Sender: ", sender)
     print("App Data: ", app_data)
 
-with dpg.file_dialog(directory_selector=False, show=False, callback=callback, file_count=3) as file_dialog_id:
+with dpg.file_dialog(directory_selector=False, show=False, callback=callback, file_count=3, id="file_dialog_id"):
     dpg.add_file_extension(".*", color=(255, 255, 255, 255))
     dpg.add_file_extension(".cpp", color=(255, 255, 0, 255))
     dpg.add_file_extension(".h", color=(255, 0, 255, 255))
@@ -92,7 +91,7 @@ with dpg.file_dialog(directory_selector=False, show=False, callback=callback, fi
         dpg.add_selectable(label="bookmark 3")
 
 with dpg.window(label="Tutorial", width=800, height=300):
-    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item(file_dialog_id))
+    dpg.add_button(label="File Selector", callback=lambda: dpg.show_item("file_dialog_id"))
 
 dpg.start_dearpygui()
 ```
