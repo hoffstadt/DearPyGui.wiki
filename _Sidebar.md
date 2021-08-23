@@ -48,10 +48,11 @@
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
-- [[Examples | Examples]]
+- [Showcase](https://github.com/hoffstadt/DearPyGui/wiki/Showcase)
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://hoffstadt.github.io/DearPyGui/)
 - [[3D Scene Widget and Engine]]
+- [[Examples | Examples]]
 
 ## Contributor Tutorials
 - [[Building For Contributors]]
