@@ -5,3 +5,9 @@ The following apps have been developed with Dear PyGui by various developers. De
 
 [![TETRIS](https://github.com/RahulShagri/OG-Tetris-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Tetris-Game)
 
+### Snake game
+[Snake](https://github.com/RahulShagri/OG-Snake-Game)is a simple snake game with customisable settings, such as speed, colours and fixed snake length. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Snake-Game).
+
+[![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
+
+
