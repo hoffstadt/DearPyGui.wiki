@@ -5,9 +5,13 @@ The following apps have been developed with Dear PyGui (version 0.6) by various 
 
 [![MultiPy](https://github.com/RahulShagri/MultiPy/blob/main/readme_resources/intro.gif)](https://github.com/RahulShagri/MultiPy)
 
-### xWallet: storing crypto currency locally
+### Jabberwocky: audio interface to GPT-3
 
-xWallet aims to create a flexible platform for storing multiple types of crypto currency on a single machine without the need of cloud based wallet systems. The wallet could be used both offline for security purposes (cold crypto storage with no network connections) but could also be used to send out transactions or receive transactions. The source code is available in the [Github repository](https://github.com/revollucian/xWallet).
+[Jabberwocky](https://github.com/hdmamin/jabberwocky) provides an audio interface to GPT-3. The main goal is to provide a convenient way to interact with various experts or public figures: imagine discussing physics with Einstein or hip hop with Kanye (or hip hop with Einstein? 🤔). The source code is available in the [Github repository](https://github.com/hdmamin/jabberwocky).
+
+[![Jabberwocky](https://github.com/hdmamin/jabberwocky/blob/main/data/clips/demo/add_persona.gif)](https://github.com/hdmamin/jabberwocky)
+
+### xWallet: storing crypto currency locally
 
 [![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
 
