@@ -7,7 +7,7 @@ The following apps have been developed with Dear PyGui (version 0.6) by various 
 
 ### Jabberwocky: audio interface to GPT-3
 
-[Jabberwocky](https://github.com/hdmamin/jabberwocky) provides an audio interface to GPT-3. The main goal is to provide a convenient way to interact with various experts or public figures: imagine discussing physics with Einstein or hip hop with Kanye (or hip hop with Einstein? 🤔). The source code is available in the [Github repository](https://github.com/hdmamin/jabberwocky).
+[Jabberwocky](https://github.com/hdmamin/jabberwocky) provides a GUI and an audio interface to GPT-3. The main goal is to provide a convenient way to interact with various experts or public figures: imagine discussing physics with Einstein or hip hop with Kanye (or hip hop with Einstein? 🤔). The source code is available in the [Github repository](https://github.com/hdmamin/jabberwocky).
 
 [![Jabberwocky](https://github.com/hdmamin/jabberwocky/blob/main/data/clips/demo/add_persona.gif)](https://github.com/hdmamin/jabberwocky)
 
