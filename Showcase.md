@@ -1,5 +1,10 @@
 The following apps have been developed with Dear PyGui by various developers. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license.
 
+### Pomodoro Timer
+[Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
+
+[![POMODORO](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/blob/master/resources/read_me%20stuff/Settings%20to%20Timer.gif)](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/)
+
 ### Tetris
 [Tetris](https://github.com/RahulShagri/OG-Tetris-Game) is a remake of the original Tetris tile-matching game as adopted by IBM PC. Even though Dear PyGui is not a game engine, it can easily handle graphical animations such as these. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Tetris-Game).
 
