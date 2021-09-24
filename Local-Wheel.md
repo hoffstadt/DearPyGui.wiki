@@ -14,7 +14,7 @@ git clone --recursive https://github.com/hoffstadt/DearPyGui
 ```
 2. From within the root _Dear PyGui_ directory, run the following command:
 ```
-python3 -m setup bdist_wheel --plat-name win_amd64 --dist-dir dist
+python -m setup bdist_wheel --plat-name win_amd64 --dist-dir dist
 ```
 3. The wheel will be found in the newly created _dist_ folder.
 
