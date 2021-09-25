@@ -11,6 +11,7 @@
   - Linux
   - Raspberry Pi 4
 - [[Building Local Wheels|Local Wheel]]
+- [[ReadTheDocs]]
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
