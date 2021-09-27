@@ -10,6 +10,8 @@ fork and clone your fork locally
 
 using any editor open the docs file and edit the code
 
+open a terminal in the "docs" directory and install the required libraries `pip install -r requirements.txt`
+
 open a terminal in the "docs" directory and run `make html` to build the docs
 
 open index.html in the "build\html\index.html" with your favorite internet browser to verify your changes are correctly done
@@ -38,6 +40,8 @@ sparse clone and configure the sparse-checkout file to only look at the docs dir
 ```
 
 using any editor open the docs file and edit the code
+
+open a terminal in the "DearPyGui.docs\docs" directory and install the required libraries `pip install -r requirements.txt`
 
 open a terminal in the "DearPyGui.docs\docs" directory and run `make html` to build the docs
 
