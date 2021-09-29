@@ -5,6 +5,13 @@ The following apps have been developed with Dear PyGui (version 0.6) by various 
 
 [![MultiPy](https://github.com/RahulShagri/MultiPy/blob/main/readme_resources/intro.gif)](https://github.com/RahulShagri/MultiPy)
 
+
+### Text to speech dataset tools
+
+[Text to speech data set tools](https://github.com/youmebangbang/TTS-dataset-tools) supports generating TTS datasets using audio and associated text automatically. Make cuts under a custom length. Uses Google Speech to text API to perform diarization and transcription or aeneas to force align text to audio. Transcribe audio via Google Speech to Text API with speaker separation (diarization). Quickly proofread and edit cuts.
+
+[![TTS-Tools](https://github.com/youmebangbang/Automated-TTS-dataset-builder/raw/master/example1.png)](https://github.com/youmebangbang/TTS-dataset-tools)
+
 ### Jabberwocky: audio interface to GPT-3
 
 [Jabberwocky](https://github.com/hdmamin/jabberwocky) provides a GUI and an audio interface to GPT-3. The main goal is to provide a convenient way to interact with various experts or public figures: imagine discussing physics with Einstein or hip hop with Kanye (or hip hop with Einstein? 🤔). The source code is available in the [Github repository](https://github.com/hdmamin/jabberwocky).
