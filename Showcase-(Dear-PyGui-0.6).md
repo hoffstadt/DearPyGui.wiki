@@ -8,9 +8,9 @@ The following apps have been developed with Dear PyGui (version 0.6) by various 
 
 ### Text-to-speech dataset tools
 
-[Text to speech data set tools](https://github.com/youmebangbang/TTS-dataset-tools) supports generating TTS datasets using audio and associated text automatically. Make cuts under a custom length. Uses Google Speech to text API to perform diarization and transcription or aeneas to force align text to audio. Transcribe audio via Google Speech to Text API with speaker separation (diarization). Quickly proofread and edit cuts.
+[Text to speech data set tools](https://github.com/youmebangbang/TTS-dataset-tools) supports generating TTS datasets using audio and associated text automatically. Make cuts under a custom length. Uses Google Speech to text API to perform diarization and transcription or aeneas to force align text to audio. Transcribe audio via Google Speech to Text API with speaker separation (diarization). Quickly proofread and edit cuts. The tool is demonstrated in a [YouTube video](https://www.youtube.com/watch?v=tE7pUi2XEJE). The source code is available in the [Github repository](https://github.com/youmebangbang/TTS-dataset-tools).
 
-[![TTS-Tools](https://github.com/youmebangbang/Automated-TTS-dataset-builder/raw/master/example1.png)](https://github.com/youmebangbang/TTS-dataset-tools)
+[![TTS-Tools](https://github.com/youmebangbang/Automated-TTS-dataset-builder/raw/master/example1.png)](https://www.youtube.com/watch?v=tE7pUi2XEJE)
 
 ### Jabberwocky: audio interface to GPT-3
 
