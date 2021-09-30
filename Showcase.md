@@ -21,8 +21,13 @@ The following apps have been developed with Dear PyGui by various developers. De
 
 [![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
 
-## Apps made with older versions of Dear PyGui
-The following apps were made with an older version of Dear PyGui (version 0.6) and are not compatible with the latest version of Dear PyGui. Still, they provide a good showcase what can be made with Dear PyGui.
+
+***
+
+## APPS MADE WITH DEAR PYGUI 0.6
+The following apps were made with an older version of Dear PyGui (version 0.6) and are not compatible with the latest version of Dear PyGui. Still, they provide good examples of the type of apps that can be made with Dear PyGui.
+
+***
 
 ### MultiPy: organizing your Python scripts
 [MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application for Windows 10 that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
