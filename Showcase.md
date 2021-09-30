@@ -10,6 +10,12 @@ The following apps have been developed with Dear PyGui by various developers. De
 
 [![TETRIS](https://github.com/RahulShagri/OG-Tetris-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Tetris-Game)
 
+### ELPath: An algorithm visualizer
+
+[ELPath](https://github.com/ChrisOh431/ELPath)is lovingly built using DearPyGui as a basis for its GUI and plotting functions. This is aimed at providing understandable visualizations of common sorting and pathfinding algorithms. Visualizations include Quick Sort, Merge Sort, Bubble Sort, Insertion Sort, Selection Sort, Cocktail Sort, Breadth and Depth-First Search, Dijkstra's Algorithm, and A* Search.
+
+[![ELPath](https://user-images.githubusercontent.com/39662993/129440181-32e5d95f-ba5b-4e30-8689-7e363f91be6b.png)](https://github.com/ChrisOh431/ELPath)
+
 ### Snake
 [Snake](https://github.com/RahulShagri/OG-Snake-Game) is a simple game with customisable settings for changing the speed and colours and fixing the snake length. Entirely made with Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Snake-Game).
 
