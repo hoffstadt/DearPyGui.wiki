@@ -15,8 +15,7 @@
 
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
-- [Showcase](https://github.com/hoffstadt/DearPyGui/wiki/Showcase)
-- [[Showcase (0.6.x) | https://github.com/hoffstadt/DearPyGui/wiki/Showcase-(Dear-PyGui-0.6)]]
+- [Showcase](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase)
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://dearpygui.readthedocs.io/en/stable_08/reference/dearpygui.html)
 - [0.6.x Wiki](https://github.com/hoffstadt/DearPyGui_06/wiki)
