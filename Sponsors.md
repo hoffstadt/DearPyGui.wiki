@@ -26,11 +26,11 @@ Thank you to all of our past and present supporters!
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cbxm)
 * [Yan Zaretskiy](https://github.com/mindv0rtex)
-* [Trinnik](https://github.com/Trinnik)
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
 * [RB Blackstone](https://github.com/RBBlackstone)
 * [Charles Ray](https://github.com/ray-5050)
+<!-- * [Trinnik](https://github.com/Trinnik) -->
 
 ### 🥈 Silver
 * [Jonathan Matthysen](https://github.com/JMatthysen)
