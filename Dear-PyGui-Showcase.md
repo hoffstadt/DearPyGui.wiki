@@ -46,6 +46,12 @@ The following apps were made with an older version of Dear PyGui (version 0.6) a
 
 [![Jabberwocky](https://github.com/hdmamin/jabberwocky/blob/main/data/clips/demo/add_persona.gif)](https://github.com/hdmamin/jabberwocky)
 
+### CoolName: Dataflow simulator
+
+[CoolName](https://github.com/jeffreyspaan/coolname) is a cycle-accurate, application-level static dataflow simulator, which can be used for analyzing high-level synthesis for application-specific hardware. CoolName can be used as a tool to compare and optimize dataflow graphs for application-specific hardware by reporting performance metrics such as latency, energy and utilization. For ease of use, the user can set input parameters, control the execution and gather performance results through the GUI. The source code is available in the [Github repository](https://github.com/jeffreyspaan/coolname).
+
+[![CoolName](https://github.com/jeffreyspaan/coolname/raw/master/header.png)](https://github.com/jeffreyspaan/coolname)
+
 ### xWallet: storing crypto currency locally
 
 [![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
