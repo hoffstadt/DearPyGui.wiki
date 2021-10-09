@@ -1,4 +1,10 @@
-The following apps have been developed with Dear PyGui by various developers. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license.
+The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. With Dear PyGui, one can build traditional desktop apps, yet also provides various methods to create more graphically dynamic applications. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license.
+
+### TRESMENT - Team Resource Management
+
+TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app uses many features of Dear PyGui, such as tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus to create an intuitive and user friendly interface. In addition, the program uses Dear PyGui's flexible theming system to provide the users with the option to chose a light or dark mode.
+
+![TRESMENT showcase](https://raw.githubusercontent.com/DataExplorerUser/tresment/main/TRESMENT.gif)
 
 ### Pomodoro Timer
 [Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
