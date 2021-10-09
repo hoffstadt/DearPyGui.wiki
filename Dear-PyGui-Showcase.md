@@ -2,7 +2,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 ### TRESMENT - Team Resource Management
 
-TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose a light or dark mode.
+TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
 
 ![TRESMENT showcase](https://raw.githubusercontent.com/DataExplorerUser/tresment/main/TRESMENT.gif)
 
