@@ -1,4 +1,4 @@
-The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. With Dear PyGui, one can build traditional desktop apps, yet one could also create more graphically dynamic applications. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license.
+The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
 ### TRESMENT - Team Resource Management
 
