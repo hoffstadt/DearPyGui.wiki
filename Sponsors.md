@@ -30,6 +30,7 @@ Thank you to all of our past and present supporters!
 * [Leron Gray](https://github.com/daddycocoaman)
 * [RB Blackstone](https://github.com/RBBlackstone)
 * [Charles Ray](https://github.com/ray-5050)
+* [Alexander G. Morano](https://github.com/Amorano)
 <!-- * [Trinnik](https://github.com/Trinnik) -->
 
 ### 🥈 Silver
