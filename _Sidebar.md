@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Sponsors]]
 * [[Glossary]]
-* [User Documentation](https://dearpygui.readthedocs.io/en/stable_08/)
+* [User Documentation](https://dearpygui.readthedocs.io/en/latest/)
 
 ## Contributor Docs
 
