@@ -5,11 +5,7 @@
 
 ## Contributor Docs
 
-- Building for Development
-  - Windows 10
-  - MacOS
-  - Linux
-  - Raspberry Pi 4
+- [[Building for Development]]
 - [[Building Local Wheels|Local Wheel]]
 - [[ReadTheDocs]]
 
