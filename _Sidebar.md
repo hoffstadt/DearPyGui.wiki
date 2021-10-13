@@ -13,4 +13,4 @@
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
 - [Showcase](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase)
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
-- [API Documentation](https://dearpygui.readthedocs.io/en/latest/)
+- [API Documentation](https://dearpygui.readthedocs.io/en/latest/reference/dearpygui.html)
