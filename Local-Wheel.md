@@ -52,7 +52,7 @@ git clone --recursive https://github.com/hoffstadt/DearPyGui
 ```
 2. From within the root _Dear PyGui_ directory, run the following command:
 ```
-python -m setup bdist_wheel --plat-name manylinux1_x86_64 --dist-dir dist
+python3 -m setup bdist_wheel --plat-name manylinux1_x86_64 --dist-dir dist
 ```
 3. The wheel will be found in the newly created _dist_ folder.
 
