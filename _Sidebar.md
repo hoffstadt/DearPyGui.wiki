@@ -4,10 +4,9 @@
 * [User Documentation](https://dearpygui.readthedocs.io/en/latest/)
 
 ## Contributor Docs
-
+- [[General Guidelines]]
 - [[Building for Development]]
 - [[Building Local Wheels|Local Wheel]]
-- [[General Guidelines]]
 - [[ReadTheDocs]]
 
 ## Resources
