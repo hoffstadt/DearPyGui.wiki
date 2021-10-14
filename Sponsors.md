@@ -55,3 +55,4 @@ Thank you to all of our past and present supporters!
 * [Alex (Chr0my)](https://github.com/Chr0my1702)
 * [Fabian Schneider](https://github.com/FroyoXSG)
 * [Seth Weil](https://github.com/smweil)
+* [Praveen Kulkarni](https://github.com/pbk0)
