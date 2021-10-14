@@ -7,6 +7,7 @@
 
 - [[Building for Development]]
 - [[Building Local Wheels|Local Wheel]]
+- [[General Guidelines]]
 - [[ReadTheDocs]]
 
 ## Resources
