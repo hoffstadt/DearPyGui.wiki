@@ -61,8 +61,7 @@ This is not well tested. You must ensure your device is in "Legacy" mode in rasp
 
 **Requirements**
   * [_git_](https://git-scm.com/)
-  * [cmake](https://cmake.org/download/) (installed as a command line tool)
-  * build-essential under debian/ubuntu or sudo yum groupinstall "Development Tools" in Fedora, Centos or Redhat
+  * [cmake](https://cmake.org/download/) Use [`sudo apt-get install cmake`]
   * libglu1-mesa-dev
   * libgl1-mesa-dev
   * libxrandr-dev
