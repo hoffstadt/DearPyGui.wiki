@@ -83,7 +83,7 @@ This solver can be used to analyse planar (2 dimensional) truss element structur
 ### FaceIt Elo Overlay
 The FaceIt Elo overlay app keeps track of gaming statistics while playing a game, which is especially useful for streamers. The app is highly configurable, so that the streamer can modify which items are shown as well as the look of the app. The source code can be found in the [Github repository](https://github.com/Mstpyt/EloOverlay).
 
-[![FaceIt Elo overlay](https://github.com/hoffstadt/DearPyGui/blob/assets/FaceIT_stats.png)](https://github.com/Mstpyt/EloOverlay)
+[![FaceIt Elo overlay](https://user-images.githubusercontent.com/52736876/111025577-48f99e00-83e5-11eb-991b-01930aa7cf5f.png)](https://github.com/Mstpyt/EloOverlay)
 
 ### Drawing app
 
