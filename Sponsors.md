@@ -53,6 +53,6 @@ Thank you to all of our past and present supporters!
 * [Sepehr Ghavam](https://github.com/robot-love)
 * [Rahul Ravikumar](https://github.com/tikurahul)
 * [Alex (Chr0my)](https://github.com/Chr0my1702)
-* [Fabian Schneider](https://github.com/FroyoXSG)
+* [Fabian H. Schneider](https://github.com/FlotterCodername)
 * [Seth Weil](https://github.com/smweil)
 * [Praveen Kulkarni](https://github.com/pbk0)
