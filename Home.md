@@ -12,7 +12,7 @@ Features include traditional GUI elements to display text, images and various co
 As a GUI toolkit, it is well suited for creating simple user interfaces to wrap basic command line interfaces as well as to developing complex and demanding graphical interfaces. It offers a solid framework for developing science, engineering, games, data science and other applications that require fast and interactive interfaces.
 
 ## Where can I find the user documentation?
-The user documentation has moved to [readthedocs](https://dearpygui.readthedocs.io/en/stable_08/). This wiki will now become the contributor documentation!
+The user documentation has moved to [readthedocs](https://dearpygui.readthedocs.io/en/latest/). This wiki will now become the contributor documentation!
 
 ## Discussions
 - [Discord Forum](https://discord.gg/tyE7Gu4)- if you have issues with running or using _Dear PyGui_.
