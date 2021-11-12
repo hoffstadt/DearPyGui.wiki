@@ -46,6 +46,7 @@ Thank you to all of our past and present supporters!
 * [Jeremy Anderson](https://github.com/JERisBRISK)
 * [SafetyEagleEye](https://github.com/SafetyEagleEye)
 * [Diego Dorn](https://github.com/ddorn)
+* [Chris Luman](https://github.com/khazaddim)
 
 ### ❤️ Supporter
 * [Jan Kolda](https://github.com/jendakolda)
