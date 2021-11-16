@@ -41,12 +41,10 @@ Thank you to all of our past and present supporters!
 * [Tollis Hunt](https://github.com/MrSassyBritches)
 * [Torsten Rehn](https://github.com/trehn)
 * [Storm Coates](https://github.com/STORMAYY)
-* [Arad F.](https://github.com/Downmoto)
 * [John S.](https://github.com/Jah-On)
 * [Jeremy Anderson](https://github.com/JERisBRISK)
 * [SafetyEagleEye](https://github.com/SafetyEagleEye)
 * [Diego Dorn](https://github.com/ddorn)
-* [Chris Luman](https://github.com/khazaddim)
 
 ### ❤️ Supporter
 * [Jan Kolda](https://github.com/jendakolda)
@@ -57,3 +55,4 @@ Thank you to all of our past and present supporters!
 * [Fabian H. Schneider](https://github.com/FlotterCodername)
 * [Seth Weil](https://github.com/smweil)
 * [Praveen Kulkarni](https://github.com/pbk0)
+* [Chris Luman](https://github.com/khazaddim)
