@@ -7,7 +7,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 
 ### DearBagPlayer
-[DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer) is a flexible rosbag player based on Dear PyGui in Python. ROS stands for Robot Operating System. A bag is a file format in ROS for storing ROS message data. Bags, so named because of their .bag extension, have an important role in ROS. This tool allows the user to load various data file and visualize the distinct, but related data in four different graphs simultaneously. The source code is available in the [Github repository](https://github.com/Magic-wei/DearBagPlayer).
+[DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer) is a flexible rosbag player based on Dear PyGui in Python. ROS stands for Robot Operating System. A bag is a file format in ROS for storing ROS message data. Bags, so named because of their .bag extension, have an important role in ROS. This tool allows the user to load various data file and visualize the distinct, but related data in four different graphs simultaneously. The app allows for dragging and dropping of files on the the four graph areas and dynamically zooming in on parts of graphs. The source code is available in the [Github repository](https://github.com/Magic-wei/DearBagPlayer).
 
 ![DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer/raw/main/images/timeline.gif)
 
