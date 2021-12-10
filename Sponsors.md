@@ -47,7 +47,6 @@ Thank you to all of our past and present supporters!
 * [Diego Dorn](https://github.com/ddorn)
 
 ### ❤️ Supporter
-* [Jan Kolda](https://github.com/jendakolda)
 * [Alex Davies](https://github.com/traverseda)
 * [Sepehr Ghavam](https://github.com/robot-love)
 * [Rahul Ravikumar](https://github.com/tikurahul)
