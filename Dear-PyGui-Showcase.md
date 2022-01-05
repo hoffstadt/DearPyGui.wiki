@@ -49,7 +49,8 @@ The following apps were made with an older version of Dear PyGui (version 0.6) a
 ### A visual instrument for fiber analysis research
 The fiber analysis tool is a scientific instrument used to determine local fiber volume fraction distribution in order to build accurate Finite Element Modelling simulations. In addition, it is used to determine the fiber volume fraction of manufactured parts. The source code is available in the [GitLab repository](https://gitlab.com/Fliegenpilz/fiberanalysis).
 
-https://github.com/DataExplorerUser/dpg_resources/blob/main/Fiber_Analysis.mp4
+[![Fiber analysis](https://github.com/DataExplorerUser/dpg_resources/blob/main/Fiber_Analysis.gif)](https://gitlab.com/Fliegenpilz/fiberanalysis)
+
 
 ### MultiPy: organizing your Python scripts
 [MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application for Windows 10 that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
