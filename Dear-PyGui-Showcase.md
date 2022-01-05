@@ -110,6 +110,6 @@ This [video](https://www.youtube.com/watch?v=GPoQYTfQMxw) demonstrates an Intens
 [![Python Digital Phospor GUI](https://raw.githubusercontent.com/Tschucker/Python-Digital-Phosphor-Display/main/images/py_digital_phosphor_gui.png)](https://www.youtube.com/watch?v=GPoQYTfQMxw)
 
 ### Hodgkin-Huxley Squid Giant Axon Action potential Simulation
-The following little app uses Dear PyGui to teach neurophysiology by running a Hodgkin-Huxley Squid Giant Axon Action potential Simulation. The source code can be found in the [Github repository](https://github.com/DataExplorerUser/ActionPotentialSim).
+The following little app uses Dear PyGui to teach neurophysiology by running a Hodgkin-Huxley Squid Giant Axon Action potential Simulation. The source code can be found in the [Github repository](https://github.com/DataExplorerUser/dpg_resources/blob/main/ActionPotentialSim.py).
 
-[![Hodgkin-Huxley Squid Giant Axon Action potential Simulation](https://github.com/DataExplorerUser/ActionPotentialSim/blob/main/ActionPotentialSim.gif)](https://github.com/DataExplorerUser/ActionPotentialSim)
+[![Hodgkin-Huxley Squid Giant Axon Action potential Simulation](https://github.com/DataExplorerUser/dpg_resources/blob/main/ActionPotentialSim.gif)](https://github.com/DataExplorerUser/ActionPotentialSim)
