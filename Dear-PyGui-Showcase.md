@@ -46,6 +46,10 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 The following apps were made with an older version of Dear PyGui (version 0.6) and are not compatible with the latest version of Dear PyGui. Still, they provide good examples of the type of apps that can be made with Dear PyGui.
 
 ***
+### Fiber analysis tool
+The fiber analysis tool is used to determine the local fiber volume fraction distribution in order to build accurate Finite Element Modelling simulation. In addition, it is used to determine the fiber volume fraction of manufactured parts. The source code is available in the [GitLab repository](https://gitlab.com/Fliegenpilz/fiberanalysis).
+
+https://github.com/DataExplorerUser/dpg_resources/blob/main/Fiber_Analysis.mp4
 
 ### MultiPy: organizing your Python scripts
 [MultiPy](https://github.com/RahulShagri/MultiPy) is a GUI application for Windows 10 that lets you conveniently keep a track of your python scripts for personal use or showcase by loading and grouping them into categories. It allows you to either run each script individually or together with just one click. The source code is available in the [Github repository](https://github.com/RahulShagri/MultiPy).
