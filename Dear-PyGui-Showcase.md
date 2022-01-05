@@ -84,7 +84,7 @@ The interactive assembly line balancer lets the user add multiple tasks and link
 
 The goal of SARFIS Pro is to allow users to distribute any kind of compute task across multiple machines or even schedule a one-time task to run on all machines or specific machines, LAN and/or WAN. It will let people in CGI create render farms to use locally and/or in the cloud. Programmers can schedule tasks to compile software on multiple machines and run regression tests. Web designers can queue tasks that are too slow to be returned to the user in the request (such as exporting 10 years of banking data). For more information, check out the [Sarfis Pro](http://sarfispro.com/) website.
 
-[![Sarfis Pro](https://github.com/DataExplorerUser/SarfisPro/blob/main/SarfisPro.png) ](http://sarfispro.com/)
+[![Sarfis Pro](https://github.com/DataExplorerUser/dpg_resources/blob/main/SarfisPro.png) ](http://sarfispro.com/)
 
 ### Planar Truss Element FEM Solver
 
