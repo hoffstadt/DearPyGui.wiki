@@ -46,8 +46,8 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 The following apps were made with an older version of Dear PyGui (version 0.6) and are not compatible with the latest version of Dear PyGui. Still, they provide good examples of the type of apps that can be made with Dear PyGui.
 
 ***
-### Fiber analysis tool
-The fiber analysis tool is used to determine the local fiber volume fraction distribution in order to build accurate Finite Element Modelling simulation. In addition, it is used to determine the fiber volume fraction of manufactured parts. The source code is available in the [GitLab repository](https://gitlab.com/Fliegenpilz/fiberanalysis).
+### A visual analysis instrument for fiber analysis research
+The fiber analysis tool is a scientific instrument used to determine local fiber volume fraction distribution in order to build an accurate Finite Element Modelling simulations. In addition, it is used to determine the fiber volume fraction of manufactured parts. The source code is available in the [GitLab repository](https://gitlab.com/Fliegenpilz/fiberanalysis).
 
 https://github.com/DataExplorerUser/dpg_resources/blob/main/Fiber_Analysis.mp4
 
