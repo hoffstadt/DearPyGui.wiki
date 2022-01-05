@@ -16,7 +16,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
 
-![TRESMENT showcase](https://raw.githubusercontent.com/DataExplorerUser/tresment/main/TRESMENT.gif)
+![TRESMENT showcase](https://github.com/DataExplorerUser/dpg_resources/blob/main/TRESMENT.gif)
 
 ### Pomodoro Timer
 [Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
