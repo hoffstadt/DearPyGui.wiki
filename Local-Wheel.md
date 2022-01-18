@@ -18,7 +18,7 @@ python -m setup bdist_wheel --plat-name win_amd64 --dist-dir dist
 ```
 3. The wheel will be found in the newly created _dist_ folder.
 
-## MacOS
+## MacOS (Intel)
 **Requirements**
   * [_git_](https://git-scm.com/)
   * [cmake](https://cmake.org/download/) (installed as a command line tool)
@@ -36,6 +36,27 @@ git clone --recursive https://github.com/hoffstadt/DearPyGui
 python3 -m setup bdist_wheel --plat-name macosx-10.6-x86_64 --dist-dir dist
 ```
 3. The wheel will be found in the newly created _dist_ folder.
+
+## MacOS (Apple Silicon)
+**Requirements**
+  * [_git_](https://git-scm.com/)
+  * [cmake](https://cmake.org/download/) (installed as a command line tool)
+  * XCode
+  * [Homebrew](https://brew.sh/)
+  * Python >= 3.6
+
+Instructions:
+This has not been tested yet.
+1. From within a local directory, enter the following bash commands:
+```
+git clone --recursive https://github.com/hoffstadt/DearPyGui
+```
+2. From within the root _Dear PyGui_ directory, run the following command:
+```
+python3 -m setup bdist_wheel --plat-name macosx-11.0-arm64 --dist-dir dist
+```
+3. The wheel will be found in the newly created _dist_ folder.
+
 
 ## Linux
 **Requirements**
