@@ -1,7 +1,7 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
 ### Raccoon Music Player
-[Raccoon Music Player](https://github.com/bandit-masked/raccoon) is a pocket-sized music player that shows raccoons dancing around a campfire while songs are playing. It's a proof-of-concept app that was made with Python using the excellent Dear PyGui and PyMiniAudio libraries. The project was created for the purpose of learning Python and gaining familiarity with these libraries. The source code and a longer and higher quality video with audio is available in the [Github repository](https://github.com/bandit-masked/raccoon).
+[Raccoon Music Player](https://github.com/bandit-masked/raccoon) is a pocket-sized music player that shows raccoons dancing around a campfire while songs are playing. It's a proof-of-concept app that was made with Python using the excellent Dear PyGui and PyMiniAudio libraries and has no other dependencies. Raccoon Music Player can play MP3, WAV and FLAC music files. A longer and higher quality video as well as the source code can be found in the [Github repository](https://github.com/bandit-masked/raccoon).
 
 [![Raccoon Music Player](https://github.com/bandit-masked/media/blob/main/raccoon.gif)](https://github.com/bandit-masked/raccoon)
 
