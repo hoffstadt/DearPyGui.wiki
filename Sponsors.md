@@ -55,3 +55,4 @@ Thank you to all of our past and present supporters!
 * [Praveen Kulkarni](https://github.com/pbk0)
 * [Chris Luman](https://github.com/khazaddim)
 * [PySimpleGUI](https://github.com/PySimpleGUI)
+* [Saurabh Datta](https://github.com/dattasaurabh82)
