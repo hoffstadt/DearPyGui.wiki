@@ -22,6 +22,7 @@ Thank you to all of our past and present supporters!
 * [Ray Heasman](https://github.com/rheasman)
 * [Marco Studer](https://github.com/Mstpyt)
 * [Anthony Hernandez](https://github.com/scriptslol)
+* [Derek Barker](https://github.com/LordOdin)
 
 ### 🥇 Gold
 * [Caden Bloxham](https://github.com/cbxm)
