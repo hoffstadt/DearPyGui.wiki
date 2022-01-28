@@ -26,7 +26,7 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 ### Pomodoro Timer
 [Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
 
-[![POMODORO](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/blob/master/resources/read_me%20stuff/Settings%20to%20Timer.gif)](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/)
+[![POMODORO](https://github.com/DataExplorerUser/dpg_resources/blob/main/pomodoro_timer.gif)](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/)
 
 ### ELPath: An algorithm visualizer
 
