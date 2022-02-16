@@ -1,4 +1,4 @@
-## How to fund ud
+## How to fund us
 * [Github Sponsors](https://github.com/sponsors/hoffstadt)
 * [Open Collective](https://opencollective.com/DearPyGui)
 
