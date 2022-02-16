@@ -5,7 +5,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 [![Raccoon Music Player](https://github.com/bandit-masked/media/blob/main/raccoon_music_player.gif)](https://github.com/bandit-masked/raccoon)
 
-### Froyo: Utility for downloading works from AO3 (Archive Of Our Own)
+### Froyo: Utility for downloading works from Archive Of Our Own
 [Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
 
 [![Froyo](https://github.com/DataExplorerUser/dpg_resources/blob/main/froyo.gif)](https://github.com/fIux-dev/froyo)
