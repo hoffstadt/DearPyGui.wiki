@@ -19,6 +19,7 @@ git clone --recursive https://github.com/hoffstadt/DearPyGui
 **Requirements**
 - [_git_](https://git-scm.com/)
 - cmake
+- xorg-dev
 - libglu1-mesa-dev 
 - libgl1-mesa-dev
 - libxrandr-dev
