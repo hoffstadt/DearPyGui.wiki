@@ -1,7 +1,7 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
 ### YouTube captions to e-book
-The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language.
+The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
 
 [![YouTube captions to e-book](https://github.com/DataExplorerUser/dpg_resources/blob/main/yt_captions_2_ebook.gif)](https://github.com/maticahacic/transcript_to_ebook)
 
