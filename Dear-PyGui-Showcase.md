@@ -1,5 +1,11 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
+
+### RaViewer: parsing and displaying binary data acquired straight from camera
+[RaViewer](https://github.com/antmicro/raviewer) is an open-source utility dedicated to parsing and displaying binary data acquired straight from camera. After opening a binary image, you can specify the color format, the image size and append or remove n bytes from the beginning of the image series. The binary image will be processed and shown based on these values. You can control which color channels are displayed and zoom in and out. For detailed information, you can view the hexadecimal pixel values in table format. The resulting image can be exported entirely or just a selected part to more complex formats (JPEG, PNG) or raw data. The source code is available in the project's [GitHub repository](https://github.com/antmicro/raviewer).
+
+[![RaViewer](https://github.com/DataExplorerUser/dpg_resources/blob/main/raviewer.gif)](https://github.com/antmicro/raviewer)
+
 ### YouTube captions to e-book
 The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
 
