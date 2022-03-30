@@ -1,15 +1,14 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
-
 ### RaViewer: parsing and displaying binary data acquired straight from camera
 [RaViewer](https://github.com/antmicro/raviewer) is an open-source utility dedicated to parsing and displaying binary data acquired straight from camera. After opening a binary image, you can specify the color format, the image size and append or remove n bytes from the beginning of the image series. The binary image will be processed and shown based on these values. You can control which color channels are displayed and zoom in and out. For detailed information, you can view the hexadecimal pixel values in table format. The resulting image can be exported entirely or just a selected part to more complex formats (JPEG, PNG) or raw data. The source code is available in the project's [GitHub repository](https://github.com/antmicro/raviewer).
 
 [![RaViewer](https://github.com/DataExplorerUser/dpg_resources/blob/main/raviewer.gif)](https://github.com/antmicro/raviewer)
 
-### YouTube captions to e-book
-The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
+### Froyo: Utility for downloading works from Archive Of Our Own
+[Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
 
-[![YouTube captions to e-book](https://github.com/DataExplorerUser/dpg_resources/blob/main/yt_captions_2_ebook.gif)](https://github.com/maticahacic/transcript_to_ebook)
+[![Froyo](https://github.com/DataExplorerUser/dpg_resources/blob/main/froyo.gif)](https://github.com/fIux-dev/froyo)
 
 ### Raccoon Music Player
 [Raccoon Music Player](https://github.com/bandit-masked/raccoon) is a pocket-sized music player that shows raccoons dancing around a campfire while songs are playing. It's a proof-of-concept app that was made with Python using the excellent Dear PyGui and PyMiniAudio libraries and has no other dependencies. Raccoon Music Player can play MP3, WAV and FLAC music files. A longer and higher quality video as well as the source code can be found in the [Github repository](https://github.com/bandit-masked/raccoon).
@@ -21,10 +20,10 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 ![Heron](https://user-images.githubusercontent.com/12892531/124310304-e7139e80-db63-11eb-8640-40b23746dfbb.png)
 
-### TAP ADQL Sandbox
-[TAP ADQL Sandbox](https://github.com/retifrav/tap-adql-sandbox) is an application for executing ADQL queries via TAP interface of various data sources, such as astronomical databases. TAP stands for Table Access Protocol, which is a way to query data from a database. ADQL stands for Astronomical Data Query Language and it is very similar to SQL, just with extended functionality for performing various operations on the data, such as geometrical functions. Essentially, it's a GUI for PyVO. The idea is that one can quickly run and test ADQL queries using this application and then add the final query to an application or notebook. This would be of interest to planetary scientists and astronomers, as most astronomical databases expose their data via TAP interface. The source code is available in the [Github repository](https://github.com/retifrav/tap-adql-sandbox).
+### YouTube captions to e-book
+The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
 
-[![TAP ADQL Sandbox](https://github.com/DataExplorerUser/dpg_resources/blob/main/tap_adql_sandbox.gif)](https://github.com/retifrav/tap-adql-sandbox)
+[![YouTube captions to e-book](https://github.com/DataExplorerUser/dpg_resources/blob/main/yt_captions_2_ebook.gif)](https://github.com/maticahacic/transcript_to_ebook)
 
 ### DearBagPlayer
 [DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer) is a flexible rosbag player based on Dear PyGui in Python. ROS stands for Robot Operating System. A bag is a file format in ROS for storing ROS message data. Bags, so named because of their .bag extension, have an important role in ROS. This tool allows the user to load various data file and visualize the distinct, but related data in four different graphs simultaneously. The app allows for dragging and dropping of files on the the four graph areas and dynamically zooming in on parts of graphs. The interactive and dynamic graphs are a feature of Dear PyGui. The source code is available in the [Github repository](https://github.com/Magic-wei/DearBagPlayer).
@@ -43,16 +42,16 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 
 [![POMODORO](https://github.com/DataExplorerUser/dpg_resources/blob/main/pomodoro_timer.gif)](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/)
 
-### Froyo: Utility for downloading works from Archive Of Our Own
-[Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
-
-[![Froyo](https://github.com/DataExplorerUser/dpg_resources/blob/main/froyo.gif)](https://github.com/fIux-dev/froyo)
-
 ### ELPath: An algorithm visualizer
 
 [ELPath](https://github.com/ChrisOh431/ELPath) is lovingly built using DearPyGui as a basis for its GUI and plotting functions. This is aimed at providing understandable visualizations of common sorting and pathfinding algorithms. Visualizations include Quick Sort, Merge Sort, Bubble Sort, Insertion Sort, Selection Sort, Cocktail Sort, Breadth and Depth-First Search, Dijkstra's Algorithm, and A* Search.
 
 [![ELPath](https://user-images.githubusercontent.com/39662993/129440181-32e5d95f-ba5b-4e30-8689-7e363f91be6b.png)](https://github.com/ChrisOh431/ELPath)
+
+### TAP ADQL Sandbox
+[TAP ADQL Sandbox](https://github.com/retifrav/tap-adql-sandbox) is an application for executing ADQL queries via TAP interface of various data sources, such as astronomical databases. TAP stands for Table Access Protocol, which is a way to query data from a database. ADQL stands for Astronomical Data Query Language and it is very similar to SQL, just with extended functionality for performing various operations on the data, such as geometrical functions. Essentially, it's a GUI for PyVO. The idea is that one can quickly run and test ADQL queries using this application and then add the final query to an application or notebook. This would be of interest to planetary scientists and astronomers, as most astronomical databases expose their data via TAP interface. The source code is available in the [Github repository](https://github.com/retifrav/tap-adql-sandbox).
+
+[![TAP ADQL Sandbox](https://github.com/DataExplorerUser/dpg_resources/blob/main/tap_adql_sandbox.gif)](https://github.com/retifrav/tap-adql-sandbox)
 
 ### Tetris
 [Tetris](https://github.com/RahulShagri/OG-Tetris-Game) is a remake of the original Tetris tile-matching game as adopted by IBM PC. Even though Dear PyGui is not a game engine, it can easily handle graphical animations such as these. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Tetris-Game).
