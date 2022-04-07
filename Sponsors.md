@@ -14,6 +14,7 @@ Thank you to all of our past and present supporters!
 
 ### 🏢 Corporate
 * [Anthony Tanbakuchi](https://github.com/kuchi)
+* [Omnisat](https://github.com/omnisat)
 
 ### 🏆 Partner
 * [Dean Keinan](https://github.com/deankeinan)
@@ -25,8 +26,8 @@ Thank you to all of our past and present supporters!
 * [Derek Barker](https://github.com/LordOdin)
 
 ### 🥇 Gold
-* [Caden Bloxham](https://github.com/cbxm)
-* [Yan Zaretskiy](https://github.com/mindv0rtex)
+<!-- * [Caden Bloxham](https://github.com/cbxm) -->
+<!-- * [Yan Zaretskiy](https://github.com/mindv0rtex) -->
 * [Barney Mannerings](https://github.com/barnabee)
 * [Leron Gray](https://github.com/daddycocoaman)
 * [RB Blackstone](https://github.com/RBBlackstone)
