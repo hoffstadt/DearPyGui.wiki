@@ -74,6 +74,3 @@ cmake --build cmake-build-debug --config Debug
 
 ### DearSandbox
 _DearSandbox_ is the embedded version of Python used for developing.
-
-### PureImGui
-_PureImGui_ is for testing pure Dear ImGui commands and features.
