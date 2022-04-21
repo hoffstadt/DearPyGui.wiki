@@ -23,6 +23,7 @@ git clone --recursive https://github.com/hoffstadt/DearPyGui
 - libglu1-mesa-dev 
 - libgl1-mesa-dev
 - libxrandr-dev
+- build-essential
 
 Instructions:
 1. From within a local directory, enter the following bash commands:
