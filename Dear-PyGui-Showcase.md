@@ -46,7 +46,7 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 
 [ELPath](https://github.com/ChrisOh431/ELPath) is lovingly built using DearPyGui as a basis for its GUI and plotting functions. This is aimed at providing understandable visualizations of common sorting and pathfinding algorithms. Visualizations include Quick Sort, Merge Sort, Bubble Sort, Insertion Sort, Selection Sort, Cocktail Sort, Breadth and Depth-First Search, Dijkstra's Algorithm, and A* Search.
 
-[![ELPath](https://user-images.githubusercontent.com/39662993/129440181-32e5d95f-ba5b-4e30-8689-7e363f91be6b.png)](https://github.com/ChrisOh431/ELPath)
+[![ELPath](https://github.com/DataExplorerUser/dpg_resources/blob/main/El_Path.gif)](https://github.com/ChrisOh431/ELPath)
 
 ### TAP ADQL Sandbox
 [TAP ADQL Sandbox](https://github.com/retifrav/tap-adql-sandbox) is an application for executing ADQL queries via TAP interface of various data sources, such as astronomical databases. TAP stands for Table Access Protocol, which is a way to query data from a database. ADQL stands for Astronomical Data Query Language and it is very similar to SQL, just with extended functionality for performing various operations on the data, such as geometrical functions. Essentially, it's a GUI for PyVO. The idea is that one can quickly run and test ADQL queries using this application and then add the final query to an application or notebook. This would be of interest to planetary scientists and astronomers, as most astronomical databases expose their data via TAP interface. The source code is available in the [Github repository](https://github.com/retifrav/tap-adql-sandbox).
