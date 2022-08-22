@@ -1,5 +1,11 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
+### Asset Builder
+[Asset Builder](https://github.com/xMGZx/asset-builder) is a tool for choosing, recolorizing, and stacking images together of the same type, typically used for creating 2D games. The source code is available under an MIT license and can be inspected in its [Github repository](https://github.com/xMGZx/asset-builder). A stand-alone [executable version](https://github.com/xMGZx/asset-builder/releases), built with Nuitka, is available for Linux and Windows.
+
+[![Asset Builder](https://github.com/DataExplorerUser/dpg_resources/blob/main/asset_builder.gif)](https://github.com/xMGZx/asset-builder)
+
+
 ### RaViewer: parsing and displaying binary data acquired straight from camera
 [RaViewer](https://github.com/antmicro/raviewer) is an open-source utility dedicated to parsing and displaying binary data acquired straight from camera. After opening a binary image, you can specify the color format, the image size and append or remove n bytes from the beginning of the image series. The binary image will be processed and shown based on these values. You can control which color channels are displayed and zoom in and out. For detailed information, you can view the hexadecimal pixel values in table format. The resulting image can be exported entirely or just a selected part to more complex formats (JPEG, PNG) or raw data. The source code is available in the project's [GitHub repository](https://github.com/antmicro/raviewer).
 
