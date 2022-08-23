@@ -155,7 +155,7 @@ This [video](https://www.youtube.com/watch?v=GPoQYTfQMxw) demonstrates an Intens
 [![Hyperspectral Image Acquisition](https://github.com/DataExplorerUser/dpg_resources/blob/main/spectral_studio.png)](https://github.com/DataExplorerUser/dpg_resources/blob/main/hyperspectral_image_acquisition_system.pdf)
 
 ### Ultrasonic Tracking of Surgical Needle
-[Ultrasonic Tracking of Surgical Needle](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
+Researchers at The School of Biomedical Engineering & Imaging Sciences, UCL and UCH have developed an ultrasonic surgical [needle tracking technology](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries) which for the first time identifies the tip of a needle during surgeries. With ultrasonic tracking, a miniature fibre-optic ultrasound sensor is integrated within a thin needle to communicate with an external ultrasound imaging probe. The GUI was built using Dear PyGui, which was chosen for its real-time data acquisition and plotting abilities.
 
 [![XonoNav](https://github.com/DataExplorerUser/dpg_resources/blob/main/xononav.png)](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
 
