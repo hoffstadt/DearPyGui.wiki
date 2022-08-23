@@ -148,5 +148,10 @@ This [video](https://www.youtube.com/watch?v=GPoQYTfQMxw) demonstrates an Intens
 
 ## Scientific apps made with Dear PyGui
 
+### Hyperspectral Imaging Acquisition
+[Hyperspectral Imaging](https://mdpi-res.com/d_attachment/sensors/sensors-22-02159/article_deploy/sensors-22-02159-v2.pdf)   (HSI) techniques have demonstrated potential to provide useful information in a broad set of applications in different domains, from precision agriculture to environmental science. A custom built system has been developed with Dear PyGui to control the individual cameras and other devices and visualise data in order to perform hyperspectral imaging acquisition and analysis.
+
+[![Hyperspectral Image Acquisition](https://github.com/DataExplorerUser/dpg_resources/blob/main/spectral_studio.png)](https://github.com/DataExplorerUser/dpg_resources/blob/main/hyperspectral_image_acquisition_system.pdf)
+
+
 - [Ultrasonic Tracking of Surgical Needle](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
-- [Hyperspectral Image Acquisition](https://mdpi-res.com/d_attachment/sensors/sensors-22-02159/article_deploy/sensors-22-02159-v2.pdf) 
