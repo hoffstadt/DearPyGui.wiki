@@ -156,3 +156,7 @@ This [video](https://www.youtube.com/watch?v=GPoQYTfQMxw) demonstrates an Intens
 
 ### Ultrasonic Tracking of Surgical Needle
 [Ultrasonic Tracking of Surgical Needle](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
+
+[![XonoNav](https://github.com/DataExplorerUser/dpg_resources/blob/main/xononav.png)](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
+
+
