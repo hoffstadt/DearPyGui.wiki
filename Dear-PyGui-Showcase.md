@@ -2,7 +2,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 
 ### WeDX
-[WeDX](https://github.com/motojinc25/WeDX)provides Edge AI Pipeline functionality from Edge to Cloud. The source code is available in the project's [GitHub repository](https://github.com/motojinc25/WeDX).
+[WeDX](https://github.com/motojinc25/WeDX) provides Edge AI Pipeline functionality from Edge to Cloud. The source code is available in the project's [GitHub repository](https://github.com/motojinc25/WeDX).
 
 [![WeDX](https://github.com/DataExplorerUser/dpg_resources/blob/main/wedx_0.10.0.gif)](https://github.com/motojinc25/WeDX)
 
