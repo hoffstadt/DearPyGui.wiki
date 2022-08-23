@@ -100,12 +100,6 @@ The fiber analysis tool is a scientific instrument used to determine local fiber
 
 [![TTS-Tools](https://github.com/youmebangbang/Automated-TTS-dataset-builder/raw/master/example1.png)](https://www.youtube.com/watch?v=tE7pUi2XEJE)
 
-### Jabberwocky: audio interface to GPT-3
-
-[Jabberwocky](https://github.com/hdmamin/jabberwocky) provides a GUI and an audio interface to GPT-3. The main goal is to provide a convenient way to interact with various experts or public figures: imagine discussing physics with Einstein or hip hop with Kanye (or hip hop with Einstein? 🤔). The source code is available in the [Github repository](https://github.com/hdmamin/jabberwocky).
-
-[![Jabberwocky](https://github.com/hdmamin/jabberwocky/blob/main/data/clips/demo/add_persona.gif)](https://github.com/hdmamin/jabberwocky)
-
 ### CoolName: Dataflow simulator
 
 [CoolName](https://github.com/jeffreyspaan/coolname) is a cycle-accurate, application-level static dataflow simulator, which can be used for analyzing high-level synthesis for application-specific hardware. CoolName can be used as a tool to compare and optimize dataflow graphs for application-specific hardware by reporting performance metrics such as latency, energy and utilization. For ease of use, the user can set input parameters, control the execution and gather performance results through the GUI. The source code is available in the [Github repository](https://github.com/jeffreyspaan/coolname).
@@ -145,8 +139,3 @@ A simple drawing app that draws straight and dotted lines, rectangles, Bézier c
 This [video](https://www.youtube.com/watch?v=GPoQYTfQMxw) demonstrates an Intensity graded FFT or Python Digital Phosphor Display by Thomas Schucker. The accompanying [blog post](https://teaandtechtime.com/python-digital-phosphor-display-with-dearpygui/) shows how to create a this dynamic graph. The code can be downloaded from the [Github repo](https://github.com/Tschucker/Python-Digital-Phosphor-Display).
 
 [![Python Digital Phospor GUI](https://raw.githubusercontent.com/Tschucker/Python-Digital-Phosphor-Display/main/images/py_digital_phosphor_gui.png)](https://www.youtube.com/watch?v=GPoQYTfQMxw)
-
-### Hodgkin-Huxley Squid Giant Axon Action potential Simulation
-The following little app uses Dear PyGui to teach neurophysiology by running a Hodgkin-Huxley Squid Giant Axon Action potential Simulation. The source code can be found in the [Github repository](https://github.com/DataExplorerUser/dpg_resources/blob/main/ActionPotentialSim.py).
-
-[![Hodgkin-Huxley Squid Giant Axon Action potential Simulation](https://github.com/DataExplorerUser/dpg_resources/blob/main/ActionPotentialSim.gif)](https://github.com/DataExplorerUser/ActionPotentialSim)
