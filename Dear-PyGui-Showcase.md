@@ -2,7 +2,7 @@ The following apps have been developed with Dear PyGui by various developers and
 
 
 ### WeDX
-[WeDX](https://github.com/motojinc25/WeDX) provides Edge AI Pipeline functionality from Edge to Cloud. The source code is available in the project's [GitHub repository](https://github.com/motojinc25/WeDX).
+[WeDX](https://github.com/motojinc25/WeDX) is an open-source utility built with Python and Dear PyGui. The app provides a platform for building intelligent video applications with the capability to capture, record, and analyze videos. After that, you can publish the video and insights from video, to your local computer or the cloud. You can define a flow with no-code while checking in real-time so that you can combine the three types of nodes (source, processor, and sink) in the node editor, infer the video source with the AI model, and provide the result to the service or application. The source code is available in the project's [GitHub repository](https://github.com/motojinc25/WeDX).
 
 [![WeDX](https://github.com/DataExplorerUser/dpg_resources/blob/main/wedx_0.10.0.gif)](https://github.com/motojinc25/WeDX)
 
