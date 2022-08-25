@@ -1,7 +1,7 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
 ### Image processing node editor
-An application that performs image processing with the node editor. It is used for processing verification and comparison.
+[Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor. It is used for processing verification and comparison. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
 
 [![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
 ### TRESMENT - Team Resource Management
