@@ -5,6 +5,17 @@ The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling curre
 
 [![P1125](https://github.com/DataExplorerUser/dpg_resources/blob/main/P1125.gif?raw=true)](https://www.sistemi.ca/home)
 
+### Image processing node editor
+[Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
+
+[![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
+
+### TRESMENT - Team Resource Management
+
+TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
+
+![TRESMENT showcase](https://github.com/DataExplorerUser/dpg_resources/blob/main/TRESMENT.gif)
+
 ### DearEIS: Electrochemical Impedance Spectroscopy
 [DearEIS](https://vyrjana.github.io/DearEIS/) is a Python package that includes both a program with a graphical user interface (GUI) and an application programming interface (API) for working with impedance spectra. The target audience is researchers who use electrochemical impedance spectroscopy (EIS) though the program may also be useful in educational settings. DearEIS has a project-based workflow and multiple projects can be open at the same time. Each project has a user-definable label and a section for keeping notes. Multiple projects can also be merged to form a single project.
 
@@ -13,16 +24,6 @@ The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling curre
 Data sets and their corresponding results (Kramers-Kronig tests and equivalent circuit fits) are visualized using simple Nyquist plots, Bode plots, and residual plots. More complex plots containing multiple data sets, Kramers-Kronig test results, equivalent circuit fitting results, and/or simulation results can also be created. More information is available on the [DearEIS project page](https://vyrjana.github.io/DearEIS/) and in the [Github repository](https://github.com/vyrjana/DearEIS).
 
 [![DearEIS example 2](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS-drt-analysis.gif?raw=true)](https://github.com/vyrjana/DearEIS)
-
-### Image processing node editor
-[Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
-
-[![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
-### TRESMENT - Team Resource Management
-
-TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
-
-![TRESMENT showcase](https://github.com/DataExplorerUser/dpg_resources/blob/main/TRESMENT.gif)
 
 
 ### DearBagPlayer
