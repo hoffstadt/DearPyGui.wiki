@@ -52,8 +52,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 ### DearBagPlayer
 [DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer) is a flexible rosbag player based on Dear PyGui in Python. ROS stands for Robot Operating System. A bag is a file format in ROS for storing ROS message data. Bags, so named because of their .bag extension, have an important role in ROS. This tool allows the user to load various data file and visualize the distinct, but related data in four different graphs simultaneously. The app allows for dragging and dropping of files on the the four graph areas and dynamically zooming in on parts of graphs. The interactive and dynamic graphs are a feature of Dear PyGui. The source code is available in the [Github repository](https://github.com/Magic-wei/DearBagPlayer).
 
-![DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer/raw/main/images/timeline.gif)
-
+[!![DearBagPlayer](https://github.com/DataExplorerUser/dpg_resources/blob/650cbaa1d1130bde772eb96d8a736f487268eae0/rosbagplayer.gif)](https://github.com/Magic-wei/DearBagPlayer)
 
 ### Pomodoro Timer
 [Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
