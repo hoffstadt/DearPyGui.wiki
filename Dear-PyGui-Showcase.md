@@ -17,7 +17,7 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 ![TRESMENT showcase](https://github.com/DataExplorerUser/dpg_resources/blob/main/TRESMENT.gif)
 
 ### DearEIS: Electrochemical Impedance Spectroscopy
-[DearEIS](https://vyrjana.github.io/DearEIS/) is a Python package that includes both a program with a graphical user interface (GUI) and an application programming interface (API) for working with impedance spectra. The target audience is researchers who use electrochemical impedance spectroscopy (EIS) though the program may also be useful in educational settings. DearEIS has a project-based workflow and multiple projects can be open at the same time. Each project has a user-definable label and a section for keeping notes. Multiple projects can also be merged to form a single project.
+[DearEIS](https://vyrjana.github.io/DearEIS/) is a Python package that includes both a program with a graphical user interface (GUI) and an application programming interface (API) for working with impedance spectra. The target audience is researchers who use electrochemical impedance spectroscopy (EIS) though the program can also be used in educational settings. DearEIS has a project-based workflow and multiple projects can be open at the same time. Each project has a user-definable label and a section for keeping notes. Multiple projects can also be merged to form a single project. You can read more about DearEIS in this [article](https://joss.theoj.org/papers/10.21105/joss.04808). 
 
 [![DearEIS example 1](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS.gif?raw=true)](https://github.com/vyrjana/DearEIS)
 
