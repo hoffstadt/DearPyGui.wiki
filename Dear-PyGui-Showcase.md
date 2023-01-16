@@ -133,10 +133,6 @@ The fiber analysis tool is a scientific instrument used to determine local fiber
 
 [![CoolName](https://github.com/jeffreyspaan/coolname/raw/master/header.png)](https://github.com/jeffreyspaan/coolname)
 
-### xWallet: storing crypto currency locally
-
-[![xWallet](https://camo.githubusercontent.com/c8b401ae7c75e742e7f2efa48d41344b9be3ccb5801815273398467a34e21e7c/68747470733a2f2f692e696d6775722e636f6d2f65507631636f652e706e67)](https://github.com/revollucian/xWallet)
-
 ### Interactive Assembly Line Balancer
 
 The interactive assembly line balancer lets the user add multiple tasks and link them together to create and balance an assembly line by assigning tasks to various workstations to achieve the desired output rate with the smallest number of workstations according to the longest or shortest work element rule. This helps create well-balanced workloads for each workstation and minimizes bottlenecks. The app makes extensive use of the built-in node editor of Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/Interactive-Assembly-Line-Balancer).
