@@ -1,5 +1,11 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
+### FlowTutor: A graphical programming environment using flowcharts
+[FlowTutor](https://github.com/thomasroessl/FlowTutor) is an application to help teaching programming to engineering students. It illustrates the steps, loops and if-else clauses and function calls in a program visually as the program runs. FlowTutor shows the values of the variables, a log of the output and allows for setting of breakpoints.
+
+[![FlowTutor](https://github.com/DataExplorerUser/dpg_resources/blob/main/flowtutor_showcase.gif)](https://github.com/thomasroessl/FlowTutor)
+
+
 ### KrxImpExp: 3D asset import/export Blender add-on
 [KrxImpExp](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev) is an open-source 3D asset import and export Blender add-on for modding Gothic 1 and 2 games. It is a hard fork for modern 2.8+ Blender and has been written with use of Dear PyGui as the original wxWidgets framework UI project was unmaintainable. The team decided to use Dear PyGui due to it's language (Blender uses Python for add-ons), size, simplicity and extensibility to further improve the user experience. The Dear PyGui UI offers seamless integration with the Blender user interface. The source code is available in the [GitLab repository](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev).
 
