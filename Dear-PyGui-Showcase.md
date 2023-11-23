@@ -44,7 +44,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 
 ### Froyo: Utility for downloading works from Archive Of Our Own
-[Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
+[Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The application provides an example of how to combine threading and Dear PyGui. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
 
 [![Froyo](https://github.com/DataExplorerUser/dpg_resources/blob/main/froyo.gif)](https://github.com/fIux-dev/froyo)
 
@@ -78,7 +78,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 
 ### CAN Explorer: Bus visualization tool
-[`can-explorer`](https://github.com/Tbruno25/can-explorer) is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui.
+[`can-explorer`](https://github.com/Tbruno25/can-explorer) is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui. The application provides an example of how to combine threading and Dear PyGui.
 
 [![CAN Explorer](https://github.com/DataExplorerUser/dpg_resources/blob/main/can_explorer.gif)](https://github.com/Tbruno25/can-explorer)
 
