@@ -103,6 +103,12 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 [![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
 
+***
+
+## Tools and widgets made with Dear PyGui
+
+[![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
+
 
 ***
 
