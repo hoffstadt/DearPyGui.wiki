@@ -114,7 +114,12 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 ## Tools and widgets made with Dear PyGui
 
+### A ticket system
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
+
+### Drag and Drop from desktop or other applications (Windows only)
+
+[![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
 
 ***
