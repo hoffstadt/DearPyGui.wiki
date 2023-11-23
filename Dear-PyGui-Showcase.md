@@ -76,6 +76,13 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 ![Heron](https://user-images.githubusercontent.com/12892531/124310304-e7139e80-db63-11eb-8640-40b23746dfbb.png)
 
+
+### CAN Explorer: Bus visualization tool
+`can-explorer` is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui.
+
+[![CAN Explorer](https://github.com/DataExplorerUser/dpg_resources/blob/main/can_explorer.gif)](https://github.com/Tbruno25/can-explorer)
+
+
 ### YouTube captions to e-book
 The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
 
