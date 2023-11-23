@@ -114,7 +114,7 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 ## Tools and widgets made with Dear PyGui
 
-### A ticket system
+### A simple ticket system
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
 
 ### Drag and Drop from desktop or other applications (Windows only)
@@ -124,6 +124,13 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 ### Slippi labeler
 
 [![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
+
+### Markdown implementation in Dear PyGui, including text customization (color, size)
+
+[![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
+
+
+
 
 
 ***
