@@ -78,7 +78,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 
 ### CAN Explorer: Bus visualization tool
-`can-explorer` is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui.
+[`can-explorer`](https://github.com/Tbruno25/can-explorer) is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui.
 
 [![CAN Explorer](https://github.com/DataExplorerUser/dpg_resources/blob/main/can_explorer.gif)](https://github.com/Tbruno25/can-explorer)
 
