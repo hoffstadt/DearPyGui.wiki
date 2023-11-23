@@ -70,12 +70,6 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 [![POMODORO](https://github.com/DataExplorerUser/dpg_resources/blob/main/pomodoro_timer.gif)](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/)
 
-
-### WeDX
-[WeDX](https://github.com/motojinc25/WeDX) is an open-source utility built with Python and Dear PyGui. The app provides a platform for building intelligent video applications with the capability to capture, record, and analyze videos. After that, you can publish the video and insights from video to your local computer or the cloud. You can define a flow with no-code while checking in real-time so that you can combine the three types of nodes (source, processor, and sink) in the node editor, infer the video source with the AI model, and provide the result to the service or application. The source code is available in the project's [GitHub repository](https://github.com/motojinc25/WeDX).
-
-[![WeDX](https://github.com/DataExplorerUser/dpg_resources/blob/main/wedx_0.10.0.gif)](https://github.com/motojinc25/WeDX)
-
 ### YouTube captions to e-book
 The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_ebook) app takes any YouTube video URL and downloads the video cover and captions in any available language and turns it into an e-book. Such e-books can provide a valuable resource for learning and studying a language. The source code is available in the project's [GitHub repository](https://github.com/maticahacic/transcript_to_ebook).
 
