@@ -121,6 +121,10 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 [![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
+### Slippi labeler
+
+[![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
+
 
 ***
 
