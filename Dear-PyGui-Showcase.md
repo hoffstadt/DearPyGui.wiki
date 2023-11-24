@@ -150,8 +150,7 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_
 
 ### Image to PDF converter
 
-[![desc](image)](URL)
-https://github.com/IvanNazaruk/DPG-Converter
+[![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
 
 ### contExt: Image processor
 
