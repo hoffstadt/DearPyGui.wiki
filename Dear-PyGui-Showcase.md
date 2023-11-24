@@ -129,9 +129,39 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
+### Vaultea encryption app
+
+[![Vaultea encryption app](https://github.com/DataExplorerUser/dpg_resources/blob/main/vaultea.png)](https://github.com/70sh1/Vaultea)
+
+### Loading and unloading textures
+
+[![Loading and unloading textures
+](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
+
+### Calculator
+
+[![Calculator](https://github.com/DataExplorerUser/dpg_resources/blob/main/calculator.png)](
+https://github.com/Lorg0n/im-calculator)
+
+### Dimension Me
+
+[![Dimension Me](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
+
+### Image to PDF converter
+
+[![desc](image)](URL)
+https://github.com/IvanNazaruk/DPG-Converter
+
+### contExt: Image processor
+
+[![contExt: Image processor](https://github.com/DataExplorerUser/dpg_resources/blob/main/context.png)](https://github.com/RafaelCasamaximo/contExt)
 
 
+### Progress bar (using threading)
 
+[![Progress bar (using threading)](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/progress_bar.gif)](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
 
 ***
 
