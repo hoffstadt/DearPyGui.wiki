@@ -54,11 +54,11 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.pn
 
 ### Dear PyGui Extend
 
-#### Add movable groups inside and between windows.
+#### Add movable groups
 
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
-#### File browser
+#### File browser with additional functionality compared to the built-in file browser 
 
 [![Dear PyGui Extend: file browser](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
