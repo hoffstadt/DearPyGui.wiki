@@ -21,6 +21,10 @@ The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling curre
 
 [![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
 
+### contExt: Image processor
+[contExt](https://github.com/RafaelCasamaximo/contExt) performs treatment and contour extraction from an image, and the generation of sparse or adaptive meshes intended for the application of numerical methods, especially finite differences.
+
+[![contExt: Image processor](https://github.com/DataExplorerUser/dpg_resources/blob/main/context.png)](https://github.com/RafaelCasamaximo/contExt)
 ### TRESMENT - Team Resource Management
 
 TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
@@ -76,7 +80,6 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 ![Heron](https://user-images.githubusercontent.com/12892531/124310304-e7139e80-db63-11eb-8640-40b23746dfbb.png)
 
-
 ### CAN Explorer: Bus visualization tool
 [`can-explorer`](https://github.com/Tbruno25/can-explorer) is a CAN bus visualization tool designed to aid in reverse engineering. By continuously plotting all payloads for each CAN id, spotting trends that correspond to a specific action can become significantly easier to identify. `can-explorer` demonstrates the ability of creating and updating multiple real-time graphs with Dear PyGui. The application provides an example of how to combine threading and Dear PyGui.
 
@@ -109,9 +112,3 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 [Snake](https://github.com/RahulShagri/OG-Snake-Game) is a simple game with customisable settings for changing the speed and colours and fixing the snake length. Entirely made with Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Snake-Game).
 
 [![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
-
-### contExt: Image processor
-[contExt](https://github.com/RafaelCasamaximo/contExt) performs treatment and contour extraction from an image, and the generation of sparse or adaptive meshes intended for the application of numerical methods, especially finite differences.
-
-[![contExt: Image processor](https://github.com/DataExplorerUser/dpg_resources/blob/main/context.png)](https://github.com/RafaelCasamaximo/contExt)
-
