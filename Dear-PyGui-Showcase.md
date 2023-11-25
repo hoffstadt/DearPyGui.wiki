@@ -109,7 +109,9 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 [Snake](https://github.com/RahulShagri/OG-Snake-Game) is a simple game with customisable settings for changing the speed and colours and fixing the snake length. Entirely made with Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Snake-Game).
 
 [![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
+
 ### contExt: Image processor
+[contExt] application performs treatment and contour extraction from an image, and the generation of sparse or adaptive meshes intended for the application of numerical methods, especially finite differences.
 
 [![contExt: Image processor](https://github.com/DataExplorerUser/dpg_resources/blob/main/context.png)](https://github.com/RafaelCasamaximo/contExt)
 
