@@ -1,4 +1,4 @@
-The following apps have been developed using older versions of Dear PyGui. Dear PyGui version 1.0 included a few breaking changes, so that these apps are not compatible with version 1.x. Since they do demonstrate the versatility of Dear PyGui, the applications are included here.
+The following apps have been developed using older versions of Dear PyGui. The release of Dear PyGui version 1.0 included a few breaking changes, so that these apps are not compatible with version 1.x. Since they do demonstrate the versatility of Dear PyGui, the applications are included here.
 
 ## APPS MADE WITH DEAR PYGUI 0.6
 The following apps were made with an older version of Dear PyGui (version 0.6) and are not compatible with the latest version of Dear PyGui. Still, they provide good examples of the type of apps that can be made with Dear PyGui.
