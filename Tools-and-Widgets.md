@@ -1,4 +1,41 @@
-# Tools and widgets made with Dear PyGui
+The following small apps and widgets have been made with Dear PyGui. As these examples can be instructional for other developers, they are shared here.
 
-The following apps have been made with Dear PyGui. The code can be instructional for other developers.
+## Tools and widgets made with Dear PyGui
 
+### A simple ticket system
+[![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
+
+### Drag and Drop from desktop or other applications (Windows only)
+
+[![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
+
+### Slippi labeler
+
+[![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
+
+### Markdown implementation in Dear PyGui, including text customization (color, size)
+
+[![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
+
+### Vaultea encryption app
+
+[![Vaultea encryption app](https://github.com/DataExplorerUser/dpg_resources/blob/main/vaultea.png)](https://github.com/70sh1/Vaultea)
+
+### Loading and unloading textures
+
+[![Loading and unloading textures
+](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
+
+### Calculator
+
+[![Calculator](https://github.com/DataExplorerUser/dpg_resources/blob/main/calculator.png)](
+https://github.com/Lorg0n/im-calculator)
+
+### Dimension Me
+
+[![Dimension Me](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
+
+### Image to PDF converter
+
+[![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
