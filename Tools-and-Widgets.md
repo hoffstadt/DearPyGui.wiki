@@ -77,5 +77,9 @@ A simple, responsive, text-based layouting system that abstracts table creation 
 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
+### Looking for more ideas?
+In case you'd like to see more examples, you can check out the [Showcase gallery](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase), that highlights a variety of interesting apps made with Dear PyGui.
+
+You can also have a look at the [Showcase apps for older Dear PyGui versions](https://github.com/hoffstadt/DearPyGui/wiki/Showcase-apps-older-Dear-PyGui-versions). These apps were made with older versions of Dear PyGui. The release of Dear PyGui version 1.0 included a few breaking changes, so that these apps are not compatible with the latest version.
 
 
