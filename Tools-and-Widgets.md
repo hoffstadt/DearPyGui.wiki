@@ -59,6 +59,16 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.pn
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
 #### File browser with additional functionality compared to the built-in file browser 
+A custom filebrowser with extended functionality.
+
+Features:
+
+    Supports file sequence entries: image.001.jpg, image.002.jpg, image.003.jpg --> 'image.###.jpg (001-003)'
+    Multi-selection (pick single or multiple files/sequences)
+    Breadcrumb path with navigation icons & folder quick access
+    Filetype filters
+    Sorting (smart sorting for collapsed sequences)
+    Draggable items (ability to expand file sequences on a drop callback)
 
 [![Dear PyGui Extend: file browser](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
