@@ -77,6 +77,20 @@ A simple, responsive, text-based layouting system that abstracts table creation 
 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
+### MQTT Chat
+MQTT chat, made with Dear PyGui, that suppots the following glyphs.
+
+* Latin extended
+* Cyrillic
+* Japanese
+* Chinese (traditional and simplified)
+* Vietnamese
+* Thai
+* Korean
+
+[![MQTT Chat](https://github.com/DataExplorerUser/dpg_resources/blob/main/mqtt_chat.png)](https://github.com/anticitizn/mqtt-chat)
+
+
 ### Looking for more ideas?
 In case you'd like to see more examples, you can check out the [Showcase gallery](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase), that highlights a variety of interesting apps made with Dear PyGui.
 
