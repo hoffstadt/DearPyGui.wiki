@@ -55,6 +55,7 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.pn
 ### Dear PyGui Extend
 
 #### Add movable groups
+Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
