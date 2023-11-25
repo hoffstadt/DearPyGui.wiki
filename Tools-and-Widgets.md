@@ -39,3 +39,9 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_
 ### Image to PDF converter
 
 [![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
+
+### Progress bar (using threading)
+
+[![Progress bar (using threading)](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/progress_bar.gif)](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
+
