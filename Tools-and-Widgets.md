@@ -45,3 +45,11 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_
 [![Progress bar (using threading)](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/progress_bar.gif)](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
 
+### Edit theme plugin
+This plugin for Dear PyGui allows you to change theme settings, e.g. the font color or spacing of elements, and save them to a theme file that can be used in other Dear PyGui applications.
+
+
+[![Dear PyGui theme editor](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
+ 
+
