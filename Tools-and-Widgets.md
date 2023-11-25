@@ -58,9 +58,9 @@ Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
 ### Dear PyGui Extend: File browser
-A custom filebrowser with extended functionality compared to the built-in file browser 
+A custom filebrowser with extended functionality compared to the built-in file browser.
 
-Features:
+*Features*
 
 * Supports file sequence entries: image.001.jpg, image.002.jpg, image.003.jpg --> 'image.###.jpg (001-003)'
 * Multi-selection (pick single or multiple files/sequences)
