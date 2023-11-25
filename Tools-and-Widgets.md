@@ -51,5 +51,20 @@ This plugin for Dear PyGui allows you to change theme settings, e.g. the font co
 
 [![Dear PyGui theme editor](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
- 
+
+### Dear PyGui Extend
+
+#### Add movable groups inside and between windows.
+
+[![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
+
+#### File browser
+
+[![Dear PyGui Extend: file browser](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
+
+#### Layout
+[![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
+
+
 
