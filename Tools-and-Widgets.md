@@ -64,6 +64,7 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.pn
 https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
 
 #### Layout
+A simple, responsive, text-based layouting system that abstracts table creation process away from the user.
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
 
