@@ -112,3 +112,8 @@ The [YouTube captions to e-book](https://github.com/maticahacic/transcript_to_eb
 [Snake](https://github.com/RahulShagri/OG-Snake-Game) is a simple game with customisable settings for changing the speed and colours and fixing the snake length. Entirely made with Dear PyGui. The source code is available in the [Github repository](https://github.com/RahulShagri/OG-Snake-Game).
 
 [![SNAKE](https://github.com/RahulShagri/OG-Snake-Game/raw/main/resources/demo.gif)](https://github.com/RahulShagri/OG-Snake-Game)
+
+### Looking for more ideas?
+In case you'd like to see more examples, you can check out the [Tools and Widgets](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) page, that shows various widgets or extended functionality made by various developers.
+
+You can also have a look at the [Showcase apps for older Dear PyGui versions](https://github.com/hoffstadt/DearPyGui/wiki/Showcase-apps-older-Dear-PyGui-versions). These apps were made with older versions of Dear PyGui. The release of Dear PyGui version 1.0 included a few breaking changes, so that these apps are not compatible with the latest version.
