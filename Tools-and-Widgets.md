@@ -1,4 +1,4 @@
-The following small apps and widgets have been made with Dear PyGui. As these examples can be instructional for other developers, they are shared here.
+The following small apps and widgets have been made with Dear PyGui. As these examples can be instructional for other developers, they are shared here. Click the images to visit the GitHub repositories.
 
 ## Tools and widgets made with Dear PyGui
 
@@ -78,7 +78,7 @@ A simple, responsive, text-based layouting system that abstracts table creation 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
 ### MQTT Chat
-MQTT chat, made with Dear PyGui, that supports the following glyphs (characters).
+[MQTT chat](https://github.com/anticitizn/mqtt-chat), made with Dear PyGui, that supports the following glyphs (characters).
 
 * Latin extended
 * Cyrillic
