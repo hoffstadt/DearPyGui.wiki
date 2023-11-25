@@ -12,7 +12,7 @@
 ## Resources
 - [Frequently Asked Questions](https://github.com/hoffstadt/DearPyGui/discussions/categories/frequently-asked-questions-faq)
 - [Showcase](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase)
-- [Showcase older DPG versions](https://github.com/hoffstadt/DearPyGui/wiki/Showcase-apps-older-Dear-PyGui-versions)
+- [Showcase older versions](https://github.com/hoffstadt/DearPyGui/wiki/Showcase-apps-older-Dear-PyGui-versions)
 - [Tools and Widgets](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets)
 - [Development Roadmap](https://github.com/hoffstadt/DearPyGui/projects/4)
 - [API Documentation](https://dearpygui.readthedocs.io/en/latest/reference/dearpygui.html)
