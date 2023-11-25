@@ -68,4 +68,7 @@ Researchers at the School of Biomedical Engineering & Imaging Sciences, UCL and 
 
 [![XonoNav](https://github.com/DataExplorerUser/dpg_resources/blob/main/xononav.png)](https://www.kcl.ac.uk/news/ultrasonic-tracking-novel-technology-identifies-tip-of-surgical-needle-during-surgeries)
 
+### Looking for more ideas?
+In case you'd like to see more examples, you can check out the [Showcase gallery](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase), that highlights a variety of interesting apps compatible with the current (1.x) version of Dear PyGui.
 
+If you are interested in useful apps and ideas that you can implement, you can check out the [Tools and Widgets](https://github.com/hoffstadt/DearPyGui/wiki/Tools-and-Widgets) page, that shows various widgets or extended functionality made by various developers.
