@@ -77,6 +77,27 @@ A simple, responsive, text-based layouting system that abstracts table creation 
 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
+### Extended Date Picker
+A [date picker](https://github.com/my1e5/dpg-examples/blob/45543aff58e8c864dbb239ce693b37779495b2df/misc/date_picker.py) with extended functionality compared to the date picker that is built into Dear PyGui.
+
+**Benefits**
+
++ Works with datetime, not dictionaries.
++ You can set both minimum and maximum value limits.
++ Supports translations
++ Can be customized for your needs (for example, you can add tooltips on items).
+
+**Drawbacks**
+
+ - Wrong width and no calendar visible in the first frame
+ - No support for dpg.get_value/dpg.set_value, you have to work directly with the class object (DatePicker().set_value/DatePicker().get_value)
+ - Python >= 3.11 (to support python < 3.11, remove Self/typing.Self)
+
+[![Extended Date Picker](https://github.com/DataExplorerUser/dpg_resources/blob/main/date_picker.gif)](https://github.com/my1e5/dpg-examples/blob/45543aff58e8c864dbb239ce693b37779495b2df/misc/date_picker.py)
+
+
+
+
 ### MQTT Chat
 [MQTT chat](https://github.com/anticitizn/mqtt-chat), made with Dear PyGui, that supports the following glyphs (characters).
 
