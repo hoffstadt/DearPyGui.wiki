@@ -9,6 +9,18 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 
 [![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
+### Autoscroll
+Automatically scrolling logger window for Dear PyGui that meets the following requirements. 
+
+- Regularly update
+- Scrollable
+- Ability to automatically scroll to newest entry
+- Ability to show and hide the log with a toggle button
+- Text should be selectable
+- Automatic scrolling can be turned on and off
+
+[![Automatically scrolling window](https://github.com/DataExplorerUser/dpg_resources/blob/main/autoscroll.gif)](https://github.com/DataExplorerUser/autoscroll)
+
 ### Slippi labeler
 
 [![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
