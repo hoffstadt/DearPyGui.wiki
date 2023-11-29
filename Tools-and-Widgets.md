@@ -10,7 +10,7 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 [![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
 ### Autoscroll
-Automatically scrolling logger window for Dear PyGui that meets the following requirements. 
+[Automatically scrolling logger window for Dear PyGui](https://github.com/DataExplorerUser/autoscroll) that meets the following requirements. 
 
 - Regularly update
 - Scrollable
