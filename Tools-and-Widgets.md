@@ -24,6 +24,7 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 [![Automatically scrolling window](https://github.com/DataExplorerUser/dpg_resources/blob/main/autoscroll.gif)](https://github.com/DataExplorerUser/autoscroll)
 
 ### Slippi labeler
+[Slippi labeler](https://github.com/coyote963/slippi-cms) automatically fetches a list of players from a Start.gg url. During a tournament, use the Slippi Labeler to group games into sets. Label the players on each port. Then at the end, export the labels for record keeping. 
 
 [![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
 
