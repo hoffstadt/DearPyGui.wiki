@@ -3,7 +3,7 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 ## Tools and widgets made with Dear PyGui
 
 ### DPG swiss controls
-[DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with dependencies on Numpy and Pandas as well. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
+[DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
 
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
 
