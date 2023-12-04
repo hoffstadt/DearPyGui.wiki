@@ -28,7 +28,8 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 
 [![Slippi labeler](https://github.com/DataExplorerUser/dpg_resources/blob/main/slippi_labeler.png)](https://github.com/coyote963/slippi-cms)
 
-### Markdown implementation in Dear PyGui, including text customization (color, size)
+### DearPyGui-Markdown
+[DearPyGui-Markdown](https://github.com/IvanNazaruk/DearPyGui-Markdown) is a markdown implementation that supports nearly all basic markdown functionality in Dear PyGui, as well as provides additional support in the form of text customization (color, size) as a custom HTML tag.
 
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
