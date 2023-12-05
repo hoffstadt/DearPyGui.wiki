@@ -57,6 +57,7 @@ https://github.com/Lorg0n/im-calculator)
 https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
 
 ### Image to PDF converter
+[Image to PDF converter](https://github.com/IvanNazaruk/DPG-Converter) with drag-and-drop functionality for adding image files and converting to a PDF document. It also shows an image while hovering over a file name or miniature preview image.
 
 [![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
 
