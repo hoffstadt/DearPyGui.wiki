@@ -74,7 +74,7 @@ Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
 ### Dear PyGui Extend: File browser
-A custom filebrowser with extended functionality compared to the built-in file browser.
+Dear PyGUi Extend offers a [custom file browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser) with extended functionality compared to the built-in file browser.
 
 *Features*
 
