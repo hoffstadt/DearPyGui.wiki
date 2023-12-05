@@ -40,9 +40,9 @@ Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndD
 [![Vaultea encryption app](https://github.com/DataExplorerUser/dpg_resources/blob/main/vaultea.png)](https://github.com/70sh1/Vaultea)
 
 ### Loading and unloading textures
+Loading textures takes up a considerable amount of GPU memory. This [textures example app](https://github.com/IvanNazaruk/DearPyGui-ImageController) optimizes RAM consumption by loading images into memory when necessary and unloading images when the image is no longer visible. 
 
-[![Loading and unloading textures
-](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
+[![Loading and unloading textures](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
 
 ### Calculator
 
