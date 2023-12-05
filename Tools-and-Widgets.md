@@ -35,6 +35,7 @@ Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndD
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
 ### Vaultea encryption app
+[Vaultea](https://github.com/70sh1/Vaultea) is simple and easy to use file encryption app. It supports batch file processing and folder encryption while ensuring data authenticity.
 
 [![Vaultea encryption app](https://github.com/DataExplorerUser/dpg_resources/blob/main/vaultea.png)](https://github.com/70sh1/Vaultea)
 
