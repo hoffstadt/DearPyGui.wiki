@@ -8,6 +8,7 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
 
 ### Drag and Drop from desktop or other applications (Windows only)
+Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop) for Dear PyGui for dragging files from File Explorer or even the Desktop. It's Windows only as it uses pywin32 for Windows API calls.
 
 [![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
