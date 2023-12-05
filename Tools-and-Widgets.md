@@ -59,7 +59,8 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_
 [![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
 
 ### Progress bar (using threading)
-
+An example implementation of a [progress bar](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py) for Dear PyGui. The user can can pause, continue or reset the progress bar. It uses threading to asynchronously run the progress bar, so that it doesn't interfere with the rest of the application or GUI.
+ 
 [![Progress bar (using threading)](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/progress_bar.gif)](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
 
