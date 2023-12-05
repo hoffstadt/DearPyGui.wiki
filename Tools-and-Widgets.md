@@ -45,6 +45,7 @@ Loading textures takes up a considerable amount of GPU memory. This [textures ex
 [![Loading and unloading textures](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
 
 ### Calculator
+A simple [calculator](https://github.com/Lorg0n/im-calculator) demonstrating how to create buttons and use callbacks.
 
 [![Calculator](https://github.com/DataExplorerUser/dpg_resources/blob/main/calculator.png)](
 https://github.com/Lorg0n/im-calculator)
