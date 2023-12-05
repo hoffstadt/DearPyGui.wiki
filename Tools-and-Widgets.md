@@ -51,6 +51,7 @@ A simple [calculator](https://github.com/Lorg0n/im-calculator) demonstrating how
 https://github.com/Lorg0n/im-calculator)
 
 ### Dimension Me
+[DimensionMe](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI) is an application for sending multiple images to a neural network site and retrieving and showing the resulting, processed images. The application combines networking with loading images from the web API as textures, GUI and threading.
 
 [![Dimension Me](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
