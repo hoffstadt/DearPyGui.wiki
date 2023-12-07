@@ -136,7 +136,8 @@ A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker
 
 [![PyFaceRenderer](https://github.com/DataExplorerUser/dpg_resources/blob/main/pyfacerenderer.png)](https://github.com/FacelitateEngineering/PyFaceRenderer)
 
-
+### RSTP video stream viewer
+[RSTP video stream viewer](https://github.com/SheepTank/RTSPViewer), e.g. for viewer for security cameras, is a small utility that shows four video streams concurrently. It provides an example of how to use threading combined with video playback.
 
 ### Looking for more ideas?
 In case you'd like to see more examples, you can check out the [Showcase gallery](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase), that highlights a variety of interesting apps made with Dear PyGui.
