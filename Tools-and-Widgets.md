@@ -41,15 +41,15 @@ Dear PyGUi Extend offers a [custom file browser](https://github.com/fabriciocham
 [![Dear PyGui Extend: file browser](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
 
+### DearPyGui-Markdown
+[DearPyGui-Markdown](https://github.com/IvanNazaruk/DearPyGui-Markdown) is a markdown implementation that supports nearly all basic markdown functionality in Dear PyGui, as well as provides additional support in the form of text customization (color, size) as a custom HTML tag.
+
+[![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
+
 ### DPG swiss controls
 [DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
 
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
-
-### Drag and Drop from desktop or other applications (Windows only)
-Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop) for Dear PyGui for dragging files from File Explorer or even the Desktop. It's Windows only as it uses pywin32 for Windows API calls.
-
-[![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
 ### Autoscroll
 [Automatically scrolling logger window for Dear PyGui](https://github.com/DataExplorerUser/autoscroll) that meets the following requirements. 
@@ -62,11 +62,6 @@ Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndD
 - Automatic scrolling can be turned on and off
 
 [![Automatically scrolling window](https://github.com/DataExplorerUser/dpg_resources/blob/main/autoscroll.gif)](https://github.com/DataExplorerUser/autoscroll)
-
-### DearPyGui-Markdown
-[DearPyGui-Markdown](https://github.com/IvanNazaruk/DearPyGui-Markdown) is a markdown implementation that supports nearly all basic markdown functionality in Dear PyGui, as well as provides additional support in the form of text customization (color, size) as a custom HTML tag.
-
-[![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
 ### Extended Date Picker
 A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py) with extended functionality compared to the date picker that is built into Dear PyGui.
@@ -96,17 +91,6 @@ Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
-### Dimension Me
-[DimensionMe](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI) is an application for sending multiple images to a neural network site and retrieving and showing the resulting, processed images. The application combines networking with loading images from the web API as textures, GUI and threading.
-
-[![Dimension Me](
-https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
-
-### Image to PDF converter
-[Image to PDF converter](https://github.com/IvanNazaruk/DPG-Converter) with drag-and-drop functionality for adding image files and converting to a PDF document. It also shows an image while hovering over a file name or miniature preview image. In addition, the application supports a theming system where the user can select one of the predefined themes.
-
-[![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
-
 ### Loading and unloading textures
 Loading textures takes up a considerable amount of GPU memory. This [textures example app](https://github.com/IvanNazaruk/DearPyGui-ImageController) optimizes RAM consumption by loading images into memory when necessary and unloading images when the image is no longer visible. 
 
@@ -117,6 +101,18 @@ An example implementation of a [progress bar](https://github.com/my1e5/dpg-examp
  
 [![Progress bar (using threading)](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/progress_bar.gif)](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py)
+
+
+### Dimension Me
+[DimensionMe](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI) is an application for sending multiple images to a neural network site and retrieving and showing the resulting, processed images. The application combines networking with loading images from the web API as textures, GUI and threading.
+
+[![Dimension Me](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_me.PNG)](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI)
+
+### Image to PDF converter
+[Image to PDF converter](https://github.com/IvanNazaruk/DPG-Converter) with drag-and-drop functionality for adding image files and converting to a PDF document. It also shows an image while hovering over a file name or miniature preview image. In addition, the application supports a theming system where the user can select one of the predefined themes.
+
+[![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
 
 ### MQTT Chat
 [MQTT chat](https://github.com/anticitizn/mqtt-chat), made with Dear PyGui, that supports the following glyphs (characters).
@@ -154,6 +150,11 @@ https://github.com/Lorg0n/im-calculator)
 
 ### RSTP video stream viewer
 [RSTP video stream viewer](https://github.com/SheepTank/RTSPViewer), e.g. for viewer for security cameras, is a small utility that shows four video streams concurrently. It provides an example of how to use threading combined with video playback.
+
+### Drag and Drop from desktop or other applications (Windows only)
+Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop) for Dear PyGui for dragging files from File Explorer or even the Desktop. It's Windows only as it uses pywin32 for Windows API calls.
+
+[![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
 
 ### Looking for more ideas?
