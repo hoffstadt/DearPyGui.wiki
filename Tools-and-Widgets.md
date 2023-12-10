@@ -27,7 +27,7 @@ _Features_
 https://github.com/totallynotdrait/file_dialog)
 
 #### Dear PyGui Extend: File browser
-Dear PyGUi Extend offers a [custom file browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser) with extended functionality compared to the built-in file browser. It is released under an MIT license.
+Dear PyGui Extend offers a [custom file browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser) with extended functionality compared to the built-in file browser. It is released under an MIT license.
 
 *Features*
 
