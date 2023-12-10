@@ -2,6 +2,44 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 
 ## Tools and widgets made with Dear PyGui
 
+### File explorers
+In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality that are featured below.
+
+1. File_dialog
+2. Dear PyGui Extend: File browser
+
+Dear PyGui's file explorer is the same as imgui's file explorer and cannot be customized in any way. The two file explorers listed here are written in Python combined with Dear PyGui and can be customized in Python if required.
+
+#### File_dialog
+[File_dialog](https://github.com/totallynotdrait/file_dialog) is a beautiful file dialog add-on for DearPyGui applications, released under an MIT license.
+
+_****Features****_
+
+* Nice and beautiful interface
+* Modern icons
+* Shortcut menu
+* Drives menu
+* Customization of the the file dialog window
+* Can be used at all time by using show_file_dialog()
+
+[![file_dialog](https://github.com/DataExplorerUser/dpg_resources/blob/main/file_dialog.gif)](
+https://github.com/totallynotdrait/file_dialog)
+
+#### Dear PyGui Extend: File browser
+Dear PyGUi Extend offers a [custom file browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser) with extended functionality compared to the built-in file browser. It is released under an MIT license.
+
+*Features*
+
+* Supports file sequence entries: image.001.jpg, image.002.jpg, image.003.jpg --> 'image.###.jpg (001-003)'
+* Multi-selection (pick single or multiple files/sequences)
+* Breadcrumb path with navigation icons & folder quick access
+* Filetype filters
+* Sorting (smart sorting for collapsed sequences)
+* Draggable items (ability to expand file sequences on a drop callback)
+
+[![Dear PyGui Extend: file browser](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
+
 ### DPG swiss controls
 [DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
 
@@ -78,21 +116,6 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.pn
 Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
-
-### Dear PyGui Extend: File browser
-Dear PyGUi Extend offers a [custom file browser](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser) with extended functionality compared to the built-in file browser.
-
-*Features*
-
-* Supports file sequence entries: image.001.jpg, image.002.jpg, image.003.jpg --> 'image.###.jpg (001-003)'
-* Multi-selection (pick single or multiple files/sequences)
-* Breadcrumb path with navigation icons & folder quick access
-* Filetype filters
-* Sorting (smart sorting for collapsed sequences)
-* Draggable items (ability to expand file sequences on a drop callback)
-
-[![Dear PyGui Extend: file browser](
-https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_browser.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#file-browser)
 
 ### Dear PyGui Extend: Layout
 A simple, responsive, text-based layouting system that abstracts table creation process away from the user.
