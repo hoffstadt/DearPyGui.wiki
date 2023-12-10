@@ -8,18 +8,8 @@ The [EditThemePlugin](https://github.com/awcook97/DearPyGui_EditThemePlugin) for
 [![Dear PyGui theme editor](
 https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
 
-### Dear PyGui Extend: Add movable groups
-Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
-
-[![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
-
 ### File explorers
-In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality that are featured below.
-
-1. File_dialog
-2. Dear PyGui Extend: File browser
-
-Dear PyGui's file explorer is the same as imgui's file explorer and cannot be customized in any way. The two file explorers listed here are written in Python combined with Dear PyGui and can be customized in Python if required.
+In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality, e.g. `file_dialog` and `Dear PyGui Extend: File browser`. Dear PyGui's file explorer is the same as imgui's file explorer and cannot be customized in any way. The two file explorers listed here are written in Python and Dear PyGui and can be customized in Python if required.
 
 #### File_dialog
 [File_dialog](https://github.com/totallynotdrait/file_dialog) is a beautiful file dialog add-on for DearPyGui applications, released under an MIT license.
@@ -100,6 +90,11 @@ A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker
 A simple, responsive, text-based layouting system that abstracts table creation process away from the user.
 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
+
+### Dear PyGui Extend: Add movable groups
+Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
+
+[![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
 ### Dimension Me
 [DimensionMe](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI) is an application for sending multiple images to a neural network site and retrieving and showing the resulting, processed images. The application combines networking with loading images from the web API as textures, GUI and threading.
