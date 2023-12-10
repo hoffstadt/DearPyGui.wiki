@@ -13,7 +13,7 @@ Dear PyGui's file explorer is the same as imgui's file explorer and cannot be cu
 #### File_dialog
 [File_dialog](https://github.com/totallynotdrait/file_dialog) is a beautiful file dialog add-on for DearPyGui applications, released under an MIT license.
 
-_****Features****_
+_Features_
 
 * Nice and beautiful interface
 * Modern icons
