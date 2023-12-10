@@ -2,6 +2,17 @@ The following small apps and widgets have been made with Dear PyGui. As these ex
 
 ## Tools and widgets made with Dear PyGui
 
+### Edit theme plugin
+The [EditThemePlugin](https://github.com/awcook97/DearPyGui_EditThemePlugin) for Dear PyGui allows you to change theme settings, e.g. the font color or spacing of elements, and save them to a theme file that can be used in other Dear PyGui applications.
+
+[![Dear PyGui theme editor](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
+
+### Dear PyGui Extend: Add movable groups
+Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
+
+[![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
+
 ### File explorers
 In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality that are featured below.
 
@@ -67,18 +78,6 @@ Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndD
 
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
-
-### Edit theme plugin
-The [EditThemePlugin](https://github.com/awcook97/DearPyGui_EditThemePlugin) for Dear PyGui allows you to change theme settings, e.g. the font color or spacing of elements, and save them to a theme file that can be used in other Dear PyGui applications.
-
-[![Dear PyGui theme editor](
-https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
-
-### Dear PyGui Extend: Add movable groups
-Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
-
-[![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
-
 ### Extended Date Picker
 A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py) with extended functionality compared to the date picker that is built into Dear PyGui.
 
@@ -102,11 +101,6 @@ A simple, responsive, text-based layouting system that abstracts table creation 
 
 [![Dear PyGui Extend: layout](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_layout.png)](https://github.com/fabriciochamon/DearPyGui_Extend#layout)
 
-### Loading and unloading textures
-Loading textures takes up a considerable amount of GPU memory. This [textures example app](https://github.com/IvanNazaruk/DearPyGui-ImageController) optimizes RAM consumption by loading images into memory when necessary and unloading images when the image is no longer visible. 
-
-[![Loading and unloading textures](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
-
 ### Dimension Me
 [DimensionMe](https://github.com/IvanNazaruk/DifferentDimensionMe-GUI) is an application for sending multiple images to a neural network site and retrieving and showing the resulting, processed images. The application combines networking with loading images from the web API as textures, GUI and threading.
 
@@ -117,6 +111,11 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/different_dimension_
 [Image to PDF converter](https://github.com/IvanNazaruk/DPG-Converter) with drag-and-drop functionality for adding image files and converting to a PDF document. It also shows an image while hovering over a file name or miniature preview image. In addition, the application supports a theming system where the user can select one of the predefined themes.
 
 [![Image to PDF converter](https://github.com/DataExplorerUser/dpg_resources/blob/main/convert_image_to_pdf.PNG)](https://github.com/IvanNazaruk/DPG-Converter)
+
+### Loading and unloading textures
+Loading textures takes up a considerable amount of GPU memory. This [textures example app](https://github.com/IvanNazaruk/DearPyGui-ImageController) optimizes RAM consumption by loading images into memory when necessary and unloading images when the image is no longer visible. 
+
+[![Loading and unloading textures](https://github.com/DataExplorerUser/dpg_resources/blob/main/loading_unloading_textures.PNG)](https://github.com/IvanNazaruk/DearPyGui-ImageController)
 
 ### Progress bar (using threading)
 An example implementation of a [progress bar](https://github.com/my1e5/dpg-examples/blob/main/threading/progress_bar.py) for Dear PyGui. The user can can pause, resume or reset the progress bar. It uses threading to asynchronously run the progress bar, so that it doesn't interfere with the rest of the application or GUI.
