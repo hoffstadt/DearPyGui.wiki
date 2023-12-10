@@ -51,7 +51,7 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_brow
 
 [![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
 
-### Autoscroll
+### Automatically scrolling logger
 [Automatically scrolling logger window for Dear PyGui](https://github.com/DataExplorerUser/autoscroll) that meets the following requirements. 
 
 - Regularly update
