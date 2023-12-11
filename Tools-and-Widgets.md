@@ -46,23 +46,6 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_brow
 
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
-### DPG swiss controls
-[DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
-
-[![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
-
-### Automatically scrolling logger
-[Automatically scrolling logger window](https://github.com/DataExplorerUser/autoscroll) that meets the following requirements. 
-
-- Regularly update
-- Scrollable
-- Ability to automatically scroll to newest entry
-- Ability to show and hide the log with a toggle button
-- Text should be selectable
-- Automatic scrolling can be turned on and off
-
-[![Automatically scrolling window](https://github.com/DataExplorerUser/dpg_resources/blob/main/autoscroll.gif)](https://github.com/DataExplorerUser/autoscroll)
-
 ### Extended Date Picker
 A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py) with extended functionality compared to the date picker that is built into Dear PyGui.
 
@@ -80,6 +63,23 @@ A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker
  - Python >= 3.11 (to support python < 3.11, remove Self/typing.Self)
 
 [![Extended Date Picker](https://github.com/DataExplorerUser/dpg_resources/blob/main/date_picker.gif)](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py)
+
+### DPG swiss controls
+[DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
+
+[![DPG Swiss controls](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_swiss_controls.gif)](https://github.com/xrcyz/dpg-swisscontrols)
+
+### Automatically scrolling logger
+[Automatically scrolling logger window](https://github.com/DataExplorerUser/autoscroll) that meets the following requirements. 
+
+- Regularly update
+- Scrollable
+- Ability to automatically scroll to newest entry
+- Ability to show and hide the log with a toggle button
+- Text should be selectable
+- Automatic scrolling can be turned on and off
+
+[![Automatically scrolling window](https://github.com/DataExplorerUser/dpg_resources/blob/main/autoscroll.gif)](https://github.com/DataExplorerUser/autoscroll)
 
 ### Dear PyGui Extend: Layout
 A simple, responsive, text-based layouting system that abstracts table creation process away from the user.
