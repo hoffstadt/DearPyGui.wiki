@@ -47,7 +47,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 [![Asset Builder](https://github.com/DataExplorerUser/dpg_resources/blob/main/asset_builder.gif)](https://github.com/xMGZx/asset-builder)
 
 ### YaChiPy
-[YaChiPy](https://github.com/harshkaso/YaChiPy) is a Chip-8 Emulator with debug features. Step back in time and experience the charm of retro gaming. This emulator comes equipped with advanced debug features to enhance your gaming and programming experience. Pause the emulator at any moment to inspect the state of the virtual machine. Take control of time with the ability to speed up or slow down the CPU clock. Displayed in real-time are the memory contents, register values, and timer values. Understand the inner workings of the Chip-8 machine as you play and program. You can load your favorite ROMs and customize settings.
+[YaChiPy](https://github.com/harshkaso/YaChiPy) is a Chip-8 Emulator with debug features. Step back in time and experience the charm of retro gaming. This emulator comes equipped with advanced debug features to enhance your gaming and programming experience. Pause the emulator at any moment to inspect the state of the virtual machine. Take control of time with the ability to speed up or slow down the CPU clock. The memory contents, register values, and timer values are displayed in real-time. You can load your favorite ROMs and customize settings.
 
 [![YaChiPy](https://github.com/DataExplorerUser/dpg_resources/blob/main/yachipy.gif)](https://github.com/harshkaso/YaChiPy)
 
