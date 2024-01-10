@@ -64,6 +64,20 @@ A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker
 
 [![Extended Date Picker](https://github.com/DataExplorerUser/dpg_resources/blob/main/date_picker.gif)](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py)
 
+### DearPyGui-Grid
+[DearPyGui-Grid](https://github.com/Atlamillias/dearpygui-grid) is a layout management tool for [Dear PyGui](https://github.com/hoffstadt/DearPyGui). `Grid` does not create or use items for layout aids. Instead, it emulates a table-like structure and works by leveraging common configuration options supported by most items.
+
+_Features_
+* create simple to complex layouts without the messy web of group, table, theme, and spacer items
+* position widgets in individual cells or over a cell range
+* supports overlapping widgets
+* edge-level padding customization per-slot (row/column) or per widget
+* control spacing between rows and columns
+* static and dynamic sizing (policy emulation)
+* optional overlay outlining the grid and its' slots - useful for debugging or designing layouts
+
+[![DearPyGui Grid](https://github.com/DataExplorerUser/dpg_resources/blob/main/dearpygui-grid.png)](https://github.com/Atlamillias/dearpygui-grid)
+
 ### DPG swiss controls
 [DPG Swiss controls](https://github.com/xrcyz/dpg-swisscontrols/tree/main) is a small library made with Dear PyGui with a dependency on Numpy and Pandas. It contains a number of tools, including displaying DataFrames and managing items on a grid. An example of the latter is shown below. 
 
