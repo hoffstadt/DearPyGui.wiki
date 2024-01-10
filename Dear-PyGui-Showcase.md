@@ -49,7 +49,7 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 ### YaChiPy
 [YaChiPy](https://github.com/harshkaso/YaChiPy) is a Chip-8 Emulator with debug features. Step back in time and experience the charm of retro gaming. This app emulates the Chip-8 games exactly how they were, including the typical occasional blinking of the graphics. This emulator comes equipped with advanced debug features to enhance your gaming and programming experience. Pause the emulator at any moment to inspect the state of the virtual machine. Take control of time with the ability to speed up or slow down the CPU clock. The memory contents, register values, and timer values are displayed in real-time. You can load your favorite ROMs and customize settings.
 
-[![YaChiPy](https://github.com/DataExplorerUser/dpg_resources/blob/main/yachipy.gif)](https://github.com/harshkaso/YaChiPy)
+[![YaChiPy](https://github.com/DataExplorerUser/dpg_resources/blob/main/yachipy_new.gif)](https://github.com/harshkaso/YaChiPy)
 
 ### Froyo: Utility for downloading works from Archive Of Our Own
 [Froyo](https://github.com/fIux-dev/froyo) is a small graphical application for downloading works from Archive Of Our Own ([AO3](https://archiveofourown.org/)). It supports batch downloading of works to supported formats (AZW3, EPUB, HTML, MOBI, PDF). The app is small, fast and functional, a perfect fit for Dear PyGui. Not every app has to be complex. Sometimes a tool just needs to get the job done. The source code is available in the [Github repository](https://github.com/fIux-dev/froyo).
