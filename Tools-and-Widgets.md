@@ -46,6 +46,12 @@ https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_file_brow
 
 [![Markdown implementation in DPG](https://github.com/DataExplorerUser/dpg_resources/blob/main/markdown_dpg.PNG)](https://github.com/IvanNazaruk/DearPyGui-Markdown)
 
+### Wrapping & aligning text and colored words
+This tools extends Dear PyGui's text layout by allowing a different color and/or font type and size for each word while wrapping and aligning the text appropriately.
+
+[![Wrapping & aligning text and colored words](
+https://github.com/DataExplorerUser/dpg_resources/blob/main/wrap.gif)](https://github.com/DataExplorerUser/wrap)
+
 ### Extended Date Picker
 A [date picker](https://github.com/my1e5/dpg-examples/blob/main/misc/date_picker.py) with extended functionality compared to the date picker that is built into Dear PyGui.
 
