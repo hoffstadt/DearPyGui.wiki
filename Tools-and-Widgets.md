@@ -9,7 +9,7 @@ The [EditThemePlugin](https://github.com/awcook97/DearPyGui_EditThemePlugin) for
 https://github.com/DataExplorerUser/dpg_resources/blob/main/edit_theme_plugin.png)](https://github.com/awcook97/DearPyGui_EditThemePlugin)
 
 ### File explorers
-In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality, e.g. `file_dialog` and `Dear PyGui Extend: File browser`. Dear PyGui's file explorer is the same as imgui's file explorer and cannot be customized in any way. The two file explorers listed here are written in Python and Dear PyGui and can be customized in Python if required. Alternatives not created with Dear PyGui are [xdialog](https://github.com/mathgeniuszach/xdialog) or [windows_filedialogs](https://github.com/MrThearMan/filedialogs/) (Windows only).
+In addition to the file explorer built into Dear PyGui, there are two file explorer libraries that offer extra functionality, e.g. `file_dialog` and `Dear PyGui Extend: File browser`. Dear PyGui's file explorer is the same as imgui's file explorer and cannot be customized in any way. The two file explorers listed here are written in Python and Dear PyGui and can be customized in Python if required. Alternative file browsers (not created with Dear PyGui) are [xdialog](https://github.com/mathgeniuszach/xdialog) or [windows_filedialogs](https://github.com/MrThearMan/filedialogs/) (Windows only).
 
 #### File_dialog
 [File_dialog](https://github.com/totallynotdrait/file_dialog) is a beautiful file dialog add-on for DearPyGui applications, released under an MIT license.
