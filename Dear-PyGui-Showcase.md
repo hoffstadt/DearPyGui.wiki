@@ -19,7 +19,7 @@ The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling curre
 ### Wordle clone
 Simple Python clone of the web-based game [Wordle](https://github.com/Glouwhy/Wordle.py), originally created by Josh Wardle.
 
-[![Wordle](https://github.com/DataExplorerUser/dpg_resources/blob/main/wordle.gif
+[![Wordle](https://github.com/DataExplorerUser/dpg_resources/blob/main/wordle_small.gif
 )](https://github.com/Glouwhy/Wordle.py)
 
 ### Image processing node editor
