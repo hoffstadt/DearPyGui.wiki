@@ -16,6 +16,12 @@ The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling curre
 
 [![P1125](https://github.com/DataExplorerUser/dpg_resources/blob/main/P1125.gif?raw=true)](https://www.sistemi.ca/home)
 
+### Wordle clone
+Simple Python clone of the web-based game [Wordle](https://www.nytimes.com/games/wordle/index.html) by Josh Wardle.
+
+[![Wordle](https://github.com/DataExplorerUser/dpg_resources/blob/main/wordle.gif
+)](https://github.com/Glouwhy/Wordle.py)
+
 ### Image processing node editor
 [Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
 
