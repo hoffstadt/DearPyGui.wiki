@@ -10,26 +10,25 @@ The following apps have been developed with Dear PyGui by various developers and
 
 [![VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif)](https://github.com/fabriciochamon/VML_Streamer)
 
-### KrxImpExp: 3D asset import/export Blender add-on
-[KrxImpExp](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev) is an open-source 3D asset import and export Blender add-on for modding Gothic 1 and 2 games. It is a hard fork for modern 2.8+ Blender and has been written with use of Dear PyGui as the original wxWidgets framework UI project was unmaintainable. The team decided to use Dear PyGui due to it's language (Blender uses Python for add-ons), size, simplicity and extensibility to further improve the user experience. The Dear PyGui UI offers seamless integration with the Blender user interface. The source code is available in the [GitLab repository](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev).
-
-[![KrxImpExp](https://github.com/DataExplorerUser/dpg_resources/blob/main/KrxImpExp.gif)](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev)
-
 ### P1125: Profiling current of battery powered devices
 The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling current of battery powered devices with deep sleep modes and high current active states, made by [Sistemi Corp](https://www.sistemi.ca/home). This is useful for developing and testing IoT devices. The P1125 is designed to be used by the designer at their desk to gain insight into the target current usage profile. The P1125 makes measuring current as easy as measuring voltage. The hardware is used in combination with a custom application written in Python with a user interface made with Dear PyGui. The application includes many controls and plotting options for interactively gaining insight into a dataset containing over a million data points. The software is proprietary, which is in accordance with Dear PyGui's [MIT license](https://github.com/hoffstadt/DearPyGui/blob/master/LICENSE). The MIT license allows you to keep your app proprietary, to sell it commercially or make it open source applications without any obligations. A more extensive demonstration of this app can been viewed on [YouTube](https://www.youtube.com/watch?v=DVrme3DW32A).
 
 [![P1125](https://github.com/DataExplorerUser/dpg_resources/blob/main/P1125.gif?raw=true)](https://www.sistemi.ca/home)
 
-### Wordle clone
-Simple Python clone of the web-based game [Wordle](https://github.com/Glouwhy/Wordle.py), originally created by Josh Wardle.
-
-[![Wordle](https://github.com/DataExplorerUser/dpg_resources/blob/main/wordle_mini.gif
-)](https://github.com/Glouwhy/Wordle.py)
-
 ### Image processing node editor
 [Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
 
 [![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
+
+### Wordle clone
+Simple Python clone of the web-based game [Wordle](https://github.com/Glouwhy/Wordle.py), originally created by Josh Wardle.
+
+[![Wordle](https://github.com/DataExplorerUser/dpg_resources/blob/main/wordle_mini.gif)](https://github.com/Glouwhy/Wordle.py)
+
+### KrxImpExp: 3D asset import/export Blender add-on
+[KrxImpExp](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev) is an open-source 3D asset import and export Blender add-on for modding Gothic 1 and 2 games. It is a hard fork for modern 2.8+ Blender and has been written with use of Dear PyGui as the original wxWidgets framework UI project was unmaintainable. The team decided to use Dear PyGui due to it's language (Blender uses Python for add-ons), size, simplicity and extensibility to further improve the user experience. The Dear PyGui UI offers seamless integration with the Blender user interface. The source code is available in the [GitLab repository](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev).
+
+[![KrxImpExp](https://github.com/DataExplorerUser/dpg_resources/blob/main/KrxImpExp.gif)](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev)
 
 ### contExt: Image processor
 [contExt](https://github.com/RafaelCasamaximo/contExt) performs treatment and contour extraction from an image, and the generation of sparse or adaptive meshes intended for the application of numerical methods, especially finite differences.
