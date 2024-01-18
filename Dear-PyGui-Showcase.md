@@ -5,6 +5,10 @@ The following apps have been developed with Dear PyGui by various developers and
 
 [![FlowTutor](https://github.com/DataExplorerUser/dpg_resources/blob/main/flowtutor_showcase.gif)](https://github.com/thomasroessl/FlowTutor)
 
+### VLM Streamer
+[VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing hold you back from using it as a generic data server to feed your own udp client that decodes the data.
+
+[![VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif)](https://github.com/fabriciochamon/VML_Streamer)
 
 ### KrxImpExp: 3D asset import/export Blender add-on
 [KrxImpExp](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev) is an open-source 3D asset import and export Blender add-on for modding Gothic 1 and 2 games. It is a hard fork for modern 2.8+ Blender and has been written with use of Dear PyGui as the original wxWidgets framework UI project was unmaintainable. The team decided to use Dear PyGui due to it's language (Blender uses Python for add-ons), size, simplicity and extensibility to further improve the user experience. The Dear PyGui UI offers seamless integration with the Blender user interface. The source code is available in the [GitLab repository](https://gitlab.com/Patrix9999/krximpexp/-/tree/dev).
