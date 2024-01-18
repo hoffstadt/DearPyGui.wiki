@@ -6,7 +6,7 @@ The following apps have been developed with Dear PyGui by various developers and
 [![FlowTutor](https://github.com/DataExplorerUser/dpg_resources/blob/main/flowtutor_showcase.gif)](https://github.com/thomasroessl/FlowTutor)
 
 ### VLM Streamer
-[VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing hold you back from using it as a generic data server to feed your own udp client that decodes the data.
+[VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing is holding you back from using it as a generic data server to feed your own udp client that decodes the data. A more extended demonstration of shown in this [video](https://www.youtube.com/watch?v=AqozqMFU_kg).
 
 [![VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif)](https://github.com/fabriciochamon/VML_Streamer)
 
