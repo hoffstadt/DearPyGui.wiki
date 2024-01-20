@@ -85,7 +85,7 @@ _Features_
 [![DearPyGui Grid](https://github.com/DataExplorerUser/dpg_resources/blob/main/dearpygui-grid.png)](https://github.com/Atlamillias/dearpygui-grid)
 
 ### Dear PyGui Map Widget
-The Dear PyGui Map Widget allows for an interactive map based on OpenStreetMap data. The user can pan in all directions and zoom in and out of areas. The widget caches map all tiles that have been loaded and shown.
+The Dear PyGui Map Widget allows for an interactive map based on OpenStreetMap data. The user can pan in all directions and zoom in and out of areas. The widget caches all map tiles that have been loaded and shown.
 
 [![Dear PyGui Map Widget](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_map.gif)](https://github.com/mkouhia/dearpygui-map)
 
