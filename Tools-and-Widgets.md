@@ -116,6 +116,15 @@ Add Drag'n'drop ability to groups ("swap" or "replace" behaviors).
 
 [![Dear PyGui Extend: movable groups](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_extend_movable_groups.gif)](https://github.com/fabriciochamon/DearPyGui_Extend#movable-groups)
 
+### Cresliant node editor
+[Cresliant](https://github.com/Cresliant/Cresliant) is a powerful node-based image editor made in Python. It offers an easy way to manipulate and enhance images through a user-friendly interface. With Cresliant, users can take advantage of a wide range of features and functionalities, all powered by Python's extensive libraries for image processing.
+
+[![Cresliant](https://github.com/DataExplorerUser/dpg_resources/blob/main/cresliant.gif)](https://github.com/Cresliant/Cresliant)
+
+
+
+
+
 ### Loading and unloading textures
 Loading textures takes up a considerable amount of GPU memory. This [textures example app](https://github.com/IvanNazaruk/DearPyGui-ImageController) optimizes RAM consumption by loading images into memory when necessary and unloading images when the image is no longer visible. 
 
