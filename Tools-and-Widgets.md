@@ -191,6 +191,12 @@ Working [Drag-and-drop widget](https://github.com/IvanNazaruk/DearPyGui-DragAndD
 [![Drag and drop](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_and_drop.gif)](https://github.com/IvanNazaruk/DearPyGui-DragAndDrop)
 
 
+### Drag and Drop nodes in Node Editor (all operating systems)
+Example of [dragging and dropping nodes](https://github.com/DataExplorerUser/drag_drop_node_editor/tree/main) onto the Node Editor in Dear PyGui.  
+
+[![Drag and drop node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/drag_drop_node_editor.gif)](https://github.com/DataExplorerUser/drag_drop_node_editor/tree/main)
+
+
 ### Looking for more ideas?
 In case you'd like to see more examples, you can check out the [Showcase gallery](https://github.com/hoffstadt/DearPyGui/wiki/Dear-PyGui-Showcase), that highlights a variety of interesting apps made with Dear PyGui.
 
