@@ -1,5 +1,10 @@
 The following apps have been developed with Dear PyGui by various developers and show the versatility of Dear PyGui. Dear PyGui is a fast, easy to use and powerful Python cross-platform GUI library (Windows, Linux and MacOS) available under a permissive MIT license. With Dear PyGui, one can build traditional desktop apps, yet one can create more graphically dynamic applications as well. 
 
+### Flux
+[Flux](https://github.com/harshkaso/Flux) is a beautiful dynamic flowfield visualization with particle simulation. It demonstrates the movement of particles within a vector field, offering an engaging visualization of the underlying noisemaps.
+
+[![Flux flowfield](https://github.com/DataExplorerUser/dpg_resources/blob/main/flux.gif)](https://github.com/harshkaso/Flux)
+
 ### FlowTutor: A graphical programming environment using flowcharts
 [FlowTutor](https://github.com/thomasroessl/FlowTutor) is an application to help teach programming to engineering students. It illustrates the structure of a Python application, inclusing loops, if-else clauses and function calls visually while the Python application runs. FlowTutor shows the values of the variables, a log of the output and allows for setting of breakpoints.
 
