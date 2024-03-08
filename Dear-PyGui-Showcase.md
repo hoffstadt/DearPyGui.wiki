@@ -5,10 +5,24 @@ The following apps have been developed with Dear PyGui by various developers and
 
 [![Flux flowfield](https://github.com/DataExplorerUser/dpg_resources/blob/main/flux.gif)](https://github.com/harshkaso/Flux)
 
+### DearEIS: Electrochemical Impedance Spectroscopy
+[DearEIS](https://vyrjana.github.io/DearEIS/) is a Python package that includes both a program with a graphical user interface (GUI) and an application programming interface (API) for working with impedance spectra. The target audience is researchers who use electrochemical impedance spectroscopy (EIS) though the program can also be used in educational settings. DearEIS has a project-based workflow and multiple projects can be open at the same time. Each project has a user-definable label and a section for keeping notes. Multiple projects can also be merged to form a single project. You can read more about DearEIS in this [article](https://joss.theoj.org/papers/10.21105/joss.04808). 
+
+[![DearEIS example 1](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS.gif?raw=true)](https://github.com/vyrjana/DearEIS)
+
+Data sets and their corresponding results (Kramers-Kronig tests and equivalent circuit fits) are visualized using simple Nyquist plots, Bode plots, and residual plots. More complex plots containing multiple data sets, Kramers-Kronig test results, equivalent circuit fitting results, and/or simulation results can also be created. More information is available on the [DearEIS project page](https://vyrjana.github.io/DearEIS/) and in the [Github repository](https://github.com/vyrjana/DearEIS).
+
+[![DearEIS example 2](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS-drt-analysis.gif?raw=true)](https://github.com/vyrjana/DearEIS)
+
 ### FlowTutor: A graphical programming environment using flowcharts
 [FlowTutor](https://github.com/thomasroessl/FlowTutor) is an application to help teach programming to engineering students. It illustrates the structure of a Python application, inclusing loops, if-else clauses and function calls visually while the Python application runs. FlowTutor shows the values of the variables, a log of the output and allows for setting of breakpoints.
 
 [![FlowTutor](https://github.com/DataExplorerUser/dpg_resources/blob/main/flowtutor_showcase.gif)](https://github.com/thomasroessl/FlowTutor)
+
+### Image processing node editor
+[Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
+
+[![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
 
 ### VLM Streamer
 [VLM Streamer](https://github.com/fabriciochamon/VML_Streamer) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing is holding you back from using it as a generic data server to feed your own udp client that decodes the data. A more extended demonstration of shown in this [video](https://www.youtube.com/watch?v=AqozqMFU_kg).
@@ -19,11 +33,6 @@ The following apps have been developed with Dear PyGui by various developers and
 The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling current of battery powered devices with deep sleep modes and high current active states, made by [Sistemi Corp](https://www.sistemi.ca/home). This is useful for developing and testing IoT devices. The P1125 is designed to be used by the designer at their desk to gain insight into the target current usage profile. The P1125 makes measuring current as easy as measuring voltage. The hardware is used in combination with a custom application written in Python with a user interface made with Dear PyGui. The application includes many controls and plotting options for interactively gaining insight into a dataset containing over a million data points. The software is proprietary, which is in accordance with Dear PyGui's [MIT license](https://github.com/hoffstadt/DearPyGui/blob/master/LICENSE). The MIT license allows you to keep your app proprietary, to sell it commercially or make it open source applications without any obligations. A more extensive demonstration of this app can been viewed on [YouTube](https://www.youtube.com/watch?v=DVrme3DW32A).
 
 [![P1125](https://github.com/DataExplorerUser/dpg_resources/blob/main/P1125.gif?raw=true)](https://www.sistemi.ca/home)
-
-### Image processing node editor
-[Image processing node editor](https://github.com/Kazuhito00/Image-Processing-Node-Editor) is an application that performs image processing with the node editor (see [video](https://youtu.be/8jwH3WB6Mgg?t=103)). It is used for processing verification and comparison. The node editor allows the user to select a video source to process nodes. Process nodes can apply processing in the form of cropping, blurring, generating a colour map or RGB graph, changing brightness or contrast or other filter types. The processed node can then be used as input for multiple deep learning nodes, such as classification, face detection, object detection or others. The results of the various nodes can be combined into multiple output nodes, for example a video writer to export the results to a video file. All of the processing, plotting and output is executed in real-time. The source code is available in the [Github repository](https://github.com/Kazuhito00/Image-Processing-Node-Editor).
-
-[![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
 
 ### Wordle clone
 Simple Python clone of the web-based game [Wordle](https://github.com/Glouwhy/Wordle.py), originally created by Josh Wardle.
@@ -44,16 +53,6 @@ Simple Python clone of the web-based game [Wordle](https://github.com/Glouwhy/Wo
 TRESMENT is a proprietary Team Resource Management tool built with Python and Dear PyGui. The app combines many features of Dear PyGui to create an intuitive and user friendly interface. The interface forges tables, listboxes, checkboxes, drop-down menus, tree nodes and modal popup menus into a singular, smooth workflow. In addition, the program leverages Dear PyGui's flexible theming system to provide the users with the option to choose between a light or dark mode.
 
 ![TRESMENT showcase](https://github.com/DataExplorerUser/dpg_resources/blob/main/TRESMENT.gif)
-
-### DearEIS: Electrochemical Impedance Spectroscopy
-[DearEIS](https://vyrjana.github.io/DearEIS/) is a Python package that includes both a program with a graphical user interface (GUI) and an application programming interface (API) for working with impedance spectra. The target audience is researchers who use electrochemical impedance spectroscopy (EIS) though the program can also be used in educational settings. DearEIS has a project-based workflow and multiple projects can be open at the same time. Each project has a user-definable label and a section for keeping notes. Multiple projects can also be merged to form a single project. You can read more about DearEIS in this [article](https://joss.theoj.org/papers/10.21105/joss.04808). 
-
-[![DearEIS example 1](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS.gif?raw=true)](https://github.com/vyrjana/DearEIS)
-
-Data sets and their corresponding results (Kramers-Kronig tests and equivalent circuit fits) are visualized using simple Nyquist plots, Bode plots, and residual plots. More complex plots containing multiple data sets, Kramers-Kronig test results, equivalent circuit fitting results, and/or simulation results can also be created. More information is available on the [DearEIS project page](https://vyrjana.github.io/DearEIS/) and in the [Github repository](https://github.com/vyrjana/DearEIS).
-
-[![DearEIS example 2](https://github.com/DataExplorerUser/dpg_resources/blob/main/DearEIS-drt-analysis.gif?raw=true)](https://github.com/vyrjana/DearEIS)
-
 
 ### Asset Builder
 [Asset Builder](https://github.com/xMGZx/asset-builder) is a tool for choosing, recolorizing, and stacking images together of the same type, typically used for creating 2D games. The source code is available under an MIT license and can be downloaded from the project's [Github repository](https://github.com/xMGZx/asset-builder). A stand-alone [executable version](https://github.com/xMGZx/asset-builder/releases), built with Nuitka, is available for Linux and Windows.
