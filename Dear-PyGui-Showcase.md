@@ -24,11 +24,6 @@ Data sets and their corresponding results (Kramers-Kronig tests and equivalent c
 
 [![Image processing node editor](https://github.com/DataExplorerUser/dpg_resources/blob/main/image_processing_node_editor.gif)](https://github.com/Kazuhito00/Image-Processing-Node-Editor)
 
-### VLM Streamer
-[VLM Streamer](https://github.com/fabriciochamon/VML_Streamer) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing is holding you back from using it as a generic data server to feed your own udp client that decodes the data. A more extended demonstration of shown in this [video](https://www.youtube.com/watch?v=AqozqMFU_kg).
-
-[![VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif)](https://github.com/fabriciochamon/VML_Streamer)
-
 ### P1125: Profiling current of battery powered devices
 The [P1125](https://www.sistemi.ca/p1125) is hardware device for profiling current of battery powered devices with deep sleep modes and high current active states, made by [Sistemi Corp](https://www.sistemi.ca/home). This is useful for developing and testing IoT devices. The P1125 is designed to be used by the designer at their desk to gain insight into the target current usage profile. The P1125 makes measuring current as easy as measuring voltage. The hardware is used in combination with a custom application written in Python with a user interface made with Dear PyGui. The application includes many controls and plotting options for interactively gaining insight into a dataset containing over a million data points. The software is proprietary, which is in accordance with Dear PyGui's [MIT license](https://github.com/hoffstadt/DearPyGui/blob/master/LICENSE). The MIT license allows you to keep your app proprietary, to sell it commercially or make it open source applications without any obligations. A more extensive demonstration of this app can been viewed on [YouTube](https://www.youtube.com/watch?v=DVrme3DW32A).
 
@@ -85,6 +80,12 @@ TRESMENT is a proprietary Team Resource Management tool built with Python and De
 [DearBagPlayer](https://github.com/Magic-wei/DearBagPlayer) is a flexible rosbag player based on Dear PyGui in Python. ROS stands for Robot Operating System. A bag is a file format in ROS for storing ROS message data. Bags, so named because of their .bag extension, have an important role in ROS. This tool allows the user to load various data file and visualize the distinct, but related data in four different graphs simultaneously. The app allows for dragging and dropping of files on the the four graph areas and dynamically zooming in on parts of graphs. The interactive and dynamic graphs are a feature of Dear PyGui. The source code is available in the [Github repository](https://github.com/Magic-wei/DearBagPlayer).
 
 [!![DearBagPlayer](https://github.com/DataExplorerUser/dpg_resources/blob/650cbaa1d1130bde772eb96d8a736f487268eae0/rosbagplayer.gif)](https://github.com/Magic-wei/DearBagPlayer)
+
+
+### VLM Streamer
+[VLM Streamer](https://github.com/fabriciochamon/VML_Streamer) is a Vision and Machine Learning data streamer for SideFX Houdini. This program was made as a utility tool for Sidefx Houdini, but nothing is holding you back from using it as a generic data server to feed your own udp client that decodes the data. A more extended demonstration of shown in this [video](https://www.youtube.com/watch?v=AqozqMFU_kg).
+
+[![VLM Streamer](https://github.com/DataExplorerUser/dpg_resources/blob/main/dpg_vml_streamer.gif)](https://github.com/fabriciochamon/VML_Streamer)
 
 ### Pomodoro Timer
 [Pomodoro timer](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/) is a GUI utility for setting a Pomodoro timer for task, short and long break time. The source code is available in the [Github repository](https://github.com/gnikkoch96/Python-Pomodoro-Timer-GUI/).
