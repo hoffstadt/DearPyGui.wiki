@@ -1,3 +1,20 @@
+_(edited by [@v-ein](https://github.com/v-ein) on 2026-05-05)_
+
+## Project Status
+
+Dear PyGui is currently in *maintenance mode*. This means we're mostly focusing on bug fixes and on retaining backward compatibility. We keep updating backends (ImGui / ImPlot / ImNodes) and make appropriate changes to DPG, but user requests for new features get little attention.
+
+You can still open a pull request for a new feature you need in DPG - if your changes are in line with the existing code and do not break anything, chances are the PR will be accepted. We are happy to see more support from the community!
+
+**Please don't get this wrong: the project is alive and we're not shelving it!**
+
+Dear PyGui is currently maintained by Vladimir Ein ([@v-ein](https://github.com/v-ein)) - that's why you can see this name a lot on PRs and release announcements.
+
+Below is the original message from Jonathan Hoffstadt, written back in 2022, explaining the switch to maintenance mode.
+
+_<p align="right">Vladimir Ein</p>_
+
+---
 ## Background
 _Dear PyGui_ started in June 2020 at a time when we used Python on a regular basis. Due to some luck and good timing, the library picked up some popularity relatively quick. Users who were around prior to 1.0, know that the API had some chaotic changes throughout those early versions (which we are sure lost us some early adopters). Not only has the public API had chaotic changes but the internal code has as well as our coding styles and philosophies have evolved. Throughout the course of _Dear PyGui_'s life cycle we have learned a tremendous amount and enjoyed most of it!
 
@@ -7,7 +24,7 @@ Over the last 6 months or so, I've had less time to use Python/DPG due to a vari
 3. Realized I preferred the immediate mode API we worked so hard to hide for the Python API
 4. As _Dear ImGui_ has grown in popularity, so have the number of developers wrapping it in Python (though we are the most popular one I believe)
 5. Our reliance on _Dear ImGui_, _ImPlot_, _ImNodes_, _ImFileDialog_, and _Freetype_ causes difficulties in adding new features and fixes some issues
-6. Feeling like our work was too piggybacked on the work of [Omar Cornut](https://www.[miracleworld.net](https://www.miracleworld.net/)/)'s amazing _Dear ImGui_.
+6. Feeling like our work was too piggybacked on the work of [Omar Cornut](https://www.miracleworld.net/)'s amazing _Dear ImGui_.
 
 ## What is happening to Dear PyGui 1
 _Dear PyGui 1_ will go into "maintenance mode". Focus for will be on bug fixes, stability, and new Python versions. Very small features but they are not the focus. We have no plans on abandoning or ignoring _Dear PyGui 1_. The focus on stability is for the sole purpose of making it low effort to maintain while focusing on _Dear PyGui 2_.
